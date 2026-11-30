@@ -1,5 +1,144 @@
 [
  {
+  "id": "10.7150/thno.134588",
+  "title": "AMPK activation by aldometanib alleviates inflammation and autoimmune disease via suppressing inflammatory T cell generation.",
+  "link": "https://doi.org/10.7150/thno.134588",
+  "abstract": "Background Aberrant T-cell activation and differentiation are central drivers of chronic inflammatory and autoimmune diseases. However, current therapies targeting T-cell function to ameliorate these pathological conditions frequently carry risks of immunotoxicity. AMPK activators have been shown to exert therapeutic effects in metabolic disorders and preventive effects against tumour progression; however, it is not clear whether they can modulate T-cell responses to suppress inflammatory and autoimmune pathologies. Methods We utilized an in vitro OVA-triggered OT-II CD4 + T cell model to examine the functional changes in T cells induced by diverse AMPK agonists. Aldometanib, a selective lysosomal AMPK activator that mimics glucose starvation, was further characterized for its effects on T-cell function. Mechanistic studies were performed via RNA-sequencing, immunoblotting, and rescue experiments using a CRISPR-Cas9 system and mixed bone marrow chimeras. The therapeutic efficacy of aldometanib was assessed in murine models of acute lung injury, allergic inflammation and chronic colitis, as well as in spontaneous lupus-prone mice. We further investigated whether aldometanib suppresses cytokine production in peripheral blood mononuclear cells (PBMCs) isolated from patients with systemic lupus erythematosus (SLE) under ex vivo conditions, providing preliminary proof-of- concept evidence. Finally, we compared the effects on immune homeostasis, safety profile, and tissue toxicity ",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T14:58:02.842313+00:00",
+  "tags": [],
+  "topics": [
+   "Rapamycin"
+  ],
+  "summary_short": "Background Aberrant T-cell activation and differentiation are central drivers of chronic inflammatory and autoimmune diseases. However, current therapies targeting T-cell function to ameliorate these pathological conditions frequently carry risks of immunotoxicity.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1096/fj.202600585rrr",
+  "title": "Tumor BLZF1 Promotes PD-L1 Expression and Indirectly Suppresses CD8 + T-Cell Responses in Non-Small Cell Lung Cancer via the mTORC1 Pathway.",
+  "link": "https://doi.org/10.1096/fj.202600585rrr",
+  "abstract": "This study explored the biological role of basic leucine zipper nuclear factor 1 (BLZF1) in non-small cell lung cancer (NSCLC). BLZF1 expression in the cancer public datasets, clinical patients and human NSCLC cell lines was analyzed, and its prognostic value was evaluated using Kaplan-Meier survival analysis. Then, BLZF1-mediated regulation of NSCLC cell behavior was investigated. Besides, CD8+ T cells were co-cultured with cancer cells after silencing of BLZF1 to assess T-cell survival, activation, and migration. Subsequently, the relationship among PD-L1, BLZF1 and the mTORC1 pathway was investigated. Finally, the oncogenic role of BLZF1 was validated in vivo. Elevated BLZF1 expression was observed in NSCLC and linked to worse clinical outcomes. Silencing of BLZF1 in NSCLC cells suppressed malignant behaviors of NSCLC cells. Moreover, silencing of BLZF1 in the co-culture system enhanced CD8+ T cell proliferation, cytokine levels and migration, reduced CD8+ T cell apoptosis, and promoted NSCLC cell apoptosis. Silencing of BLZF1 downregulated PD-L1 expression and inhibited the mTORC1 pathway. Mechanically, treatment with the mTOR agonist MHY1485 in the context of BLZF1 silencing restored PD-L1 expression and reversed these T-cell phenotypes. Additionally, silencing of BLZF1 inhibited the NSCLC tumor growth in vivo. BLZF1 functions as an oncogene that upregulated PD-L1 in NSCLC and non-cell-autonomously suppressed CD8+ T-cell responses via the mTORC1 pathway. BLZF1 may repres",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T14:58:02.842313+00:00",
+  "tags": [
+   "mtor"
+  ],
+  "topics": [],
+  "summary_short": "Moreover, silencing of BLZF1 in the co-culture system enhanced CD8+ T cell proliferation, cytokine levels and migration, reduced CD8+ T cell apoptosis, and promoted NSCLC cell apoptosis.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.7150/thno.133688",
+  "title": "Spatial multi-omics uncovers distinct transcriptional and metabolic responses to AR-NTD degradation in CRPC.",
+  "link": "https://doi.org/10.7150/thno.133688",
+  "abstract": "Rationale Castration-resistant prostate cancer (CRPC) remains incurable with current androgen deprivation therapies. Mutations in the Androgen Receptor (AR), splice variants such as AR-V7 that retain the N-terminal domain (NTD) of AR, along with significant intratumoral heterogeneity sustain AR signaling and drive therapeutic resistance. Consequently, the persistent AR\u207a/PSA\u207a subpopulations keep supporting tumor growth and facilitates lineage plasticity. Therefore, therapies capable of degrading both full-length AR and AR variants while reprogramming the broader tumor ecosystem are critically needed. Methods A potent UroA analog, ASR603 (3-hydroxy-8-methoxy-6H-dibenzo[b,d]pyran-6-one), was synthesized that bind and degraded the AR-NTD in CRPC cells. In vivo efficacy was evaluated in 22Rv1 xenografts in both castrated and noncastrated mice, as well as in a patient-derived xenograft (PDX) model treated orally with ASR603. Mechanistic investigations employed imaging mass cytometry (CyTOF), Visium-based spatial transcriptomics, mass spectrometry-based ubiquitinomics and spatially resolved mass spectrometry imaging (MSI) based metabolomics, as well as glycomics to characterize AR-dependent subpopulations, ubiquitination sites, and metabolic rewiring. Results ASR603 selectively inhibited the viability and anchorage-independent growth of AR\u207a and AR-V7\u207a CRPC cells, including enzalutamide-resistant cells, while sparing nonmalignant RWPE-1 cells. ASR603 reduced the AR, AR-V7, and PSA ex",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T14:58:02.842313+00:00",
+  "tags": [
+   "autophagy",
+   "mtor"
+  ],
+  "topics": [
+   "Taurine"
+  ],
+  "summary_short": "ASR603 reduced the AR, AR-V7, and PSA ex",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70845",
+  "title": "Intra\u2010Ovarian Menstrual Blood\u2013Derived Mesenchymal Stem Cell Transplantation Improves Reproductive Function and Is Accompanied by Multisystem Phenotypic Benefits in Naturally Aged Rats",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70845?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-11-30T02:31:37+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11357-026-02636-7",
+  "title": "Glymphatic dysfunction contribute to disturbance of A\u03b2 clearance in APOE4-targeted replacement mice",
+  "link": "https://link.springer.com/article/10.1007/s11357-026-02636-7",
+  "abstract": "Alzheimer\u2019s disease (AD) is the most common cause of dementia in elderly people, and apolipoprotein E \u03b54 (APOE4) is widely recognized as one of the most significant genetic risk factors for this disorder. Nevertheless, the precise mechanisms through which APOE4 contributes to AD pathogenesis remain incompletely understood. Given that impaired clearance of \u03b2-amyloid (A\u03b2) is a central pathological feature of sporadic AD, and the glymphatic system serves as a major pathway for A\u03b2 removal, the objective of this study was to determine the effects of APOE4 on glymphatic system activity and cerebral A\u03b2 accumulation, and to explore the potential mechanisms involved. APOE4-targeted replacement (APOE4-TR) mice were employed as the experimental model. The Morris water maze test was employed to assess cognitive function in both the control and experimental groups. Glymphatic function was assessed via intracisternal injection of the fluorescent tracer OA-647. A\u03b2 deposition and the polarization of aquaporin-4 (AQP4) to astrocytic endfeet in perivascular regions were evaluated using immunofluorescence staining. Results of Morris water maze demonstrated that APOE4-TR mice displayed impaired cognitive function relative to wild-type mice. Consistent with this finding, APOE4-TR mice also demonstrated markedly impaired glymphatic function and increased cerebral A\u03b2 deposition relative to wild-type controls. Furthermore, a strong positive correlation was observed between A\u03b2 immunofluorescence inte",
+  "journal": "GeroScience",
+  "publisher": "Springer",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Consistent with this finding, APOE4-TR mice also demonstrated markedly impaired glymphatic function and increased cerebral A\u03b2 deposition relative to wild-type controls.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11357-026-02682-1",
+  "title": "Associations of amyloid biomarkers with brain and cognitive outcomes from imaging, cerebrospinal fluid, and plasma",
+  "link": "https://link.springer.com/article/10.1007/s11357-026-02682-1",
+  "abstract": "Positron emission tomography (PET), cerebrospinal fluid (CSF), and plasma assessments are used to measure amyloid abnormality in Alzheimer\u2019s disease (AD). However, it remains unclear if these three measures are similarly associated with brain structure and cognitive measures. Linear regressions and mixed effects models examined the relationship between amyloid levels measured by PET, CSF, and Luminex plasma A\u03b242/40 assay and brain volumes, white matter hyperintensities (WMHs), and cognitive measures. Comparisons between the three methods were also completed. Moderate correlations were found between PET and CSF amyloid measurements and PET and Luminex plasma A\u03b242/40 assay measurements, while weak correlations were found between CSF and Luminex plasma A\u03b242/40 assay. PET, CSF, and Luminex plasma A\u03b242/40 assay amyloid measurements differed in their associations with baseline and longitudinal slope change in brain volume, WMHs, and cognition. Using different measurement methods, amyloid was not consistently associated with volumetric or cognitive measures. Our findings also suggest that the Luminex plasma A\u03b242/40 assay marker may not be associated with cognitive and brain changes in the same manner as CSF and PET.",
+  "journal": "GeroScience",
+  "publisher": "Springer",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Using different measurement methods, amyloid was not consistently associated with volumetric or cognitive measures. Our findings also suggest that the Luminex plasma A\u03b242/40 assay marker may not be associated with cognitive and brain changes in the same manner as CSF and PET.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s10522-026-10548-4",
+  "title": "Circulating biological age biomarkers for evaluating aging intervention effects.",
+  "link": "https://doi.org/10.1007/s10522-026-10548-4",
+  "abstract": "The global burden of age-related diseases creates an urgent need for tools capable of evaluating aging intervention effects without requiring decades-long trials with mortality endpoints. Circulating biomarkers of biological age expanded rapidly across three molecular platforms: epigenetic clocks based on DNA methylation, proteomic clocks reflecting the senescence-associated secretory phenotype, and metabolomic clocks capturing metabolic reprogramming. This narrative review synthesizes evidence across these platforms through an evidence maturity continuum framework, which organizes evaluative strength along five levels: mechanistic basis, observational associations, physiological feasibility, clinical intervention evidence, and outcome validation. The review is framed by open questions in aging research, among them the unresolved definition of health and healthspan, which determines how changes in these biomarkers can be interpreted. Epigenetic clocks, particularly GrimAge and DunedinPACE, show the strongest observational associations with mortality, multimorbidity, and functional decline. Intervention responsiveness has been documented mainly in dietary and calorie restriction trials and is less consistent. Head-to-head comparisons indicate that different clocks respond differently to the same intervention, so clock selection should match the aging dimension targeted. The metformin paradox, in which robust preclinical signals in nonhuman primates fail to translate into consi",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "biological age",
+   "healthspan",
+   "senescence"
+  ],
+  "topics": [
+   "Metformin"
+  ],
+  "summary_short": "Epigenetic clocks, particularly GrimAge and DunedinPACE, show the strongest observational associations with mortality, multimorbidity, and functional decline. Head-to-head comparisons indicate that different clocks respond differently to the same intervention, so clock selection should match the aging dimension\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s43556-026-00640-z",
+  "title": "Context-dependent effects of glucagon-like peptide-1 receptor agonists in cancer: mechanistic determinants, tumor heterogeneity, and clinical interpretation.",
+  "link": "https://doi.org/10.1186/s43556-026-00640-z",
+  "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have become established therapies for type 2 diabetes and obesity because of their durable glycemic, weight-reducing, and cardiovascular benefits. Their rapidly expanding clinical use has heightened interest in whether sustained activation of the glucagon-like peptide-1 receptor (GLP-1R) may influence cancer-relevant biological processes, particularly in tissues affected by metabolic dysfunction. GLP-1R signaling intersects with several pathways involved in cellular proliferation, survival, metabolism, inflammation, and oxidative stress, including cyclic adenosine monophosphate/protein kinase A, phosphoinositide 3-kinase/Akt/mechanistic target of rapamycin, extracellular signal-regulated kinase, and AMP-activated protein kinase signaling networks. However, the available evidence remains heterogeneous across tumor types, experimental models, and clinical settings. A central unresolved question is whether reported cancer-related associations reflect direct GLP-1R-mediated effects in tumor cells or indirect systemic consequences of weight loss, improved glycemic control, reduced hyperinsulinemia, and attenuation of chronic inflammation. This review integrates mechanistic studies, preclinical tumor models, randomized clinical trials, observational cohorts, and pharmacovigilance data to critically evaluate the cancer-relevant effects of GLP-1RAs. Evidence is examined across pancreatic, thyroid, breast, colorectal, liver, renal, ",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "Rapamycin"
+  ],
+  "summary_short": "A central unresolved question is whether reported cancer-related associations reflect direct GLP-1R-mediated effects in tumor cells or indirect systemic consequences of weight loss, improved glycemic control, reduced hyperinsulinemia, and attenuation of chronic inflammation.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1093/humrep/deag178",
+  "title": "SperMetabolomics: the importance of metabolites on sperm function.",
+  "link": "https://doi.org/10.1093/humrep/deag178",
+  "abstract": "Metabolomics is an expanding area of research, where the metabolites of a cell, fluid, or tissue are systematically characterized. The goal is to assess cellular pathways or processes that are active under a given set of circumstances, and that might have functional implications for the cell, tissue, or organism studied. Metabolomics may be particularly important in the context of mammalian sperm cells, given that it is a compact, terminally differentiated cell with limited active transcription activity, and thus a lower capacity to react to any given challenge. Therefore, metabolomics could provide some clarity for cases such as idiopathic infertility or for the discovery of novel biomarkers, which could potentially increase the success of assisted reproduction treatments. In this mini-review, we discuss studies published on sperm metabolomics focusing on metabolic changes associated with asthenozoospermia, sperm functionality, and sperm cryopreservation, with a focus of the human male gamete. Interestingly, the studies summarized in this mini-review consistently describe changes in metabolites such as choline, lactate, pyruvate, and taurine, and have also identified important pathways, including the mitochondrial citric acid (TCA) cycle, \u03b2-oxidation of long-chain fatty acids, choline metabolism, and taurine and hypotaurine metabolism as possible relevant targets for sperm function. However, while these findings could potentially lead to future interventions towards more pre",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-30T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "Taurine"
+  ],
+  "summary_short": "In this mini-review, we discuss studies published on sperm metabolomics focusing on metabolic changes associated with asthenozoospermia, sperm functionality, and sperm cryopreservation, with a focus of the human male gamete.",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/petr.70536",
   "title": "CD34 Selected Haploidentical Stem Cell Transplant for Congenital Athymia Initially Diagnosed as Pre-T Cell Receptor Maturational Arrest in a Patient With Multiple Congenital Anomalies.",
   "link": "https://doi.org/10.1111/petr.70536",
@@ -23,6 +162,36 @@
   "tags": [],
   "topics": [],
   "summary_short": "Main body Accumulating evidence suggests that the biomechanical properties of the tumour mechanical microenvironment such as stiffness of extracellular matrix (ECM), viscoelasticity, interstitial fluid pressure (IFP) and solid stress are abnormally altered.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/ece3.74819",
+  "title": "Combining Radio Telemetry, IoT-Based Telemetry, Capture-Mark-Recapture, and Citizen Science to Study Movement Ecology in the Swallowtail Butterfly Papilio machaon .",
+  "link": "https://doi.org/10.1002/ece3.74819",
+  "abstract": "Understanding insect movement is fundamental to ecology and biodiversity conservation, yet direct observations of dispersal remain challenging because insects are small, highly mobile, and difficult to track. Although capture-mark-recapture (CMR), radio telemetry, and citizen science are increasingly used to investigate insect movements, their complementary strengths and limitations have rarely been examined together within a single study. Here, we combine CMR, citizen science, conventional radio telemetry, and Internet of Things (IoT)-based telemetry to investigate complementary aspects of butterfly movement ecology, using the swallowtail butterfly Papilio machaon as a model species. We combined CMR, a citizen-science reporting campaign, battery-powered NanoPin telemetry, and solar-powered IoT-based Bl\u016bMorpho telemetry to investigate a hilltopping population near Rottenburg, southwestern Germany. We additionally evaluated how filtering Bl\u016bMorpho detections according to a manufacturer-provided location reliability score influenced movement estimates. CMR provided estimates of population size, minimum longevity, and local movements. Citizen science documented a butterfly moving at least 65.9 km within 12 days, representing, to our knowledge, the longest published dispersal distance for P. machaon. NanoPin telemetry reconstructed high-resolution movement trajectories over short periods. Bl\u016bMorpho telemetry enabled repeated detections over several weeks, revealing prolonged hill",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-29T00:00:00+00:00",
+  "tags": [
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Understanding insect movement is fundamental to ecology and biodiversity conservation, yet direct observations of dispersal remain challenging because insects are small, highly mobile, and difficult to track. Although capture-mark-recapture (CMR), radio telemetry, and citizen science are increasingly used to\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/bph.70767",
+  "title": "Glucagon-like peptide-1 receptor stimulation restricts neuroinflammation following intracerebral haemorrhage.",
+  "link": "https://doi.org/10.1111/bph.70767",
+  "abstract": "Intracerebral haemorrhage (ICH) causes high mortality and disability without effective pharmacological interventions. Neuroinflammation contributes to brain oedema and neural injury following ICH. Glucagon-like peptide-1 receptor (GLP-1R) has been implicated in immune regulation. We investigated whether and how GLP-1 receptor stimulation can modulate neuroinflammation and affect ICH injury. To assess GLP-1R immunoreactivity in ICH, we performed flow cytometry analysis of immune cells. Using two mouse models of ICH induced by injection of collagenase or autologous blood, we investigated the potential effects and mechanisms of GLP-1R stimulation on microglial number, leukocyte infiltration and ICH injury. Conditional GLP-1R knockout mice were also studied. Flow cytometry detected GLP-1R antibody-reactive signal in microglia, T-cells, neutrophils and monocytes from ICH mice. GLP-1R stimulation using Exendin-4 reduced neurological deficits and brain oedema in two mouse models of ICH. GLP-1R stimulation reduced blood-brain barrier disruption, decreased microglial burden and reduced leukocyte infiltration into the ICH brain. Notably, the benefit of GLP-1R stimulation was diminished in ICH mice following ablation of microglia, T-cells, monocytes and neutrophils, suggesting that the protective effects of GLP-1R stimulation in ICH involve its impact on microglia and leukocytes. In conditional Glp1r deletion experiments, responses persisted within the T-cell and myeloid-cell deletion g",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-29T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "GLP-1R stimulation using Exendin-4 reduced neurological deficits and brain oedema in two mouse models of ICH. GLP-1R stimulation reduced blood-brain barrier disruption, decreased microglial burden and reduced leukocyte infiltration into the ICH brain.",
   "summary_source": "extractive"
  },
  {
@@ -244,6 +413,111 @@
   ],
   "topics": [],
   "summary_short": "BackgroundTibiotalar osteoarthritis is a disabling condition for which modern total ankle arthroplasty (TAA) offers improved function, though concerns about implant longevity and revision remain.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s00299-026-04022-1",
+  "title": "Next-generation seed priming in cereals and legumes: leveraging nanotechnology, physical modalities, and AI-driven machine learning for climate-resilient food security.",
+  "link": "https://doi.org/10.1007/s00299-026-04022-1",
+  "abstract": "Key message Next-generation technologies like nanotechnology, magnetic fields, and cold plasma boost crop growth and stress resistance without using harmful chemicals. Also, combining biological data with AI machine learning will allow farmers to create precise, variety-specific seed treatments for better crop yields. Global food security is increasingly threatened by climate-driven abiotic and biotic stressors that impede the germination and crop establishment of staple cereals and legumes. While traditional seed priming techniques such as hydropriming and osmopriming offer pathways to stabilize yields by initiating pregerminative metabolic repairs and inducing stress memory, their large-scale adoption across agronomic systems is severely hindered by historical implementation barriers, specifically reduced seed longevity, high environmental sensitivity, and a lack of standardized protocols. Moving beyond conventional physiological descriptions of seed hydration, this review synthesizes the cutting-edge, cross-disciplinary innovations transforming seed priming into a high-precision, crop-specific agricultural tool. This review highlights that next-generation nanotechnological and physical interventions, including smart nanocarriers, magnetopriming, and cold plasma, successfully modify seed coat topography and stimulate mitochondrial activity to induce stress memory without leaving chemical residues. Although post-priming storability deficits remain a key operational constrain",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "While traditional seed priming techniques such as hydropriming and osmopriming offer pathways to stabilize yields by initiating pregerminative metabolic repairs and inducing stress memory, their large-scale adoption across agronomic systems is severely hindered by historical implementation barriers, specifically\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11695-026-09065-7",
+  "title": "Metabolic Bariatric Surgery Outcomes in Patients with Suboptimal Clinical Response After Glucagon-like peptide-1 Receptor Agonist Therapy.",
+  "link": "https://doi.org/10.1007/s11695-026-09065-7",
+  "abstract": "Background Glucagon-like peptide-1 receptor agonists (GLP-1 RA), used as obesity management medication, are a rapid and safe option for significant weight loss. However, evidence on their impact when used preoperatively in patients undergoing Metabolic Bariatric Surgery (MBS) remains limited. Methods In this retrospective single-center study, we analyzed patients who underwent MBS between January 2022 and December 2023. After surgical and multimodal propensity score matching, postoperative outcomes and up to 12-month total weight loss (%TWL) were compared between patients without prior GLP-1 RA treatment and those who received preoperative GLP-1 RA, particularly those with a suboptimal clinical response. Results Among 225 patients undergoing MBS (85% with available 12 months follow-up), 106 (47%) received preoperative GLP-1 RA therapy, mainly liraglutide. After multimodal matching, 81 patients were included in each group. During GLP-1 RA treatment, patients achieved a maximal mean %TWL of 5.9 \u00b1 4.6 (%EWL of 17 \u00b1 14), followed by mean recurrent weight gain of 8 \u00b1 8%. Adverse effects occurred in 48%, mainly nausea, and treatment was discontinued in 90%, most commonly due to suboptimal clinical response (71%) or side effects (19%). At 12 months after surgery, %TWL was significantly higher in the no-GLP-1 group than in the GLP-1 group (29.5% vs. 25.3%, p = 0.023, BMI 30.9 kg/m 2 vs. 32.5 kg/m 2 , p = 0.037, %EWL 72.5% vs. 61.5%, p = 0.010). Similar findings were observedafter sur",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "Background Glucagon-like peptide-1 receptor agonists (GLP-1 RA), used as obesity management medication, are a rapid and safe option for significant weight loss. However, evidence on their impact when used preoperatively in patients undergoing Metabolic Bariatric Surgery (MBS) remains limited.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s40258-026-01090-y",
+  "title": "Budget Impact Analysis of Semaglutide for the Treatment of Obese Adults with Diabetes Mellitus from the Perspective of the Brazilian Public Health System.",
+  "link": "https://doi.org/10.1007/s40258-026-01090-y",
+  "abstract": "Background Obesity and diabetes mellitus impose substantial clinical and economic burdens on healthcare systems across countries, particularly in Brazil given high obesity rates. Objective The aim of this study was to estimate the budget impact of introducing semaglutide for adults with obesity and diabetes in Brazil. Methods A budget impact analysis was conducted from the perspective of the Brazilian public healthcare system over a 5-year time horizon (2027-2031). An epidemiological approach was used to estimate the eligible population, assuming progressive uptake of semaglutide (40%-60%) as envisaged competition lowers drug costs. Overall costs included clinical monitoring, on-pharmacological treatment costs including bariatric surgery, and drug acquisition costs. Results Over 5 years, total costs were US$2.385 billion in the reference (base-case) scenario and US$10.337 billion with semaglutide, resulting in a cumulative incremental budget impact of US$7.951 billion. In an alternative scenario assuming a 30% manufacturer-provided discount, the incremental cost was US$7 billion over the study period. Restricting treatment eligibility to individuals with grade III obesity and diabetes substantially reduced the budget impact, while a conservative uptake scenario (20-50%) decreased cumulative expenditures compared with the base case. Restricting treatment to individuals with grade III obesity and diabetes, and applying a 30% price reduction, reduced the cumulative incremental b",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "Restricting treatment eligibility to individuals with grade III obesity and diabetes substantially reduced the budget impact, while a conservative uptake scenario (20-50%) decreased cumulative expenditures compared with the base case. Restricting treatment to individuals with grade III obesity and diabetes, and\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11894-026-01072-z",
+  "title": "GLP-1 Receptor Agonists in Crohn's Disease: a Scoping Review of Reported Mechanisms and Clinical Evidence.",
+  "link": "https://doi.org/10.1007/s11894-026-01072-z",
+  "abstract": "Purpose of review Crohn's disease (CD) remains inadequately controlled in many patients, prompting interest in mechanistically distinct therapies. This review mapped the evidence on the effects and mechanisms of glucagon-like peptide - 1 receptor agonists (GLP-1RA) in CD. Recent findings Seven sources of evidence were identified, comprising pre-clinical and retrospective clinical cohorts. Pre-clinical data suggested barrier-related and anti-inflammatory effects of GLP-1 signaling in murine colitis, including mucin upregulation and GLP-1-dependent regulation of epithelial angiotensin-converting enzyme 2 (ACE2) expression, together with GLP-1R downregulation in inflamed mucosa. In observational cohorts, GLP-1RA use was associated with a lower risk of composite unfavorable outcomes in two cohorts of patients with CD and with reduced inflammatory bowel disease (IBD)-related surgery in one CD cohort. Lower hospitalization and steroid use were reported in overall IBD populations but were not significant in CD subgroups when reported separately. In one registry, the association reached significance only among patients with obesity. Weight loss was observed without a significant increase in disease flares. No randomized controlled trial has evaluated GLP-1RA specifically in CD. GLP-1RA show mechanistic plausibility and possible clinical benefit in CD, which may be more evident in patients with obesity, but clinical evidence derives solely from retrospective observational studies. The",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "In observational cohorts, GLP-1RA use was associated with a lower risk of composite unfavorable outcomes in two cohorts of patients with CD and with reduced inflammatory bowel disease (IBD)-related surgery in one CD cohort. GLP-1RA show mechanistic plausibility and possible clinical benefit in CD, which may be more\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s40256-026-00837-1",
+  "title": "Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis.",
+  "link": "https://doi.org/10.1007/s40256-026-00837-1",
+  "abstract": "Background Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has large metabolic benefits but also raises heart rate slightly, which has prompted questions about atrial arrhythmias. We reviewed the randomized evidence on atrial fibrillation (AF) reported as an adverse event during tirzepatide treatment. Methods PubMed, Embase, Scopus, Web of Science and ClinicalTrials.gov were searched from inception to 31 October 2026 for randomized controlled trials (RCTs) comparing tirzepatide with placebo or an active comparator in adults with type 2 diabetes or obesity. The outcome was treatment-emergent AF adverse events. Because events were rare, risk ratios (RRs) were pooled with the Mantel-Haenszel method without continuity correction; Peto odds ratios and Mantel-Haenszel risk differences were used as sensitivity analyses. Placebo-controlled and active-comparator trials were also analysed separately. Results Twenty-one RCTs with 30,252 participants (17,557 tirzepatide; 12,695 control) were included, and 148 participants had at least one AF event. The overall RR was 1.14 (95% confidence interval [CI] 0.83-1.58), corresponding to 0.7 additional events per 1000 treated participants (95% CI -1.0 to 2.4). The Study of Tirzepatide Compared with Dulaglutide on Major Cardiovascular Events in Participants with Type 2 Diabetes (SURPASS-CVOT), which compared tirzepatide with dulaglutide, contributed 85% of the weight (RR",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "Background Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has large metabolic benefits but also raises heart rate slightly, which has prompted questions about atrial arrhythmias. We reviewed the randomized evidence on atrial fibrillation\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1093/joneph/aajag293",
+  "title": "mTOR Inhibitor-Based Immunosuppression Is Associated with Lower Parathyroid Hormone Levels in Kidney Transplant Recipients: A Multinational Database Analysis and Longitudinal Single-Center Study.",
+  "link": "https://doi.org/10.1093/joneph/aajag293",
+  "abstract": "Persistent hyperparathyroidism affects many kidney transplant recipients and is associated with adverse outcomes. The immunosuppressives used after transplantation may modulate parathyroid hormone (PTH) through distinct mechanisms: calcineurin inhibitors (CNIs) stabilize PTH mRNA, whereas mammalian target of rapamycin inhibitors (mTORi) suppress parathyroid cell proliferation in experimental models. We tested whether mTORi-based immunosuppression is associated with lower PTH. We analyzed two datasets. In the TriNetX Network, we compared adult kidney transplant recipients with documented mTORi use to CNI-treated recipients across estimated glomerular filtration rate (eGFR) strata using propensity score matching on demographics, diabetes, prior hyperparathyroidism and pre-index PTH, creatinine, calcium, and phosphate. In a longitudinal single-center cohort (n=119, 802 measurements), we fitted mixed-effects, patient fixed-effects, and within-between models with time-varying mTORi exposure. In 3,242 matched pairs, calcium was lower and phosphate higher with mTORi in all eGFR strata. Despite this, median PTH during the first year did not differ between groups. Moreover, PTH \u2265130 pg/mL was recorded less often with mTORi (risk ratio 0.79-0.89). In the single-center cohort, PTH was 22% lower during mTORi exposure than during unexposed periods (geometric mean ratio 0.78, 95% Confidence Interval [CI] 0.68-0.91; p=0.0009). Models relying solely on within-patient variation yielded simila",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [
+   "mtor"
+  ],
+  "topics": [
+   "Rapamycin"
+  ],
+  "summary_short": "Persistent hyperparathyroidism affects many kidney transplant recipients and is associated with adverse outcomes. We tested whether mTORi-based immunosuppression is associated with lower PTH.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s13567-026-01896-7",
+  "title": "TRAF3 degradation-mediated remodeling of IL-17 signaling promotes classical swine fever virus replication.",
+  "link": "https://doi.org/10.1186/s13567-026-01896-7",
+  "abstract": "Classical swine fever virus (CSFV) causes severe immunosuppression and persistent infection in pigs; however, how CSFV manipulates host immune signaling to establish a replication-favorable environment remains poorly understood. Here, we identified IL-17 signaling as a dynamically regulated pathway during CSFV infection and investigated how its remodeling contributes to virus-host interactions. Transcriptomic analysis of CD3\u207a T cells from CSFV-infected piglets revealed significant alterations in IL-17 signaling, suggesting its involvement in the host response to CSFV infection. Although CSFV-infected cells retained functional responsiveness to IL-17A stimulation, exogenous IL-17A significantly enhanced viral replication. Mechanistically, CSFV selectively targeted the negative regulator TRAF3 for degradation. The viral proteins NS4A and P7 directly interacted with TRAF3 and promoted its degradation, primarily through the ubiquitin-proteasome, with additional involvement of a p62-associated autophagic pathway, thereby disrupting the regulatory balance of IL-17 signaling. Functional analyses further demonstrated that TRAF3 and TRAF6 differentially influence CSFV replication under basal and IL-17A-stimulated conditions. Moreover, IL-17A enhanced viral replication without altering peripheral T-cell subset distribution but was associated with reduced apoptosis in both peripheral blood mononuclear cells and PK-15 cells. Collectively, our findings demonstrate that CSFV infection prom",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-28T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Moreover, IL-17A enhanced viral replication without altering peripheral T-cell subset distribution but was associated with reduced apoptosis in both peripheral blood mononuclear cells and PK-15 cells. Collectively, our findings demonstrate that CSFV infection prom",
   "summary_source": "extractive"
  },
  {
@@ -775,6 +1049,35 @@
   "tags": [],
   "topics": [],
   "summary_short": "Conclusion Approximately 30% of women with OD who were evaluated up to two years postpartum did not develop diabetes mellitus, demonstrating that OD during pregnancy does not necessarily indicate persistent diabetes outside the gestational period.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s40653-026-00981-5",
+  "title": "The Neurosequential Model in Education: an Aotearoa New Zealand Story.",
+  "link": "https://doi.org/10.1007/s40653-026-00981-5",
+  "abstract": "Trauma informed education is an emerging paradigm which is based on neuroscientific understandings that centre relational safety and connection. The Neurosequential Model in Education is one such trauma-informed approach involving the children, school staff, families, and the wider community. This paper presents a descriptive case study of a small primary school in Aotearoa New Zealand in which this approach was implemented. The case study explores the question \"What were the experiences of staff in an Aotearoa New Zealand primary school who took part in the implementation of the Neurosequential Model in Education?\" The participants' stories are inspiring, hopeful and transformative. Findings show participants increased their knowledge and understanding of how the brain works, experienced their own healing, developed a greater capacity to self-regulate and co-regulate, and built a strong therapeutic web for the students with the effects beginning to flow out to parents and wh\u0101nau. Moreover, a unique model was created through weaving together the neuroscience of the Neurosequential Model in Education and the indigenous wisdom of Te Ao M\u0101ori. This descriptive case study makes a unique contribution to this developing field of research and can serve as one exemplar of how the approach can be implemented.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-27T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Findings show participants increased their knowledge and understanding of how the brain works, experienced their own healing, developed a greater capacity to self-regulate and co-regulate, and built a strong therapeutic web for the students with the effects beginning to flow out to parents and wh\u0101nau.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.7759/cureus.120329",
+  "title": "Artificial Intelligence-Personalized Skincare Regimen for Skin Aging: A 12-Week Clinical Study.",
+  "link": "https://doi.org/10.7759/cureus.120329",
+  "abstract": "Introduction Cutaneous photoaging requires multi-target management. Artificial intelligence (AI)-driven personalization enables the selection of individualized skincare regimens tailored to each person's skin profile. This study aimed to evaluate the efficacy and tolerability of an image-based, AI-personalized, multi-product skin longevity regimen in women with mild-to-moderate facial photoaging. Methods This 12-week, single-center, subject-blinded, single-arm study enrolled 43 women aged 35-55 years with Fitzpatrick skin phototypes II-VI. Each subject received a personalized kit comprising a stable vitamin C serum (10% tetrahexyldecyl ascorbate), an SPF 30 sunscreen, a night cream (0.3% retinol, 0.6% retinol, or bakuchiol, each with the proprietary SenoP3 triple-peptide complex; assigned by the AI algorithm for the first 29 subjects and by randomization thereafter), a firming eye cream, a dark spot remover, and a wild-caught marine collagen supplement. Assessments included expert clinical grading (modified Griffiths 10-point scale), bioinstrumentation (Corneometer, Tewameter, and Indentometer; Courage + Khazaka electronic GmbH, Cologne, Germany), and subject self-assessment questionnaires. Results In 38 per-protocol subjects, all expert-graded parameters improved significantly at week 12 (p<0.05). Global fine lines improved by 12.7% (p<0.001; improvement in 33 subjects (86.8%)), skin smoothness by 11.7% (p<0.001; 33 (86.8%)), and dark circles by 11.1% (p<0.001; 26 (68.4%)). ",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-27T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Results In 38 per-protocol subjects, all expert-graded parameters improved significantly at week 12 (p<0.05). Global fine lines improved by 12.7% (p<0.001; improvement in 33 subjects (86.8%)), skin smoothness by 11.7% (p<0.001; 33 (86.8%)), and dark circles by 11.1% (p<0.001; 26 (68.4%)).",
   "summary_source": "extractive"
  },
  {
@@ -1351,6 +1654,21 @@
   "tags": [],
   "topics": [],
   "summary_short": "Pasteurized cow's milk formulated with green leafy vegetable extracts and forest honey may exhibit different physicochemical and nutritional characteristics depending on the type of leafy vegetable incorporated. This study compared the physicochemical properties, proximate composition, and amino acid profiles of\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1093/jas/skag382",
+  "title": "Automatic segmentation of the ribeye area in Bos indicus and Bos taurus cattle enhanced by symmetry and homothety-based data augmentation.",
+  "link": "https://doi.org/10.1093/jas/skag382",
+  "abstract": "This study investigated automatic ribeye area (REA) segmentation in zebuine and taurine cattle using Mask R-CNN architecture combined with a biologically informed data augmentation strategy (MDAGT) based on symmetry and homothety, designed to reflect Longissimus thoracis muscle morphology. A dataset of 1,662 images was divided into two subsets (genetic groups) comprising standardized images from Bos taurus indicus (BTI) Nellore steers and non-standardized images from Bos taurus taurus (BTT) purebred and crossbred taurine animals. The experiment was designed to evaluate both within- and across-genetic group prediction. Training data from one dataset were used to predict test observations from the same or the other dataset using transfer learning (TL) with optimal weights from models trained on the alternate dataset. The combined application of TL and MDAGT resulted in a 12.4% increase in the mean Intersection over Union (IoU) for the REA predictions across 249 BTI test images, as well as a 72.9% reduction in the standard deviation of IoU values across the same 249 test images, raising the minimum IoU from 37.9% to 77.2% when using the training weights obtained from the 582 across-genetic group BTT images. In contrast, BTT predictions using the BTI weights for the same number of samples showed more modest gains: a 2.5% increase in the mean and a 24.9% reduction in the standard deviation. The differences in average gains and variability are likely related to the BTT image acquis",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-11-26T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "Taurine"
+  ],
+  "summary_short": "This study investigated automatic ribeye area (REA) segmentation in zebuine and taurine cattle using Mask R-CNN architecture combined with a biologically informed data augmentation strategy (MDAGT) based on symmetry and homothety, designed to reflect Longissimus thoracis muscle morphology. A dataset of 1,662 images\u2026",
   "summary_source": "extractive"
  },
  {
@@ -4091,308 +4409,6 @@
   "tags": [],
   "topics": [],
   "summary_short": "Existing regulatory framework suggests payloads to be characterized for absorption, distribution, metabolism and elimination (ADME) like small molecule therapeutics.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/jca.70199",
-  "title": "The Place of Therapeutic Apheresis in Severe Immune-Related Adverse Events: A Scoping Review of Literature.",
-  "link": "https://doi.org/10.1002/jca.70199",
-  "abstract": "Immune checkpoint inhibitors (ICIs) have revolutionized the management of patients with cancer. However, they can induce breakdowns in immunologic tolerance, leading to autoimmune diseases, or immune related adverse events (irAEs). These irAEs can sometimes be life threatening, requiring aggressive management, such as immunosuppressant (IS) or even therapeutic apheresis (TA). TA, an extracorporeal circulation technique, may represent a therapeutic option for severe irAEs, reducing their severity and duration by removing ICIs, pathogenic antibodies or inflammatory cytokines, although its role in this situation remains underreported. We made scoping review to better identify the use of TA for managing severe irAEs. From January 2022 to August 2025, three databases were reviewed, for articles mentioning the use of TA in the event of immunotoxicity. Only case reports or case series were retained. A descriptive summary was produced in table forms. Between 2022 and 2025, 162 articles were identified, 34 articles concerning 42 patients treated for severe irAE via TA were included. The underlying cancers were mainly non-small cell lung cancer and melanoma, and 78% of patients were treated with monotherapy anti-PD(L)1. The main indications for TA were neurological (40.6%), overlap manifestations (23.8%), and hepatitis (21.4%), mainly highly severe. TA was most often used in rescue situations, that is, after failure of several lines of IS. Complications of TA were rare. Clinical improv",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Immune checkpoint inhibitors (ICIs) have revolutionized the management of patients with cancer. However, they can induce breakdowns in immunologic tolerance, leading to autoimmune diseases, or immune related adverse events (irAEs).",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/jcsm.70412",
-  "title": "Aquaporin-4 Orchestrates Muscle Cell Differentiation and Satellite Cell Preservation: A Novel Target in Age-Related Muscle Decline.",
-  "link": "https://doi.org/10.1002/jcsm.70412",
-  "abstract": "Background Impaired muscle regeneration is a key contributor to age-related muscle decline, yet the molecular mechanisms linking muscle water homeostasis to regenerative failure remain incompletely understood. Aquaporin-4 (AQP4), a major skeletal muscle water channel, may have functions beyond water transport that are relevant to muscle maintenance and repair. We investigated whether altered AQP4 expression contributes to age-related defects in skeletal muscle regeneration and whether AQP4 may represent a targetable pathway for muscle dysfunction associated with ageing. Methods Skeletal muscle from young adult (25-week; n = 9) and aged (85-week; n = 8) rats was analysed for extracellular and intracellular water content by bioimpedance. AQP4, AQP1 and myogenic markers were measured by Western blot. Satellite cells isolated from skeletal muscle were assessed for proliferation, differentiation and expression of differentiation markers. To define the mechanistic role of AQP4 in myogenesis, CRISPR-generated AQP4-silenced L6 rat myoblasts were evaluated for proliferation, differentiation, senescence and Akt/PKB signalling. Rescue experiments were performed by restoring AQP4 expression in silenced cells. Data are reported as mean \u00b1 SEM. Results Compared with young rats, aged rats showed an altered intracellular water-to-lean mass ratio (0.94 vs. 0.62, p Conclusions Reduced AQP4 expression is associated with impaired muscle regeneration and functional decline in aged skeletal muscle.",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [
-   "ageing",
-   "senescence"
-  ],
-  "topics": [],
-  "summary_short": "We investigated whether altered AQP4 expression contributes to age-related defects in skeletal muscle regeneration and whether AQP4 may represent a targetable pathway for muscle dysfunction associated with ageing. 0.62, p Conclusions Reduced AQP4 expression is associated with impaired muscle regeneration and\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.5414/cn112007",
-  "title": "Fracture incidence and mortality in kidney transplant recipients compared with waitlisted dialysis patients: A single-center retrospective analysis.",
-  "link": "https://doi.org/10.5414/cn112007",
-  "abstract": "Aims Kidney transplantation (KT) improves survival in end-stage renal disease (ESRD); however, the post-transplant fracture risk remains uncertain. This study aimed to compare the fracture incidence between kidney transplant recipients (KTRs) and waitlisted dialysis patients and to examine the association between fracture events and all-cause mortality in each group. Materials and methods This study included a single-center cohort of 504 KTRs and 423 waitlisted dialysis patients treated at a tertiary hospital in South Korea from 1998 to 2019. Fractures were identified through radiological report review, and mortality data were retrieved from medical records. Multivariate Cox regression models were used to evaluate mortality predictors, including fracture events, as covariates. Results The fracture incidence did not differ significantly between KTRs (9.1%) and dialysis patients (12.5%). Moreover, fractures were not significantly associated with increased mortality in either group (KTRs: hazard ratio (HR), 2.03; 95% confidence interval (CI), 0.62 - 6.67; p = 0.24; dialysis: HR, 0.97; 95% CI, 0.12 - 8.08; p = 0.98). Age was the strongest mortality predictor. Among KTRs, tacrolimus use was associated with lower mortality compared with cyclosporine (HR, 0.18; 95% CI, 0.05 - 0.66; p = 0.009). Conclusion KTRs have a fracture risk comparable to that of dialysis patients, and fractures were not significantly associated with mortality. The survival benefits of KT are driven by factors ",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Among KTRs, tacrolimus use was associated with lower mortality compared with cyclosporine (HR, 0.18; 95% CI, 0.05 - 0.66; p = 0.009). Conclusion KTRs have a fracture risk comparable to that of dialysis patients, and fractures were not significantly associated with mortality.",
-  "summary_source": "extractive"
- },
- {
-  "id": "https://europepmc.org/article/MED/43063382",
-  "title": "Survival From Profound Acidemia (pH &lt;6.8) in Metformin-Associated Lactic Acidosis: The Critical Role of Early Recognition With Early Dialysis.",
-  "link": "https://europepmc.org/article/MED/43063382",
-  "abstract": "Metformin-associated lactic acidosis (MALA) is a rare but potentially fatal complication of metformin therapy, particularly in patients with renal impairment. Despite its rarity, MALA carries significant mortality risk and requires prompt recognition and treatment. We report a case of severe MALA in a 67-year-old woman with type 2 diabetes mellitus and progressive neurocognitive decline who presented with altered mental status, severe metabolic acidosis, and acute kidney injury. Laboratory findings revealed profound lactic acidosis (lactate 22 mmol/L, peak 24 mmol/L), severe acidemia (pH <6.8), acute renal failure (creatinine 8.73 mg/dL), and a markedly elevated serum metformin level of 74 mcg/mL (reference range 1-2 mcg/mL). Collateral history suggested possible metformin toxicity. The patient was treated with continuous venovenous hemodiafiltration (CVVHDF), mechanical ventilation, and vasopressor support. She recovered fully with normalization of renal function and return to baseline neurological status by discharge. This case highlights the importance of medication reconciliation in patients with cognitive im- pairment, adherence to sick-day medication rules, and the critical role of early renal replacement therapy in MALA management. Despite the extremely elevated metformin level and severe acidemia, the patient achieved complete recovery, demonstrating the reversibility of MALA with appropriate intervention.",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [
-   "Metformin"
-  ],
-  "summary_short": "We report a case of severe MALA in a 67-year-old woman with type 2 diabetes mellitus and progressive neurocognitive decline who presented with altered mental status, severe metabolic acidosis, and acute kidney injury.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/bcpt.70333",
-  "title": "Development of a Clinical Decision Support Tool for Drug Dose Adjustment Based on Estimated Glomerular Filtration Rate.",
-  "link": "https://doi.org/10.1111/bcpt.70333",
-  "abstract": "",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/tpg2.70342",
-  "title": "Integrated transcriptomic and metabolite analysis reveals the role of AktADT8 in the biosynthesis of phenylalanine and its derivatives in Akebia trifoliata.",
-  "link": "https://doi.org/10.1002/tpg2.70342",
-  "abstract": "Arogenate dehydratase (ADT) is a key enzyme in plant phenylalanine (Phe) biosynthesis, providing precursors for protein and phenolic compounds. Akebia trifoliata is valued as a medicinal, fruit, and ornamental plant because of its abundance of Phe and derivatives. Among the 373 metabolites identified previously, 135 were phenolic compounds. Furthermore, analysis of 153 transcriptomic datasets from 53 samples across nine BioProjects revealed that AktADT3 and AktADT8 exhibited obvious stage-specific expression patterns. A total of 758 mutation sites were detected in AktADTs, with AktADT8 displaying a markedly higher proportion of synonymous variants. Co-expression analysis indicated that AktADT transcript abundance correlated significantly with the levels of 124 metabolites and 150 enzyme-encoding genes across five flavonoid biosynthesis pathways, with AktADT8 uniquely showing broad positive correlations across all pathways. Overexpression of AktADT6 and AktADT8 in Arabidopsis transformant lines presented significantly increased contents of Phe and flavonoids. Moreover, AktADT8 was uniquely characterized by two transcription start sites, and binding prediction suggested that MYB105 (where MYB is v-myb avian myeloblastosis viral oncogene homolog) could bind to the promoter region of AktADT8, whereas MYB21 could bind to the promoter regions of both AktADT8 and AktADTs8, thereby regulating their transcriptional activity. These findings highlight AktADT8 as a key candidate gene inv",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Overexpression of AktADT6 and AktADT8 in Arabidopsis transformant lines presented significantly increased contents of Phe and flavonoids.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.36721/pjps.2026.39.12.341.1",
-  "title": "&lt;b&gt;Glycated hemoglobin and retinal microvascular changes in type 2 diabetic retinopathy patients treated with metformin and/or insulin: A retrospective study&lt;/b&gt;.",
-  "link": "https://doi.org/10.36721/pjps.2026.39.12.341.1",
-  "abstract": "Background Diabetes retinopathy (DR) is the main blinding complication of type 2 diabetes (T2DM). Glycated hemoglobin (HbA1c) can reflect long-term blood glucose control and optical coherence tomography (OCT) can evaluate retinal microvessels. The effects of metformin and insulin regimens on microvascular structure are not yet clear. Objectives To explore the relationship between HbA1c levels and retinal microvascular changes in T2DM patients receiving metformin and/or insulin and to evaluate the impact of different hypoglycemic regimens on DR progression. Methods This retrospective study included T2DM patients with non\u2011proliferative DR treated between January 2023 and December 2024. After propensity score matching (PSM), 31 patients per group received metformin monotherapy (M), insulin\u2011based therapy (Ins), or combined therapy (M\u2011Ins). HbA1c, HbA1c variability (HbA1c\u2011SD), DR grade, central macular thickness (CMT), retinal nerve fiber layer (RNFL) thickness and superficial/deep capillary plexus (SCP/DCP) density were recorded at baseline, 1\u2011 and 2\u2011year follow\u2011up. Multiple linear regression and Cox regression were used. Results After 2 years, HbA1c and HbA1c\u2011SD decreased significantly in all groups (p 0.05). OCT showed reduced CMT/RNFL and increased SCP/DCP density in all groups (p Conclusion Metformin plus insulin was associated with greater HbA1c reduction, decreased glycemic variability and increased retinal vessel density and may thus slow DR progression. Both HbA1c-SD and ",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [
-   "Metformin"
-  ],
-  "summary_short": "OCT showed reduced CMT/RNFL and increased SCP/DCP density in all groups (p Conclusion Metformin plus insulin was associated with greater HbA1c reduction, decreased glycemic variability and increased retinal vessel density and may thus slow DR progression.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/nbm.70427",
-  "title": "Synthetic Data in MR Spectroscopy: Current Practices, Applications, and Considerations.",
-  "link": "https://doi.org/10.1002/nbm.70427",
-  "abstract": "Synthetic data generation has become an increasingly important component of methodological development in magnetic resonance spectroscopy (MRS), particularly in contexts where ground-truth in vivo measurements are limited, noisy, or inaccessible. This review provides a structured overview of current practices in synthetic MRS data generation, with emphasis on the physical, biochemical, and computational assumptions that underpin commonly used models. A decomposition of synthetic MRS data is presented in terms of core building blocks, including basis sets, signal formation models, and metabolite parameter distributions such as concentration and relaxation properties. This framework is extended to advanced components required for realistic data synthesis, including baseline and nuisance signals, spatial encoding effects such as coil sensitivities and field inhomogeneities, k-space sampling and gradient imperfections, as well as sample-specific and temporal dynamics. Beyond single-voxel modeling, synthetic data generation across multiple MRS modalities is discussed, including functional MRS, diffusion-weighted MRS, and spectroscopic imaging, with emphasis on modality-specific challenges such as physiological variability, motion, and confounding signal contributions. The role of synthetic data in clinical and preclinical research, acquisition optimization, software validation, and emerging artificial intelligence applications is further examined, with particular attention to doma",
-  "journal": "Taurine (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "This framework is extended to advanced components required for realistic data synthesis, including baseline and nuisance signals, spatial encoding effects such as coil sensitivities and field inhomogeneities, k-space sampling and gradient imperfections, as well as sample-specific and temporal dynamics.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/liv.70954",
-  "title": "Radiation-Induced Liver Disease: From Mechanistic Paradigms to Systems-Level Prevention and Management.",
-  "link": "https://doi.org/10.1111/liv.70954",
-  "abstract": "Radiation-induced liver disease (RILD) is a critical dose-limiting toxicity of abdominal tumour radiotherapy. Non-classical RILD (ncRILD)-characterized by poorly understood mechanisms, a paucity of biomarkers and limited therapeutic strategies-poses an urgent clinical challenge. Building on a systematic review of differences in clinical phenotypes, pathological processes and established mechanisms such as reactive oxygen species (ROS) overload-mediated DNA damage between classical and ncRILD, this review provides a comprehensive integration and in-depth analysis of three emerging pathogenic mechanisms: (1) m 6 A epigenetic modification drives innate immune dysregulation through the ALKBH5-HMGB1-STING axis (functionally validated in RILD models); (2) epidermal growth factor receptor (EGFR) emerges as a top-ranked hub protein in irradiated liver sinusoidal endothelial cells, suggesting a reversal from a protective signal to a pro-injury switch (proteomic evidence; functional validation pending); and (3) a proposed crosstalk among taurine metabolic dysregulation, ferroptosis and disulfidptosis, which may clarify the role of metabolic cell death in RILD progression (theoretical hypothesis). The review further analyzes bidirectional interactions between RILD and the liver microenvironment, tumour microenvironment and immune response and constructs an end-to-end management framework encompassing pharmacological prevention and treatment, precision radiotherapy and the three-tier pre",
-  "journal": "Taurine (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T22:22:05.408331+00:00",
-  "tags": [],
-  "topics": [
-   "Taurine"
-  ],
-  "summary_short": "Radiation-induced liver disease (RILD) is a critical dose-limiting toxicity of abdominal tumour radiotherapy. Non-classical RILD (ncRILD)-characterized by poorly understood mechanisms, a paucity of biomarkers and limited therapeutic strategies-poses an urgent clinical challenge.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1093/mrcr/rxag117",
-  "title": "Most severe TAFRO syndrome without proven iMCD responded to combination therapy with glucocorticoids, tocilizumab, rituximab and sirolimus: A Case Report.",
-  "link": "https://doi.org/10.1093/mrcr/rxag117",
-  "abstract": "TAFRO syndrome is a systemic inflammatory disease without established treatment strategy. Treatment generally involves immunosuppressive therapy, primarily with glucocorticoids and tocilizumab. A 45-year-old woman initially developed cough and fever, then worsening generalized fatigue. After failing to respond to antibiotics and becoming anuric, hemodialysis was initiated. The patient had marked pleural and abdominal effusions, hepatosplenomegaly, thrombocytopenia, markedly elevated inflammatory markers, hypoalbuminemia, renal dysfunction, and coagulation abnormalities. Bone marrow examination revealed megakaryocytosis and reticulofibrosis, so she met the diagnostic criteria for TAFRO syndrome. Although a lymph node biopsy could not be performed, the patient met other diagnostic criteria for idiopathic multicentric Castleman disease, and we diagnosed TAFRO with probable idiopathic multicentric Castleman disease. She also developed disseminated intravascular coagulation and was identified with the most severe form of TAFRO syndrome (severity Grade 5). High-dose glucocorticoids were started with tocilizumab and rituximab. However, there was little improvement in the patient's general condition, so we added sirolimus, an mTOR inhibitor. After that, a marked clinical response was observed and dialysis was discontinued. Remission was achieved through the continuation of glucocorticoids, tocilizumab, rituximab, and sirolimus. Although an increased level of IL-6 might be involved in",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T00:00:00+00:00",
-  "tags": [
-   "mtor"
-  ],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "Although an increased level of IL-6 might be involved in",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/ccr3.73987",
-  "title": "Non-Intestinal Adenocarcinoma Centered in the Middle Ear With Focal Mucinous Differentiation: A Rare Case Managed With Surgery and Adjuvant Radiotherapy.",
-  "link": "https://doi.org/10.1002/ccr3.73987",
-  "abstract": "A 68-year-old man with longstanding unilateral hearing loss and persistent otorrhoea was found to have a rare non-intestinal adenocarcinoma with focal mucinous differentiation centered in the middle ear. He underwent mastoidectomy and tympanomastoid surgery followed by adjuvant radiotherapy. More than 5 years later, he remains disease-free with persistent hearing loss.",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "A 68-year-old man with longstanding unilateral hearing loss and persistent otorrhoea was found to have a rare non-intestinal adenocarcinoma with focal mucinous differentiation centered in the middle ear.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1080/19490976.2026.2760043",
-  "title": "The gut\u2012kidney axis.",
-  "link": "https://doi.org/10.1080/19490976.2026.2760043",
-  "abstract": "Gut-kidney dialog is integral to the holobiont. This review explores the interactions between these two organ-systems across physicochemical, endocrine, immune, and metabolic levels. It is argued that the gut makes physiological concessions favoring the microbiota, which must be assured by the kidneys, extending the concept of renal homeostasis to holostasis . When considering pathological situations, three dimensions of the gut\u2012kidney axis are identified: (1) the gut causing kidney disease, (2) the effect of renal failure on the gut, and (3) the systemic effects of the gut in renal failure. Causal roles of the gut in enteric hyperoxaluria, IgA nephropathy and diabetic nephropathy are described. The impact of a uremic environment on the gut is discussed. Conversely the intestinal origins of uremic toxins and their impact on distant organs, including the kidneys themselves, are outlined. Special consideration is given to host-microbiota immune interactions, immunosuppressive therapy and kidney transplantation. Therapeutic interventions targeting the gut-kidney axis are appraised.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Gut-kidney dialog is integral to the holobiont. This review explores the interactions between these two organ-systems across physicochemical, endocrine, immune, and metabolic levels.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.jpba.2026.117809",
-  "title": "Integrated untargeted metabolomics and targeted uremic toxins-related metabolites analysis to explore the renoprotective mechanisms of Ophiocordyceps sinensis.",
-  "link": "https://doi.org/10.1016/j.jpba.2026.117809",
-  "abstract": "Ophiocordyceps sinensis (Berk.) G.H. Sung, J.M. Sung, Hywel-Jones & Spatafora (O. sinensis) is a traditional Chinese medicine long used for its kidney-tonifying properties and has been shown to ameliorate renal fibrosis. Uremic toxins are key drivers of renal fibrosis, yet the lack of analytical methods capable of simultaneously profiling uremic toxins and their pathway-related metabolites has hindered mechanistic investigation of O. sinensis. Here, a targeted parallel reaction monitoring (PRM) method for 56 uremic toxins-related metabolites was developed, validated, and applied in parallel with untargeted metabolomics using UHPLC-Q-Orbitrap high-resolution mass spectrometry. Separation was performed on a HILIC column in both positive and negative ionization modes. The method showed good linearity (R\u00b2 > 0.990), repeatability (intra-day CV < 10%; inter-day CV < 15%), and stability (CV < 15%), and was then applied to detect uremic toxins-related metabolites in plasma of a unilateral ureteral obstruction (UUO) mouse model treated with O. sinensis. O. sinensis improved renal function and attenuated histopathological injury in UUO mice, with inhibition of inflammatory cytokines, fibrotic markers, and TGF-\u03b2/Smad pathway. Untargeted and targeted analyses identified 54 and 36 differential metabolites, respectively, that were altered by UUO and restored by O. sinensis, with 20 metabolites shared and showing consistent trends across both approaches. Key uremic toxins and precursors, in",
-  "journal": "Taurine (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-22T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Taurine"
-  ],
-  "summary_short": "O. sinensis improved renal function and attenuated histopathological injury in UUO mice, with inhibition of inflammatory cytokines, fibrotic markers, and TGF-\u03b2/Smad pathway.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s40199-026-00673-3",
-  "title": "Recognition and management of semaglutide overdose and intoxi\u200bcation: a narrative review for clinicians.",
-  "link": "https://doi.org/10.1007/s40199-026-00673-3",
-  "abstract": "Semaglutide has moved within a few years from a niche glucose-lowering agent to one of the most widely dispensed medicines in high-income countries, and reported excessive exposures have risen in parallel. This review sets out a practical framework for recognising and managing semaglutide overdose, and distinguishes recommendations supported by published overdose evidence from those resting on pharmacological reasoning or general toxicology practice. PubMed/MEDLINE, Embase and Web of Science were searched from January 2005 to July 2026 for English-language human studies of semaglutide pharmacology, safety and excessive exposure, supplemented by reference lists and regulatory agency publications. Randomised trials and meta-analyses were prioritised for statements about incidence; case reports, case series and poison centre or pharmacovigilance analyses informed the description of the overdose syndrome itself. The dominant toxidrome is gastrointestinal and protracted, with nausea, repetitive vomiting, abdominal pain and anorexia persisting for days to weeks because the terminal elimination half-life approaches one week. Volume depletion, electrolyte derangement and acute kidney injury drive serious outcome. Hypoglycaemia is uncommon in isolated overdose because insulinotropic action is glucose-dependent, but it matters with concomitant insulin or sulfonylurea therapy, in non-diabetic individuals, and where a falsified product contains insulin. Pancreatitis, euglycaemic ketoacid",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Semaglutide has moved within a few years from a niche glucose-lowering agent to one of the most widely dispensed medicines in high-income countries, and reported excessive exposures have risen in parallel. This review sets out a practical framework for recognising and managing semaglutide overdose, and distinguishes\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s10974-026-09744-z",
-  "title": "Electrical pulse stimulation of skeletal muscle in vitro: A systematic review of the methods used to mimic exercise.",
-  "link": "https://doi.org/10.1007/s10974-026-09744-z",
-  "abstract": "Background The use of electrical pulse stimulation (EPS) as a method to induce contractions in cultured skeletal muscle has experienced rapid growth in recent years. Despite evidence demonstrating its utility in replicating some acute and chronic adaptations to exercise observed in vivo, there is a lack of evidence concerning the optimal parameters necessary to induce specific molecular adaptations. Methods This systematic review adhered to the Preferred Reporting Systems for Systematic Reviews. Eligible studies were published in English within peer-reviewed articles. Searches were executed in three databases, with an additional search for grey literature conducted on Google Scholar. Studies investigating chronic EPS in C2C12, and primary human muscle cells were incorporated. Results One hundred and twenty-seven studies spanning over twenty years of research fulfilled the criteria of this review. Outcome measures were categorised into distinct groups: Morphology, gene expression, protein abundance and/or activity, mitochondrial content/function, contractile function, metabolic changes, and cell viability. Conclusions EPS is effective in inducing a generalised exercise-like response in cultured muscle cells. However, unlike exercise in vivo, the observed molecular responses divergent in endurance/resistance exercises do not occur. Instead, both AKT/mTOR and AMPK/PGC-1\u03b1 molecular pathways are activated concurrently across a wide range of stimulation durations and intensities. T",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [
-   "exercise",
-   "mtor"
-  ],
-  "topics": [],
-  "summary_short": "Background The use of electrical pulse stimulation (EPS) as a method to induce contractions in cultured skeletal muscle has experienced rapid growth in recent years. Despite evidence demonstrating its utility in replicating some acute and chronic adaptations to exercise observed in vivo, there is a lack of evidence\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.jtct.2026.11.042",
-  "title": "Minimally genotoxic conditioning increases donor chimerism in a mismatched murine transplant model for sickle cell disease.",
-  "link": "https://doi.org/10.1016/j.jtct.2026.11.042",
-  "abstract": "Sickle cell disease (SCD) causes severe complications, organ damage, and premature death, with hematopoietic cell transplantation (HCT) being the only curative option. Myeloablative conditioning (MAC) is used for traditional allogeneic HCT and autologous gene therapies, but it is often too toxic for adults with organ damage. Non-myeloablative (NMA) haploidentical HCT can expand the donor pool and be applied to patients with organ impairment. Still, two major concerns face NMA haploidentical HCT: graft failure and recipient-derived hematologic malignancies. Therefore, our aim has shifted towards maximizing donor chimerism levels. This work explores non-genotoxic antibody-based conditioning in a mismatched murine HCT model for SCD. We targeted two cell-surface receptors: CD45, a pan-hematopoietic cell marker, and CD117, a receptor expressed mainly on hematopoietic stem and progenitor cells. Saporin (sap), the drug payload, is released intracellularly, halting protein synthesis and inducing cell death. Our base conditioning regimen also included post-transplant cyclophosphamide (PT-Cy) and sirolimus. We utilized an allogeneic murine HCT model in which female donor Balb/c bone marrow (BM) cells were transplanted into female C57Bl/6J recipients. Peripheral blood (PB) analysis showed that conjugated antibodies successfully induced mixed chimerism, whereas the naked version failed. Long-term follow-up (24 weeks) showed that only CD45-sap exhibited an upward trajectory of PB total, B",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "Sickle cell disease (SCD) causes severe complications, organ damage, and premature death, with hematopoietic cell transplantation (HCT) being the only curative option. Myeloablative conditioning (MAC) is used for traditional allogeneic HCT and autologous gene therapies, but it is often too toxic for adults with organ\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.jpedsurg.2026.163602",
-  "title": "Retrospective cohort analysis of spontaneous regression in pediatric lymphatic malformations and its role in modern multidisciplinary approach.",
-  "link": "https://doi.org/10.1016/j.jpedsurg.2026.163602",
-  "abstract": "Background Lymphatic malformations (LMs) often require active treatment, including sclerotherapy, surgery, or sirolimus. However, some lesions regress spontaneously, and factors associated with spontaneous regression remain incompletely undefined. In this study, we aimed to investigate the incidence, timing, and predictors of spontaneous regression in pediatric LMs. Methods We retrospectively reviewed 118 patients diagnosed with LMs before 20 years of age and by 2025 who had documented outpatient follow-up and/or treatment at our institution between January 2007 and April 2026. Spontaneous regression was defined as a >50% reduction in lesion volume without standard LMs-directed treatment, with no clinically significant symptoms, only minimal residual cosmetic concern, and no active treatment considered necessary; regression was confirmed by MRI in all cases. Logistic regression was performed to identify associated factors. Cumulative incidence of spontaneous regression was estimated using a competing-risks approach, with initiation of LMs-directed treatment before regression as a competing event. Results Spontaneous regression occurred in 43 of 118 patients (36.4%), including 33 of 59 macrocystic lesions (55.9%) versus 10 of 59 non-macrocystic lesions (16.9%). Macrocystic morphology remained significantly associated with regression after multivariable adjustment (odds ratio, 5.11; 95% confidence interval, 1.94-13.45; p Conclusions Spontaneous regression occurred in a substant",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "However, some lesions regress spontaneously, and factors associated with spontaneous regression remain incompletely undefined. Macrocystic morphology remained significantly associated with regression after multivariable adjustment (odds ratio, 5.11; 95% confidence interval, 1.94-13.45; p Conclusions Spontaneous\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1080/00365521.2026.2766470",
-  "title": "Topical tacrolimus achieves clinical remission but only marginally delays onset of advanced therapy in chronic proctitis: a dual center retrospective cohort study.",
-  "link": "https://doi.org/10.1080/00365521.2026.2766470",
-  "abstract": "Background Topical tacrolimus (TT) is an off-label treatment for chronic refractory proctitis and may represent an alternative to advanced therapies, which can be limited by costs, systemic adverse effects, and patient preferences. However, evidence regarding its ability to delay escalation to advanced therapies is limited. Methods We conducted a retrospective cohort study at two Danish IBD centers and included all patients with ulcerative proctitis treated with TT between 2022 and 2025. Treatment efficacy was assessed by bowel movements and rectal bleeding before and after treatment. Remission was defined as Results Thirteen patients were included, receiving 17 courses of TT (duration 8 weeks) with a median follow-up of 644 days (IQR 447-779). Clinical remission at the end of treatment was achieved in 9 (53%) courses. Bowel movements decreased significantly in patients attaining remission (from 6 to 1 vs. 6 to 6, p = 0.01), as did the proportion of patients reporting rectal bleeding (78% to 0% vs. 75% to 50%, p = 0.009) and fecal calprotectin (465 mg/kg to 74 vs. 295 mg/kg to 1,470, p = 0.03). Mild adverse events were reported in 4 patients. Time to escalation to advanced therapy was median 31 days for patients attaining remission (IQR 0-174) vs. 0 (0-0) for non-remission ( p = 0.03). Only 2 (22%) TT ending in remission were not escalated to advanced therapies. Conclusion TT demonstrated short-term clinical efficacy and favorable safety in refractory chronic proctitis but on",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Background Topical tacrolimus (TT) is an off-label treatment for chronic refractory proctitis and may represent an alternative to advanced therapies, which can be limited by costs, systemic adverse effects, and patient preferences. However, evidence regarding its ability to delay escalation to advanced therapies is\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.15403/jgld-6926",
-  "title": "Effects of Liraglutide as Add-on to Metformin on Hepatic Steatosis and Fibrosis in Patients with Prediabetes and MASLD: A Retrospective Cohort Study.",
-  "link": "https://doi.org/10.15403/jgld-6926",
-  "abstract": "Background and aims The coexistence of prediabetes and metabolic dysfunction-associated steatotic liver disease (MASLD) is common and accelerates metabolic and hepatic complications. This study evaluated the effects of liraglutide on hepatic steatosis and fibrosis in patients with prediabetes and MASLD. Methods This retrospective cohort study included 263 patients with prediabetes and MASLD who received either liraglutide plus metformin (liraglutide group, n=142) or metformin alone (control group, n=121) for 12 months. Primary outcomes were changes in controlled attenuation parameter (CAP), liver stiffness measurement (LSM), Fibrosis-4 (FIB-4) index, and non-alcoholic fatty liver disease fibrosis score (NFS). Secondary outcomes included anthropometric measurements, glycemic parameters, lipid profiles, and liver enzymes. Results After 12 months of treatment, CAP values decreased significantly in both groups (both p 0.05). The liraglutide group achieved significantly greater improvements in body weight, waist circumference, glycemic parameters [fasting plasma glucose (FPG), glycated hemoglobin (HbA1c), fasting insulin, homeostasis model assessment of insulin resistance (HOMA-IR)], triglycerides, and non-high-density lipoprotein (HDL) cholesterol compared to the control group (all p Conclusions In patients with prediabetes and MASLD, 12-month liraglutide as add-on therapy to metformin was associated with significant improvements in hepatic steatosis and liver stiffness measureme",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1",
-   "Metformin"
-  ],
-  "summary_short": "The liraglutide group achieved significantly greater improvements in body weight, waist circumference, glycemic parameters [fasting plasma glucose (FPG), glycated hemoglobin (HbA1c), fasting insulin, homeostasis model assessment of insulin resistance (HOMA-IR)], triglycerides, and non-high-density lipoprotein (HDL)\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1186/s11671-026-05177-2",
-  "title": "Research progress and clinical prospects of sonodynamic therapy in cancer treatment.",
-  "link": "https://doi.org/10.1186/s11671-026-05177-2",
-  "abstract": "Sonodynamic therapy (SDT) uses ultrasound and a sensitizer to generate cytotoxic chemistry at depths inaccessible to most light-based treatments. Nanomaterial studies have broadened this idea from local reactive oxygen species (ROS) production to delivery, microenvironment remodeling, and immune priming, while published human studies remain small. This focused narrative review connects acoustic and sensitizer mechanisms to three interacting barriers: oxygen scarcity limits some ROS routes, glutathione-centered defenses buffer oxidative injury, and an immunosuppressive niche interrupts the passage from tumor injury to effective immunity. We compare representative oxygen-supplying, redox-active, and immunomodulatory platforms according to the mechanism and model tested and distinguish markers of regulated cell death from experiments that establish causal contribution. In animals, SDT with checkpoint blockade has controlled untreated lesions in selected models, but immune biomarkers, distant-lesion effects, and rechallenge protection are separate levels of evidence. Early glioma reports using 5-aminolevulinic acid or other porphyrin sensitizers provide tissue pharmacodynamic and safety observations alongside a small pilot with predominantly progressive disease; none establishes a survival benefit. Registered brain and non-CNS combination protocols extend the clinical questions without supplying outcomes. We argue for mechanism-matched platform design, measured target ultrasound ",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Sonodynamic therapy (SDT) uses ultrasound and a sensitizer to generate cytotoxic chemistry at depths inaccessible to most light-based treatments. Nanomaterial studies have broadened this idea from local reactive oxygen species (ROS) production to delivery, microenvironment remodeling, and immune priming, while\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1253/circj.cj-26-0448",
-  "title": "Impact of Semaglutide on Cardiovascular Risk - Investigation of the Japanese Population in the SELECT Trial.",
-  "link": "https://doi.org/10.1253/circj.cj-26-0448",
-  "abstract": "Background In the international SELECT trial (NCT03574597), the glucagon-like peptide-1 receptor agonist semaglutide reduced the risk of major adverse cardiovascular events (MACE) by 20% vs. placebo in individuals with overweight/obesity (body mass index \u226527 kg/m 2 ) without diabetes. This exploratory subgroup analysis of the SELECT dataset investigated the effect of semaglutide on cardiovascular outcomes in Japanese individuals (Japanese population) and an indication population meeting Japanese criteria for subcutaneous semaglutide 2.4 mg for the treatment of obesity. Methods and results Participants were randomly allocated to once-weekly subcutaneous semaglutide 2.4 mg or placebo, alongside standard of care. The primary cardiovascular endpoint was time to first event adjudication committee-confirmed MACE. There were 357 participants (semaglutide, n=177; placebo, n=180) in the Japanese population and 15,903 (semaglutide, n=7,963; placebo, n=7,940) in the indication population. In the Japanese population, MACE were observed in 10 and 16 participants in the semaglutide and placebo groups, respectively (hazard ratio 0.61; 95% confidence interval 0.27-1.32), directionally consistent with the SELECT population. MACE risk reduction in the indication population followed a similar trend. Changes in secondary cardiovascular and metabolic outcomes favored semaglutide over placebo in both populations. Safety outcomes were consistent with the SELECT population. Conclusions In this explo",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-11-21T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Background In the international SELECT trial (NCT03574597), the glucagon-like peptide-1 receptor agonist semaglutide reduced the risk of major adverse cardiovascular events (MACE) by 20% vs. placebo in individuals with overweight/obesity (body mass index \u226527 kg/m 2 ) without diabetes.",
   "summary_source": "extractive"
  }
 ]
