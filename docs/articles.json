@@ -1,5 +1,140 @@
 [
  {
+  "id": "10.1111/imr.70202",
+  "title": "Through the Lens of Inflammaging: How the Aging Immune System Shapes Sepsis and Severe COVID-19.",
+  "link": "https://doi.org/10.1111/imr.70202",
+  "abstract": "The aging immune system is caught in a paradox. It is chronically activated yet progressively less able to mount a coordinated response, a combination captured by the paired concepts of inflammaging and immunosenescence. In this review we argue that this same combination is not confined to old age but forms the mechanistic core of two of the most consequential acute syndromes in clinical medicine, namely bacterial sepsis and severe COVID-19. We propose that inflammaging is best understood not as one risk factor among many but as the biological substrate on which these acute events unfold, and that the events in turn leave a durable imprint that further accelerates immune aging. Reading the three states together, we define four shared mechanistic axes. These are inflammasome-driven innate hyperactivation, emergency myelopoiesis superimposed on a clonally altered marrow, adaptive exhaustion and immunoparalysis, and endothelial immunothrombosis. For each axis we show how it is modulated by age. We give particular attention to clonal hematopoiesis of indeterminate potential as the molecular bridge that connects an aging bone marrow to both chronic low-grade inflammation and acute immune collapse. Finally, we consider why a geroscience-framed therapeutic strategy, one that targets the aging process itself, may offer a common route to better outcomes across all three conditions.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-15T15:31:08.682483+00:00",
+  "tags": [
+   "aging",
+   "geroscience",
+   "inflammaging"
+  ],
+  "topics": [],
+  "summary_short": "For each axis we show how it is modulated by age.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70869",
+  "title": "Metabolic Vulnerability Index and Genetic Predisposition in Relation to Cognitive Function, Brain Structure, and Incident Dementia: A Prospective Cohort Study",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70869?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-15T08:02:07+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70891",
+  "title": "How Aging Evolved and Individuals Age: From Theories to Practice",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70891?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-15T07:45:38+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70880",
+  "title": "Age\u2010Related Alterations in Osteochondral Remodeling of Fracture Healing Illustrated by Mass Spectrometry Imaging",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70880?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-15T07:37:45+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "https://www.nature.com/articles/s43587-026-01280-2",
+  "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer\u2019s phenotyping to global cohorts",
+  "link": "https://www.nature.com/articles/s43587-026-01280-2",
+  "abstract": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2 Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in nearly 19,000 individuals, improving the performance and interpretability of proteomics-based Alzheimer\u02bcs disease classification.",
+  "journal": "Nature Aging",
+  "publisher": "Nature Portfolio",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2 Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in nearly 19,000 individuals, improving the performance and interpretability of proteomics-based\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11357-026-02716-8",
+  "title": "Social vulnerability in later life: neurostructural correlates and psychobehavioral pathways",
+  "link": "https://link.springer.com/article/10.1007/s11357-026-02716-8",
+  "abstract": "Social vulnerability is an atypical trajectory of social adaptation in later life, characterized by perceived loneliness that exceeds objective levels of social isolation. While social vulnerability is increasingly recognized as a clinical indicator of health risk, its neurostructural basis and associated psychobehavioral pathways remain unclear. This study combined structural magnetic resonance imaging (sMRI) and diffusion-tensor imaging (DTI) features from three independent, cross-cultural datasets from China and the United States ( N = 225). Multiple machine-learning algorithms were used to identify key neurostructural features of social vulnerability. Generalized additive models (GAMs) explored pathways linking psychobehavioral factors to social vulnerability via these neurostructural features. Five key neurostructural features were identified, yielding a model with training and testing AUCs of 0.861 and 0.730, respectively. These features included left superior frontal sulcal surface area (lSFS_SA), right middle frontal sulcal mean curvature (rMFS_MC), left anterior circular insular sulcal volume (lACIS_Vol), and fractional anisotropy of the pontine crossing tract (PCT_FA) and left corticospinal tract (lCST_FA). Meta-analytic decoding indicated that these features are primarily implicated in cognitive-emotional processing. rMFS_MC was associated with depressive symptoms ( r = \u22120.21), social anxiety ( r = \u22120.23), perceived stress ( r = \u22120.22), and extraversion ( r = 0.23)",
+  "journal": "GeroScience",
+  "publisher": "Springer",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Meta-analytic decoding indicated that these features are primarily implicated in cognitive-emotional processing. rMFS_MC was associated with depressive symptoms ( r = \u22120.21), social anxiety ( r = \u22120.23), perceived stress ( r = \u22120.22), and extraversion ( r = 0.23)",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s11357-026-02712-y",
+  "title": "Do sleep duration and insomnia increase the risk of impaired intrinsic capacity in older adults? findings from the ELSA study",
+  "link": "https://link.springer.com/article/10.1007/s11357-026-02712-y",
+  "abstract": "Evidence on how sleep disorders affect the decline in intrinsic capacity (IC) in older adults is limited. The objective of this study is to analyse whether insomnia symptoms and short or long sleep duration are associated with a greater decline in IC. A total of 2002 individuals were included. All participants were from the English Longitudinal Study of Ageing (ELSA), aged 60 years or older, and without impaired IC at baseline. IC was defined according to the model proposed by the World Health Organization. Insomnia symptoms (IS) were assessed using a questionnaire adapted from Jenkins. Sleep duration (SD) was categorised as short (\u2264 5 h), normal (&gt; 5 and &lt; 9 h), or long (\u2265 9 h). Linear mixed models, adjusted for sociodemographic, behavioural, clinical, and anthropometric characteristics, were used to analyse IC trajectories as a function of IS and SD over an 8-year follow-up period. Over time, participants with IS had greater IC decline (\u22120.011 points/year; 95% CI = \u22120.020 to \u22120.002) than those without IS. Similarly, participants with short SD (\u22120.021 points/year; 95% CI = \u22120.037 to \u22120.005) and long SD (\u22120.037 points/year; 95% CI = \u22120.058 to \u22120.016) had greater IC decline than those with normal SD. Insomnia symptoms and short and long sleep duration are associated with greater decline in IC among older adults. Therefore, sleep health may play an important role in this decline and in healthy ageing.",
+  "journal": "GeroScience",
+  "publisher": "Springer",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [
+   "ageing",
+   "sleep"
+  ],
+  "topics": [],
+  "summary_short": "The objective of this study is to analyse whether insomnia symptoms and short or long sleep duration are associated with a greater decline in IC. Insomnia symptoms and short and long sleep duration are associated with greater decline in IC among older adults.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1302/2633-1462.712.bjo-2026-0130",
+  "title": "The effect of ropivacaine local anaesthetic on the compressive properties of polymethyl methacrylate bone cement.",
+  "link": "https://doi.org/10.1302/2633-1462.712.bjo-2026-0130",
+  "abstract": "Polymethylmethacrylate (PMMA) bone cement is used routinely in cemented arthroplasty. Local infiltration analgesia with ropivacaine is widely administered perioperatively and may come into contact with curing cement. The aim of this study was to determine whether initial exposure of PMMA to ropivacaine during curing affects its compressive properties, and to probe any associated molecular structural changes using Raman spectroscopy. Cylindrical PMMA specimens (12 mm \u00d7 6 mm; n = ten per group) were prepared under three conditions: air; foetal bovine serum; and ropivacaine hydrochloride (2 mg/ml), followed by foetal bovine serum from day 1. Specimens were tested in uniaxial compression at day 1 and day 28 to determine ultimate compressive strength (UCS) and compressive modulus (Young's modulus (YM)) by two-way analysis of variance with Tukey post-hoc testing. Raman spectroscopy was performed to probe molecular structural changes. At day 28, UCS and YM of the Serum + local anaesthetic (LA) group (91.83 MPa (SD 8.31); 1.35 GPa (SD 0.14)) were significantly reduced compared with the Air group (109.16 MPa (SD 5.67); 1.83 GPa (SD 0.30); p < 0.001). Although no significant difference was detected between Serum and Serum + LA groups, the UCS and YM of LA cured PMMA was diminished compared with serum alone. Raman spectroscopy demonstrated CH\u2083 peak broadening in the Serum + LA group, indicating increased molecular structural disorder. Initial ropivacaine exposure during curing significa",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "At day 28, UCS and YM of the Serum + local anaesthetic (LA) group (91.83 MPa (SD 8.31); 1.35 GPa (SD 0.14)) were significantly reduced compared with the Air group (109.16 MPa (SD 5.67); 1.83 GPa (SD 0.30); p < 0.001). Raman spectroscopy demonstrated CH\u2083 peak broadening in the Serum + LA group, indicating increased\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70884",
+  "title": "Integrative Multi\u2010Omics Identifies an Acute Fasting\u2013ADH1B Axis Linked to Human Longevity Resilience",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70884?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-14T19:04:15+00:00",
+  "tags": [
+   "aging",
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1016/j.lanhl.2026.100941",
   "title": "A next-generation electronic frailty index leveraging deep learning on unstructured health records extends risk prediction across the full frailty spectrum: a population-based study in Finland.",
   "link": "https://doi.org/10.1016/j.lanhl.2026.100941",
@@ -171,6 +306,21 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1111/acel.70886",
+  "title": "Mapping Metabolic Aging and Disease\u2010Associated Acceleration Using an Interpretable NMR\u2010Based Clock",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70886?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-14T11:35:47+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1242/jeb.252821",
   "title": "Decoupling glycation from mortality: Glucose, but not methylglyoxal, reduces survival in zebra finches.",
   "link": "https://doi.org/10.1242/jeb.252821",
@@ -231,6 +381,163 @@
    "Metformin"
   ],
   "summary_short": "Polycystic ovary syndrome (PCOS) is a common cause of infertility and is associated with ovulatory dysfunction and impaired endometrial receptivity. Endometrial thickness increased significantly over time and was greater in the intervention group than in the control group (p 0.05).",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.dental.2026.12.006",
+  "title": "Genistein as a natural dual-functional biomodifier to enhance the dentin bonding durability.",
+  "link": "https://doi.org/10.1016/j.dental.2026.12.006",
+  "abstract": "Hydrolytic and enzymatic degradation of the hybrid layer impairs the longevity of resin-dentin bonding. This study evaluated the potential of genistein (Gen) pretreatment to enhance bond durability through simultaneous collagen crosslinking and endogenous protease inhibition. Acid-etched human dentin was pretreated with Gen solutions (0.1%, 0.5%, or 1%), alongside untreated and solvent controls. Microshear bond strength (\u03bcSBS) and failure modes were assessed immediately and after 10,000 thermocycles. The bonding interfaces were characterized using contact angle measurements, confocal laser scanning microscopy (CLSM), and field-emission scanning electron microscopy (FE-SEM). Collagen crosslinking efficacy and enzymatic resistance were evaluated via attenuated total reflectance-Fourier transform infrared spectroscopy (ATR-FTIR), ninhydrin assay and hydroxyproline (HYP) release. Endogenous proteolytic activity was assessed using in situ zymography. Molecular interactions between Gen and collagen, MMP-2, MMP-8, and MMP-9 were explored by molecular docking. Cytotoxicity to human dental pulp cells (hDPCs) was evaluated using a Cell Counting Kit-8 (CCK-8) assay and live/dead staining. Non-aged groups exhibited comparable \u03bcSBS across all treatments (P > 0.05). Following thermocycling, the 0.5% Gen group maintained its immediate \u03bcSBS without significant reduction (P > 0.05), accompanied by reduced interfacial nanoleakage. Conversely, the 1% Gen group exhibited significantly compromise",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Following thermocycling, the 0.5% Gen group maintained its immediate \u03bcSBS without significant reduction (P > 0.05), accompanied by reduced interfacial nanoleakage.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1136/bmjopen-2026-120180",
+  "title": "Who needs to lead? Dimensions of leadership for system-wide integrated behavioural health adoption: a qualitative study of national experts.",
+  "link": "https://doi.org/10.1136/bmjopen-2026-120180",
+  "abstract": "Integrated behavioural health (IBH) is a complex primary care redesign concept that requires the effective collaboration of behavioural health and primary care providers to holistically care for patients with multiple morbidities. Despite strong evidence supporting its benefits, IBH has not been widely adopted across US health systems. The literature indicates that limited influence among those with IBH responsibility and expertise, as well as limited understanding and sponsorship from those engaged in organisational/executive leadership, are key barriers to successful IBH adoption. The study objective is to identify who needs to lead IBH implementation to achieve system-wide adoption. Qualitative study using in-depth interviews. Rapid analysis and immersion-crystallisation were conducted throughout data collection to ensure thematic saturation and identify themes. Individual virtual interviews from August 2024 to April 2025. National sample of IBH leaders and experts (n=41) from a wide range of healthcare organisation types. Interviewees identified multiple dimensions of leadership necessary to institute system-wide IBH adoption, which are critical to developing a shared mental model. First, leaders from primary care and behavioural health must work together. Second, leaders must be engaged at the individual clinic and system levels. Third, there must be engagement from the health system's C-suite leaders. Systems where IBH has not been sustained lacked critical C-suite enga",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "The literature indicates that limited influence among those with IBH responsibility and expertise, as well as limited understanding and sponsorship from those engaged in organisational/executive leadership, are key barriers to successful IBH adoption.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.envpol.2026.129760",
+  "title": "Gene-environment interactions between urinary metal exposures and PLA2R1 polymorphisms in primary membranous nephropathy.",
+  "link": "https://doi.org/10.1016/j.envpol.2026.129760",
+  "abstract": "Primary membranous nephropathy (PMN) is hypothesized to result from the interaction between genetic susceptibility particularly polymorphisms of the phospholipase A2 receptor 1 (PLA2R1) gene and environmental factors. However, the combined effects of metal exposure and PLA2R1 variants on PMN risk remain largely unknown. This hospital-based case-control study enrolled 125 PMN patients and 375 healthy controls. Urine levels of 16 metals were measured via Inductively Coupled Plasma Mass Spectrometry (ICP-MS). Eight functional single nucleotide polymorphisms (SNPs) in the PLA2R1 gene (rs16844715, rs2715918, rs1511223, rs3749117, rs3749119, rs3828323, rs4664308, and rs4665143) were genotyped by Sanger sequencing. Associations and interactions were analyzed using logistic regression, weighted quantile sum (WQS) regression, extreme gradient boosting (XGBoost), the least absolute shrinkage and selection operator (LASSO), and multiplicative and additive interaction models. This study observed that in the mixed metal exposure model, elevated urinary concentrations of strontium (Sr), arsenic (As), rubidium (Rb), selenium (Se), nickel (Ni), and cobalt (Co) were associated with reduced risk of PMN (weight \u2265 0.02), whereas increased concentrations of chromium (Cr), cadmium (Cd), tungsten (W), manganese (Mn), and zinc (Zn) were correlated with higher PMN risk (weight \u2265 0.02). Multi-method screening identified Cr, Zn, Rb, Sr, and Cd as key metals associated with PMN. The PLA2R1 SNPs rs374911",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "This study observed that in the mixed metal exposure model, elevated urinary concentrations of strontium (Sr), arsenic (As), rubidium (Rb), selenium (Se), nickel (Ni), and cobalt (Co) were associated with reduced risk of PMN (weight \u2265 0.02), whereas increased concentrations of chromium (Cr), cadmium (Cd), tungsten\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.annepidem.2026.110343",
+  "title": "Association of Dietary Fiber Intake and Clinically Adjudicated Cognitive Impairment in Postmenopausal Women.",
+  "link": "https://doi.org/10.1016/j.annepidem.2026.110343",
+  "abstract": "Over 57 million individuals worldwide live with dementia, and in the US, it is estimated to affect 4.2% of women aged 65+ (vs. 3.8% of men). Several cross-sectional studies have demonstrated that higher fiber intake is associated with better cognitive function, however, results from prospective studies are mixed. We aimed to evaluate the association between dietary fiber intake with risk of mild cognitive impairment (MCI), probable dementia, and any cognitive impairment (MCI or probable dementia) in a sample of postmenopausal women. Participants from the Women's Health Initiative Memory Study (WHIMS) were included in analyses. Cognitive impairment was clinically adjudicated; in-person evaluations took place annually from 1996-2008, after which a neuropsychological battery was administered via telephone until 2021. Dietary fiber intake was measured once, at study enrollment, using a food frequency questionnaire. Cox proportional hazards regression was used to estimate hazards ratios and 95% confidence intervals for any cognitive impairment, MCI, and probable dementia, by quintiles of dietary fiber intake. In multivariable-adjusted models, no significant associations were observed between total, soluble, or insoluble dietary fiber intake and any cognitive outcome across intake quintiles. Dietary fiber was not associated with cognitive impairment in postmenopausal women participating in WHIMS.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Several cross-sectional studies have demonstrated that higher fiber intake is associated with better cognitive function, however, results from prospective studies are mixed. Dietary fiber was not associated with cognitive impairment in postmenopausal women participating in WHIMS.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.bcp.2026.118732",
+  "title": "An \u03b1,\u03c9-Disubstituted polyamine derivative exhibits antiplatelet activity by modulating calcium dynamics and mitochondrial bioenergetics.",
+  "link": "https://doi.org/10.1016/j.bcp.2026.118732",
+  "abstract": "Although endogenous polyamines such as spermine modulate platelet function and mitochondrial homeostasis, the antiplatelet potential and mechanisms of synthetic polyamine derivatives remain poorly understood. A library of 51 spermine-related polyamine derivatives was screened for cytotoxicity and antiplatelet activity. Polyamine 21 emerged as the most potent antiplatelet derivative, inhibiting collagen- and thrombin-induced aggregation with IC50 values of 8.02 \u00b1 2.31 and 32.69 \u00b1 5.07 \u00b5M, respectively. Its inhibitory activity against collagen was maintained in platelet-rich plasma, whereas ADP-induced aggregation was unaffected. At 10 \u00b5M, polyamine 21 reduced collagen-induced P-selectin and CD63 surface expression, fibrinogen binding, and thrombus formation under arterial flow. Mechanistically, polyamine 21 decreased basal cytosolic calcium concentration and attenuated collagen-induced calcium mobilization. Bioenergetic analyses revealed modest changes in mitochondrial ATP production without major alterations in respiratory capacity, mitochondrial membrane potential, or coupling efficiency. Although polyamine 21 increased mitochondrial reactive oxygen species (mtROS), a mitochondria-targeted antioxidant failed to reverse its antiplatelet activity, ruling out a mtROS-driven mechanism. Instead, polyamine 21 emerges as a novel spermine-related antiplatelet compound that suppresses platelet activation and thrombus formation primarily by diminishing collagen-evoked cytosolic calciu",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "At 10 \u00b5M, polyamine 21 reduced collagen-induced P-selectin and CD63 surface expression, fibrinogen binding, and thrombus formation under arterial flow. Although polyamine 21 increased mitochondrial reactive oxygen species (mtROS), a mitochondria-targeted antioxidant failed to reverse its antiplatelet activity, ruling\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1088/1741-2552/aece37",
+  "title": "Systematic Errors in DC Offset Measurement and Mitigation at Neurostimulation Electrodes: Causes, Implications and Solutions.",
+  "link": "https://doi.org/10.1088/1741-2552/aece37",
+  "abstract": "Objective. Neuromodulation therapies are becoming increasingly common as a therapeutic strategy to treat neurological disorders and deficits. Despite their widespread use, the frameworks used to evaluate device longevity and electrochemical safety are limited, producing variable results for platinum (Pt) electrodes across studies. In addition, next-generation neuromodulation electrodes like thin-film microelectrode arrays (TFMEAs) are more prone to failure by virtue of their smaller size, higher edge to bulk ratios, and greater sensitivity to electrochemical dissolution processes. Two potential contributors to the variability in reported electrochemical safety limits and device performance are particularly sensitive to scaling electrodes to smaller geometries, namely: 1) insufficient measurement device input impedance and 2) unmitigated stimulator leakage currents.Approach. To explore these effects, we first characterize the impact of electrode size (1.27\u00d710-4to 7.85\u00d710-3cm2) on apparent open circuit potential (VaOCP) and interpulse potential (VIPP) measurements at Pt electrodes across measurement instrumentation configurations. Next, we evaluated the effectiveness of commonly used DC mitigation strategies, including stimulation with capacitive coupling (CC), and with capacitive coupling combined with cathode/anode shorting after each pulse (CC+ES), as a function of electrode size.Main Results.Without proper DC mitigation, insufficient measurement input impedance leads to an ",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Objective. Neuromodulation therapies are becoming increasingly common as a therapeutic strategy to treat neurological disorders and deficits.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1093/plphys/kiag919",
+  "title": "A miR164c-NAC module coordinates floral aroma and senescence by dual regulation of linalool and ethylene biosynthesis pathways in sweet osmanthus.",
+  "link": "https://doi.org/10.1093/plphys/kiag919",
+  "abstract": "Floral aroma and longevity are critical for pollinator attraction and ornamental value, yet how these two traits are coordinately regulated remains largely unknown. Here, we identify a miR164c-NAC transcriptional module in sweet osmanthus (Osmanthus fragrans) that simultaneously governs the biosynthesis of major flower volatile linalool and ethylene-induced floral senescence. Transient and stable transgenic analyses in sweet osmanthus and tobacco flowers demonstrate that Ofr-miR164c overexpression both reduces linalool content and delays senescence. We further show that Ofr-miR164c directly targets two NACs, OfNAC10 and OfNAC94. Silencing of OfNAC10 in sweet osmanthus flowers and its overexpression in tobacco and lily flowers demonstrate that OfNAC10 promotes linalool synthesis by activating the linalool synthase gene TPS. Overexpression of OfNAC10 in sweet osmanthus callus, tobacco, and lily flowers enhances ethylene biosynthesis through direct induction of ACO1. Meanwhile, overexpression of OfNAC94 consistently accelerates flower senescence across different species. In parallel, OfNAC10 transcriptionally upregulates OfNAC94, which subsequently activates another ethylene synthase gene OfACS1, thereby forming a regulatory cascade that accelerates floral senescence. Collectively, our findings reveal a dual-function miRNA-TF cascade that co-regulates floral aroma and longevity, providing a potential target for molecular breeding to improve flower quality.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [
+   "longevity",
+   "senescence"
+  ],
+  "topics": [],
+  "summary_short": "Silencing of OfNAC10 in sweet osmanthus flowers and its overexpression in tobacco and lily flowers demonstrate that OfNAC10 promotes linalool synthesis by activating the linalool synthase gene TPS. Collectively, our findings reveal a dual-function miRNA-TF cascade that co-regulates floral aroma and longevity\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/ijc.70807",
+  "title": "Adverse Developmental Complications in Offspring of Childhood and Young Adulthood Cancer Survivors: Systematic Review and Meta-Analysis.",
+  "link": "https://doi.org/10.1002/ijc.70807",
+  "abstract": "Improved survival after childhood and young adult cancer has increased the need to understand reproductive and offspring outcomes among survivors. We conducted a PRISMA-adherent systematic review and meta-analysis (PROSPERO: CRD42023476181) of studies from PubMed, Embase, and the Cochrane Library evaluating preterm birth, low birthweight, small for gestational age (SGA), and major congenital malformations among offspring of cancer survivors. Random-effects meta-analyses were performed where data were sufficiently comparable for pooling. Of 16,276 identified records, 30 studies comprising 132,772 female and 27,309 male cancer survivors were included. Offspring of female survivors had higher risks of preterm birth (RR, 1.47; 95% CI, 1.23-1.75) and low birthweight (RR, 1.55; 95% CI, 1.31-1.84). The pooled RR was 1.13 (95% CI, 0.89-1.43) for SGA and 1.31 (95% CI, 0.95-1.81) for major congenital malformations. Evidence concerning offspring of male survivors was limited and generally showed no statistically significant overall associations with preterm birth or low birthweight. These findings suggest that adverse perinatal risks among offspring of female cancer survivors are concentrated in preterm birth and low birthweight, supporting targeted preconception counselling and high-risk obstetric surveillance, particularly after pelvic or uterine/cervical treatment exposure.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Improved survival after childhood and young adult cancer has increased the need to understand reproductive and offspring outcomes among survivors. These findings suggest that adverse perinatal risks among offspring of female cancer survivors are concentrated in preterm birth and low birthweight, supporting targeted\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1038/s41413-026-00598-2",
+  "title": "Osteoblast-derived RANKL attenuates osteoarthritis by regulating subchondral bone homeostasis through MAPK signaling.",
+  "link": "https://doi.org/10.1038/s41413-026-00598-2",
+  "abstract": "This study investigates the role of osteoblast-derived receptor activator of nuclear factor-\u03baB ligand (RANKL) in osteoarthritis (OA) progression, focusing on subchondral bone homeostasis. We analyzed human OA subchondral bone and generated osteoblast-specific RANKL conditional knockout (CKO) mice using an inducible Cre-loxP system. OA was surgically induced via destabilization of the medial meniscus (DMM). Phenotypes were assessed by gait analysis, micro-computed tomography, histology (Osteoarthritis Research Society International scoring, Alcian Blue Hematoxylin/Orange G, Tartrate-Resistant Acid Phosphatase staining), and immunohistochemistry/immunofluorescence. Conditioned medium from RANKL-knockdown osteoblasts was used for in vitro osteoclast differentiation assays, evaluated by staining, quantitative reverse transcription polymerase chain reaction, and Western blot. RANKL expression was downregulated in osteoblasts from human OA subchondral bone and DMM-induced mice, which exhibited progressive cartilage degeneration and subchondral sclerosis. CKO mice showed exacerbated OA, including severe gait impairment, accelerated cartilage loss (elevated scores, reduced aggrecan/collagen type II, and increased matrix metalloproteinase 13), and aggravated subchondral sclerosis (increased bone volume fraction and trabecular thickness). Mechanistically, RANKL deficiency disrupted bone remodeling, enhancing osteoblast activity (elevated alkaline phosphatase) while suppressing osteocla",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "CKO mice showed exacerbated OA, including severe gait impairment, accelerated cartilage loss (elevated scores, reduced aggrecan/collagen type II, and increased matrix metalloproteinase 13), and aggravated subchondral sclerosis (increased bone volume fraction and trabecular thickness).",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70881",
+  "title": "Correction to \u201cRole of Upregulation of the KATP Channel Subunit SUR1 in Dopaminergic Neuron Degeneration in Parkinson's Disease\u201d",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70881?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-13T19:08:59+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70873",
+  "title": "Correction to \u201cA Hypertrophic Stimulus Drives Age\u2010Dependent Transcript Isoform Switching With and Without Differential Gene Expression in Skeletal Muscle\u201d",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70873?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-13T18:49:38+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
   "summary_source": "extractive"
  },
  {
@@ -481,6 +788,19 @@
    "Metformin"
   ],
   "summary_short": "We identified a significant accumulation of lactate in GBM tissues and CSF, and a high lactate-to-glucose ratio was negatively associated with patient prognosis.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/advs.79179",
+  "title": "From Data to Design: Physics-Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries.",
+  "link": "https://doi.org/10.1002/advs.79179",
+  "abstract": "Large, high-quality datasets are essential for accelerating materials discovery. However, challenges related to data accessibility and analysis often prevent these datasets from having full impact. Here, we introduce DISCOVER, an open-source descriptor analysis framework designed to facilitate systematic data exploration and descriptor identification for desired or undesired material functions. Using this framework, descriptors can be identified even for complex materials properties, enabling interpretable and data-driven optimization of targeted materials. Alongside the framework, we present an open-access database containing 765 spinel compounds that are relevant to battery applications. These compounds were derived from periodic density functional theory (DFT) simulations, which provide the structural, electronic, and electrochemical properties necessary for understanding and optimizing spinel materials for use in energy storage technologies. Applying this database together with DISCOVER, we uncover a universal, physics-informed descriptor for ionic mobility across oxide, sulfide, and selenide spinels. Specifically, we demonstrate that the migration barrier is fundamentally governed by a direct competition between the thermodynamic site preference and the geometric anion positional parameter. By providing this open-access resource coupled with analytical tools, we aim to promote reproducibility and accelerate the data-driven design of high-performance energy storage materi",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-13T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Specifically, we demonstrate that the migration barrier is fundamentally governed by a direct competition between the thermodynamic site preference and the geometric anion positional parameter.",
   "summary_source": "extractive"
  },
  {
@@ -2371,6 +2691,25 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1016/j.bioorg.2026.110889",
+  "title": "AAP70-1 from Anemarrhena asphodeloides delays aging via SKN-1/GST-4 signaling and HSP-related stress responses.",
+  "link": "https://doi.org/10.1016/j.bioorg.2026.110889",
+  "abstract": "Natural polysaccharides are promising macromolecules for healthy aging intervention, but the anti-aging potential and target-related mechanisms of structurally defined low-molecular-weight fructans remain insufficiently understood. AAP70-1 is a homogeneous low-molecular-weight levan neoseries-type fructan previously isolated and structurally characterized by our group from the rhizomes of Anemarrhena asphodeloides. Based on its established structural features, the present study investigated the anti-aging activity and underlying mechanism of AAP70-1 using H\u2082O\u2082-induced HUVECs and Caenorhabditis elegans. In HUVECs, AAP70-1 attenuated H\u2082O\u2082-induced cellular senescence and DNA damage, as evidenced by reduced SA-\u03b2-gal-positive cells, decreased tail DNA percentage, and downregulated P53 and P16 expression. In wild-type N2 worms, AAP70-1 significantly prolonged lifespan, increasing the median lifespan from 12 to 17 days at 200 \u03bcg/mL, and improved healthspan by reducing lipofuscin accumulation and preserving body bending and pharyngeal pumping rates. AAP70-1 also enhanced survival under thermal and juglone-induced oxidative stress and markedly reduced intracellular ROS accumulation. Transcriptomic and RT-qPCR analyses showed that AAP70-1 regulated stress-defense networks associated with oxidoreductase activity, detoxification metabolism, longevity regulation, HSF-1/HSP-related proteostasis, and SKN-1/GST-mediated antioxidant defense. Target fishing combined with LC-MS/MS identified HS",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-10T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "healthspan",
+   "lifespan",
+   "longevity",
+   "senescence"
+  ],
+  "topics": [],
+  "summary_short": "AAP70-1 also enhanced survival under thermal and juglone-induced oxidative stress and markedly reduced intracellular ROS accumulation. Transcriptomic and RT-qPCR analyses showed that AAP70-1 regulated stress-defense networks associated with oxidoreductase activity, detoxification metabolism, longevity regulation\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1002/pst.70150",
   "title": "The Existence of Treatment Response Heterogeneity Should Neither Be Dismissed Nor Presumed: Illustration in Multi-Period Crossover Design Trials of Metabolic, Nutritional, Glycemic, and Pharmacologic Interventions.",
   "link": "https://doi.org/10.1002/pst.70150",
@@ -4073,360 +4412,6 @@
   "tags": [],
   "topics": [],
   "summary_short": "To identify protective genetic variants (alleles associated with better cognitive performance) and characterizes their biological roles and the domain- and test-specific genetic architecture underlying performance on nine neuropsychological tests. We identified 12 genome-wide significant variants across seven metrics\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1042/ebc20260038",
-  "title": "Functional validation of human genetic variants linked to ageing-related phenotypes using mouse models.",
-  "link": "https://doi.org/10.1042/ebc20260038",
-  "abstract": "Ageing is a multifactorial process associated with loss of function and increased susceptibility to diseases and death. Human genetic studies, including genome-wide association studies and whole-genome/exome sequencing studies of long-lived individuals, have identified a number of genetic variants linked to lifespan, healthspan, and longevity. However, it has proven challenging to translate these associations into biological mechanisms, as only few studies have provided functional validation of the identified variants. Mouse models serve as a useful biological model to bridge this gap by allowing functional investigation of human variants in vivo. In this review, we discuss the experimental framework that can be used for in vivo functional characterisation of human genetic variants associated with ageing-related phenotypes in mice. This framework integrates lifespan analysis, (longitudinal) health phenotyping, and tissue-level characterisation, including multi-omics profiling and pathway analysis, to establish causal links between genetic variants and ageing phenotypes. We also highlight the use of CRISPR/Cas9 genome editing for the creation of the transgenic mice used for functional characterisation and present some representative case studies on variants in APOE, IGF1R, LMNA, and SERPINE1. Finally, we discuss the challenges associated with in vivo studies of human genetic variants in mice, as well as emerging directions enabled by such studies. Collectively, these developme",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "ageing",
-   "healthspan",
-   "lifespan",
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "In this review, we discuss the experimental framework that can be used for in vivo functional characterisation of human genetic variants associated with ageing-related phenotypes in mice. Finally, we discuss the challenges associated with in vivo studies of human genetic variants in mice, as well as emerging\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "https://www.nature.com/articles/s43587-026-01309-6",
-  "title": "Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
-  "link": "https://www.nature.com/articles/s43587-026-01309-6",
-  "abstract": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01309-6 Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
-  "journal": "Nature Aging",
-  "publisher": "Nature Portfolio",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "aging"
-  ],
-  "topics": [],
-  "summary_short": "",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1039/d6fo04316j",
-  "title": "Effects of sesamol on gut microbiota and metabolic profiles in type 2 diabetic rats: a metagenomic and metabolomic study.",
-  "link": "https://doi.org/10.1039/d6fo04316j",
-  "abstract": "Type 2 diabetes mellitus (T2DM) is characterized by glucose and lipid metabolism disorders and intestinal mucosal barrier dysfunction. This study aimed to investigate the effects of sesamol on metabolic abnormalities and intestinal barrier function in T2DM rats and explore the associated changes in gut microbiota and metabolites. A high-fat diet-induced Goto-Kakizaki (GK) rat model was established and treated with low-, medium-, or high-dose sesamol (25, 50, or 100 mg kg -1 , respectively) or metformin for 8 weeks. Fasting blood glucose, insulin resistance, oral glucose tolerance, and lipid profiles were assessed, and pancreatic, hepatic, and colonic tissues were examined histologically. Sesamol intervention improved hyperglycemia, insulin resistance, and dyslipidemia, alleviated hepatic steatosis, and improved pancreatic islet morphology. Furthermore, sesamol enhanced intestinal mucosal barrier integrity, accompanied by increased expression of tight junction proteins, including ZO-1, claudin-1, and occludin. Integrated metagenomic and untargeted metabolomic analyses revealed that sesamol restored gut microbiota \u03b1-diversity and altered the abundance of specific bacterial taxa, including Allobaculum mucilyticum and Limosilactobacillus reuteri . Sesamol also modulated microbial functional profiles and metabolic pathways, particularly lysine degradation. Correlation analysis demonstrated that lysine levels were positively associated with Allobaculum mucilyticum abundance but neg",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Metformin"
-  ],
-  "summary_short": "Furthermore, sesamol enhanced intestinal mucosal barrier integrity, accompanied by increased expression of tight junction proteins, including ZO-1, claudin-1, and occludin. Correlation analysis demonstrated that lysine levels were positively associated with Allobaculum mucilyticum abundance but neg",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/ece3.74755",
-  "title": "The Old Wolf of W\u00e1g\u1e37\u00eds\u1e37a: Remarkable Longevity in a Gray Wolf (&lt;i&gt;Canis lupus&lt;/i&gt;) in Ha\u00ed\u026bzaqv Nation Territory, Coastal British Columbia.",
-  "link": "https://doi.org/10.1002/ece3.74755",
-  "abstract": "The contributions of older individuals to the groups with whom they live are increasingly well recognized, concurrent with the increasing rarity of older individuals across taxa globally. In wild gray wolves, most individuals do not live beyond 6 years but are capable of living much longer, making them a fitting species for 'longevity conservation' inquiry. In Ha\u00ed\u026bzaqv Nation Territory, a wolf we had previously deemed visually to be of advanced age was recently confirmed by cementum analysis to be at least 11 years old at the time of his death. Reaching an age that would be noteworthy for a wolf in a protected area, this wolf spent his life in an unprotected area directly adjacent to the village of W\u00e1g\u1e37\u00eds\u1e37a. This observation, paired with observations of visually old wolves throughout the territory, suggests this area as a potential bright spot for wolf longevity and for learning about the impacts of and preconditions for longevity in this social, multi-generational, but often persecuted species.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "This observation, paired with observations of visually old wolves throughout the territory, suggests this area as a potential bright spot for wolf longevity and for learning about the impacts of and preconditions for longevity in this social, multi-generational, but often persecuted species.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1093/gerona/glag270",
-  "title": "Integrating supervised and unsupervised machine learning for behavior segmentation reveals latent frailty signatures and improves aging clocks in isogenic and outbred mice.",
-  "link": "https://doi.org/10.1093/gerona/glag270",
-  "abstract": "Manual frailty index (FI) assessment in mice is a strong predictor of morbidity and mortality, and is frequently used in mechanistic and translational geroscience. However, it is labor-intensive, requires expert training, and is vulnerable to scorer variability. We previously developed a visual Frailty Index (vFI) that objectively predicts age and frailty using expert-defined, supervised behavioral features extracted from open-field videos. However, relying solely on human-defined features may miss subtle, latent behavioral signatures of aging. Here, we test whether unsupervised behavioral discovery using Keypoint-MoSeq (KPMS) could uncover these hidden signatures and improve the prediction of aging-related outcomes. Using a large dataset of isogenic C57BL/6J (B6J) and genetically diverse Diversity Outbred (DO) mice, we find that unsupervised features are highly predictive of chronological age, biological frailty, and the proportion of life lived (PLL). Notably, while supervised features outperformed unsupervised features for chronological age and PLL and performed comparably for frailty, combining both feature sets yielded the highest predictive accuracy across all outcomes. Despite these improvements, models trained on either feature set failed to generalize across strains, confirming that behavioral manifestations of aging are strongly population-specific. These findings demonstrate that supervised and unsupervised machine vision provide complementary information, establis",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "aging",
-   "geroscience"
-  ],
-  "topics": [],
-  "summary_short": "These findings demonstrate that supervised and unsupervised machine vision provide complementary information, establis",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1038/s41592-026-03292-7",
-  "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks.",
-  "link": "https://doi.org/10.1038/s41592-026-03292-7",
-  "abstract": "Biophysical models provide mechanistic insight into brain function, from single-neuron dynamics to large-scale circuits. Many biologically meaningful model parameters are unknown, and optimizing them improves the fit to experimental data. Existing methods require repeated numerical integration of differential equations, making population-scale studies computationally prohibitive. Here we introduce DEep Learning for Surrogate Statistics Optimization in MEan field modeling (DELSSOME), which bypasses numerical integration by directly predicting whether parameters generate realistic brain dynamics. Across three large-scale circuit models, DELSSOME achieves a 1,500-8,000\u00d7 speedup over numerical integration in predicting model realism. When embedded within an evolutionary optimization strategy, DELSSOME enables 50-100\u00d7 faster parameter estimation without sacrificing agreement with numerical integration. This efficiency enables estimation of the cortical excitation/inhibition (E/I) ratio at the individual level. Across 12,005 individuals from 14 datasets, we derive normative lifespan trajectories of the E/I ratio, revealing sex differences and network-specific patterns. Overall, DELSSOME enables population-scale mechanistic modeling, unlocking new opportunities for understanding brain function.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "lifespan"
-  ],
-  "topics": [],
-  "summary_short": "Biophysical models provide mechanistic insight into brain function, from single-neuron dynamics to large-scale circuits. Many biologically meaningful model parameters are unknown, and optimizing them improves the fit to experimental data.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.tjnut.2026.101978",
-  "title": "Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.",
-  "link": "https://doi.org/10.1016/j.tjnut.2026.101978",
-  "abstract": "Twenty years ago, Dr. Robert R. Wolfe proposed that skeletal muscle represented an underappreciated target tissue for promoting health and preventing disease. Since then, the importance of muscle to mobility, metabolic regulation, and responses to physiological stress has become increasingly apparent. Subsequent advances in measurement and experimental research have refined our understanding of skeletal muscle health, particularly the distinction between dual-energy X-ray absorptiometry (DXA)-derived lean soft tissue mass and skeletal muscle quantity, the relationship between acute anabolic responses and longer-term clinical outcomes, and the extent to which changes in muscle quantity parallel changes in function or metabolic phenotype. In this Perspective, we distinguish four related properties of skeletal muscle - quantity, contractile function, metabolic phenotype, and adaptive capacity - and consider how each may contribute differently, and sometimes divergently, to specific dimensions of healthspan. Aging, hospitalization/disuse, and incretin-induced weight loss illustrate how these properties can become decoupled under physiological and therapeutic challenge. We further consider how dietary protein intake, energy balance, and mechanical loading influence these properties, and propose that nutritional and exercise interventions can serve as experimental probes to generate differential changes across the skeletal muscle phenotype, while recognizing their substantial non-m",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "aging",
-   "exercise",
-   "healthspan"
-  ],
-  "topics": [],
-  "summary_short": "Twenty years ago, Dr. Robert R.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.jdent.2026.107233",
-  "title": "Assessing the antibacterial effect of synthesized monomers incorporated into experimental resin composite: a scoping review.",
-  "link": "https://doi.org/10.1016/j.jdent.2026.107233",
-  "abstract": "Objectives This scoping review aimed to evaluate the available evidence on synthesized antibacterial monomers incorporated into experimental resin composites, regarding their antibacterial activity and recurrent caries prevention. Data laboratory (in vitro, in vivo, in situ) and clinical studies that investigate the antibacterial effect of experimental monomers added to experimental resin composites, against Streptococcus mutans. Sources Searches were conducted in Pubmed, Web of Science, Embase, Scopus, LILACS, Google Scholar without limitation on the publication period or study design. The search was restricted to English language. Study selection Studies were selected after duplicates removal and initial screening through title and abstract. Results Forty-three studies met the inclusion criteria and were included by two independent reviewers. Thirty-six novel monomers were developed and incorporated into the organic resins' matrix, and all of them presented at least one positive result regarding Streptococcus mutans inhibition. Additional properties were also investigated in thirty-five studies and, in some cases, were impaired by monomer addition. Conclusions This review emphasizes the need to establish an appropriate monomer concentration to ensure biocompatibility and preserve relevant physicochemical properties. Clinical significance The development of novel restorative materials with antibacterial properties may help prevent secondary caries, thereby reducing premature",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "Objectives This scoping review aimed to evaluate the available evidence on synthesized antibacterial monomers incorporated into experimental resin composites, regarding their antibacterial activity and recurrent caries prevention. Data laboratory (in vitro, in vivo, in situ) and clinical studies that investigate the\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.neubiorev.2026.107140",
-  "title": "The neurobiology of social eating: why it matters who is at the table.",
-  "link": "https://doi.org/10.1016/j.neubiorev.2026.107140",
-  "abstract": "Eating alone is increasingly common in high-income societies and is associated with poorer wellbeing, yet feeding research has rarely considered meal context as a biological variable. This integrative narrative review examines how eating alone versus with others may alter the neural and physiological control of ingestion. We synthesise human epidemiological, neuroimaging and physiological evidence with circuit-level animal studies and early intervention trials. Across vagal and brainstem pathways, hypothalamic and hippocampal circuits, mesolimbic reward systems, cortical networks, the gut microbiome and gut hormones, social context may alter the magnitude, and sometimes the direction, of signals governing intake, reward, satiety, stress and affiliation. Oxytocin provides the clearest example: although generally anorexigenic, hippocampal oxytocin can facilitate eating in the presence of a familiar conspecific. More broadly, companion familiarity and relationship quality may matter more than co-presence alone, but we advance this as an organising hypothesis rather than an established property of every pathway. We discuss disruptions of meal context in depression, autism spectrum disorder and eating disorders, as well as associations of shared meals with cognitive ageing and longevity. We further evaluate behavioural, pharmacological and public-health approaches that target meal context and identify priorities for experiments that measure social and ingestive processes within th",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "ageing",
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "Eating alone is increasingly common in high-income societies and is associated with poorer wellbeing, yet feeding research has rarely considered meal context as a biological variable.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.lanhl.2026.100955",
-  "title": "From the Glasgow Manifesto to health-system transformation: a roadmap for equitable ageing with HIV.",
-  "link": "https://doi.org/10.1016/j.lanhl.2026.100955",
-  "abstract": "The Glasgow Manifesto (2022) represents the most comprehensive community-led call for action for equitable ageing with HIV, articulating a rights-based vision centred on dignity, equity, social participation, and access to age-appropriate care. Despite its importance as an advocacy instrument, the translation of the Glasgow Manifesto into operational health-system models remains incomplete. In this Personal View, we propose a roadmap for operationalising the Glasgow Manifesto through integration with the WHO Healthy Ageing framework-particularly the concepts of intrinsic capacity and functional ability-and the recently proposed complementary frailty-intrinsic capacity framework. We outline a three-tier diagonal care model that aligns HIV service delivery with the WHO integrated care for older people approach aimed at preserving intrinsic capacity and preventing frailty and functional dependency, while incorporating multimorbidity management, rehabilitation, community engagement, and comprehensive geriatric approaches. The proposed model explicitly positions equity, intersectionality, rejecting ageism, community co-governance, and a measurable accountability system as non-negotiable implementation enablers. The model is designed to be adaptable across high-resource, middle-resource, and low-resource settings, consistent with the global scope of the Glasgow Manifesto and the WHO Decade of Healthy Ageing (2021-2030). We discuss implementation challenges and, in terms of future d",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "ageing"
-  ],
-  "topics": [],
-  "summary_short": "The Glasgow Manifesto (2022) represents the most comprehensive community-led call for action for equitable ageing with HIV, articulating a rights-based vision centred on dignity, equity, social participation, and access to age-appropriate care. Despite its importance as an advocacy instrument, the translation of the\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s11064-026-04980-8",
-  "title": "Neurog2\u2011 and Pax6\u2011Driven In Vitro Astrocyte\u2011to\u2011Neuron\u2011Like Conversion.",
-  "link": "https://doi.org/10.1007/s11064-026-04980-8",
-  "abstract": "This study aims to explore the molecular mechanisms underlying the reprogramming of astrocytes into neurons through overexpression of the transcription factors Neurog2 and Pax6, and to systematically characterize the dynamic process of astrocyte-to-neuron transdifferentiation in vitro. Primary mouse astrocytes were transdifferentiated into neurons via lentivirus-mediated overexpression of Neurog2 and Pax6. Immunofluorescence, qPCR, and single-cell RNA sequencing were used to analyze marker expression, gene expression, and dynamic transcriptional profiles of reprogrammed cells. Astrocytes overexpressing Neurog2 and Pax6 exhibited neuron-like morphological changes and progressively expressed early neuronal markers (DCX) and mature neuronal markers (NeuN and MAP2). Single-cell RNA sequencing revealed an early transcriptional state in reprogrammed astrocytes characterized by the expression of selected progenitor-associated genes, which was followed by the acquisition of neuronal-like transcriptional features. Integrative analysis of pseudotime, cell-cell communication, and pathway enrichment, building upon a previously\u2011published scRNA\u2011seq dataset combined with newly\u2011generated immunofluorescence and qPCR experimental data, suggested a working model comprising an initiation phase (4 DPI) and a transition phase (7 DPI); a later maturation phase (14-28 DPI) was supported by immunostaining only, with no transcriptomic, pseudotime or cell-cell communication data available at these time",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "This study aims to explore the molecular mechanisms underlying the reprogramming of astrocytes into neurons through overexpression of the transcription factors Neurog2 and Pax6, and to systematically characterize the dynamic process of astrocyte-to-neuron transdifferentiation in vitro. Primary mouse astrocytes were\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1152/ajpcell.90158.2026",
-  "title": "Effects of glucagon-like peptide-1 on inflammation-related gene expression in adipose tissue of women with obesity.",
-  "link": "https://doi.org/10.1152/ajpcell.90158.2026",
-  "abstract": "Glucagon-like peptide-1 (GLP-1) is known to have anti-inflammatory activity; however, its effects on the chronic low-grade inflammation present in the adipose tissue of individuals with obesity remain unclear. This study investigated the effect of GLP-1 infusion on inflammation-related gene expression in the adipose tissue of women with obesity. Eleven women with obesity (BMI > 30 kg/m 2 ), aged 28-63 yr, participated in a single-blind, randomized, crossover study comparing 4 h infusions of synthetic human GLP-1 (7-36) at 0.9 pmol/kg/min and saline after overnight fasting. Total RNA was isolated from subcutaneous adipose tissue biopsies collected before and immediately after each infusion. Expression of 249 inflammation-related genes from the Human Inflammation Panel was assessed. Compared with saline infusion, an approximately twofold increase in circulating GLP-1 induced by GLP-1 infusion significantly downregulated the expression of the proinflammatory genes TNF , C2 , CD4 , and MAPKAPK2 during the fasting state, with a near-significant reduction in MMP9 and IL8 expression. Upregulation of the anti-inflammatory regulator TOLLIP was also observed. Collectively, these results indicate an anti-inflammatory effect of GLP-1. In addition, MAP2K1 , MAP2K4 , RIPK2 , and PLA2G4A genes involved in adipose tissue remodeling, were upregulated during GLP-1 infusion. These findings suggest that physiological increases in circulating GLP-1 exert predominantly anti-inflammatory effects wh",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Collectively, these results indicate an anti-inflammatory effect of GLP-1. These findings suggest that physiological increases in circulating GLP-1 exert predominantly anti-inflammatory effects wh",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1080/02652048.2026.2772365",
-  "title": "Polysaccharide-engineered nanocarriers for oral peptide delivery: encapsulation design, structure-function relationships, and implications for GLP-1 therapeutics.",
-  "link": "https://doi.org/10.1080/02652048.2026.2772365",
-  "abstract": "Oral peptide delivery is limited by enzymatic degradation, mucus transport, epithelial permeability, and presystemic loss. This review evaluates nanocarriers engineered with chitosan, alginate, and dextran for oral peptide delivery, with emphasis on structure-function relationships, lipid-polysaccharide interfaces, and implications for GLP-1 therapeutics. Targeted searches of PubMed, Scopus, Web of Science, and Google Scholar through August 2026 prioritised primary experimental studies and distinguished direct GLP-1 evidence from mechanistic findings with other peptides. Chitosan properties govern mucus and epithelial interactions, alginate composition and crosslinking influence gastric protection and release, and dextran modification tunes peptide complexation. Lipid domains may enhance dispersion and interfacial loading, while hybrid systems can integrate complementary functions. Barrier-specific material selection, biorelevant release testing, peptide-integrity assessment, and manufacturability are therefore central to the rational development of oral peptide nanoencapsulation systems.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Oral peptide delivery is limited by enzymatic degradation, mucus transport, epithelial permeability, and presystemic loss. This review evaluates nanocarriers engineered with chitosan, alginate, and dextran for oral peptide delivery, with emphasis on structure-function relationships, lipid-polysaccharide interfaces\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/dom.71628",
-  "title": "Association Between Weight Loss and Cardiovascular and Kidney Outcomes in People With Type 2 Diabetes Treated With Semaglutide: SOUL and FLOW Post Hoc Analyses by Weight Loss Category.",
-  "link": "https://doi.org/10.1111/dom.71628",
-  "abstract": "Aims To evaluate whether weight loss achieved during the first 52 weeks of semaglutide treatment is associated with residual cardiovascular (CV) and kidney risk among people with Type 2 diabetes (T2D). Materials and methods Retrospective, post hoc landmark analyses were conducted among participants randomized to semaglutide in the Phase 3 SOUL and FLOW trials. Participants were included only if they were event-free at the Week 52 visit and had nonmissing body weight data. Percent body weight change from baseline to Week 52 was categorized as no weight loss or gain, weight loss \u2264 5%, > 5% to \u2264 10% and > 10%. Outcomes occurring after Week 52 were assessed over a subsequent 1-year follow-up. In SOUL, the endpoint was 3-point major adverse cardiovascular events (MACE). In FLOW, the endpoint was the composite chronic kidney disease (CKD) outcome (kidney failure, sustained \u2265 50% estimated glomerular filtration rate decline or kidney/CV death). Association across weight loss groups was tested using likelihood ratio Cox models. Results In SOUL, 3-point MACE incidence was 3.13 per 100 person-years overall, with no significant association with weight loss categories (p = 0.235). In FLOW, composite CKD event incidence was 7.70 per 100 person-years overall, with no significant association with weight loss categories (p = 0.232). Cumulative incidence curves show similar temporal patterns for both trials. Conclusions Among semaglutide-treated people with T2D, separate post hoc analyses of ",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Aims To evaluate whether weight loss achieved during the first 52 weeks of semaglutide treatment is associated with residual cardiovascular (CV) and kidney risk among people with Type 2 diabetes (T2D). Cumulative incidence curves show similar temporal patterns for both trials.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1038/s41366-026-02274-1",
-  "title": "Increased fat oxidation: a common mechanism of GLP-1 receptor agonist and ketogenic diet treatments for obesity?",
-  "link": "https://doi.org/10.1038/s41366-026-02274-1",
-  "abstract": "",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/jat.70530",
-  "title": "Dose-Dependent Hepatotoxicity of Semaglutide-Epigallocatechin-3-Gallate Co-Administration in Rats: Biochemical, Histopathological and In Silico Evidence.",
-  "link": "https://doi.org/10.1002/jat.70530",
-  "abstract": "Rising obesity and type 2 diabetes have increased the use of GLP-1 receptor agonists such as semaglutide, which are sometimes combined with green tea-based nutraceuticals containing epigallocatechin-3-gallate (EGCG) for weight management. EGCG is a recognized cause of dose-dependent liver injury, yet the hepatic safety of its co-administration with semaglutide has not been evaluated. This study aims to evaluate the hepatotoxic potential of semaglutide-EGCG co-administration in rats, supported by molecular docking. Male Wistar albino rats (n = 6 per group) were allocated to seven groups: normal control, semaglutide, EGCG 50 mg/kg, EGCG 300 mg/kg, semaglutide + EGCG 50 mg/kg, semaglutide + EGCG 300 mg/kg, and paracetamol (1000 mg/kg) as a positive hepatotoxic control. Serum bilirubin, ALT, AST, and ALP were measured in the same animals on Days 1, 14, and 28 (paracetamol group: Day 28 only), and hepatic malondialdehyde (MDA) was measured in liver homogenate on Day 28. Liver histopathology was examined on Day 28. Data are mean \u00b1 SEM; each day was analyzed separately by one-way ANOVA with Tukey's post hoc test. EGCG was docked against CYP3A4, cyclophilin D and GLP-1R structures. On Day 1, no serum marker differed among groups. From Day 14, EGCG 300 mg/kg significantly increased serum bilirubin, ALT, AST, and ALP versus normal control (p < 0.001), and on Day 28, it also increased hepatic MDA (p < 0.001), whereas semaglutide alone, EGCG 50 mg/kg, and semaglutide + EGCG 50 mg/kg did ",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Rising obesity and type 2 diabetes have increased the use of GLP-1 receptor agonists such as semaglutide, which are sometimes combined with green tea-based nutraceuticals containing epigallocatechin-3-gallate (EGCG) for weight management. From Day 14, EGCG 300 mg/kg significantly increased serum bilirubin, ALT, AST\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.orcp.2026.11.005",
-  "title": "Comparison of body composition changes between phentermine/topiramate extended-release and liraglutide 3.0 mg therapy during 6-month treatment.",
-  "link": "https://doi.org/10.1016/j.orcp.2026.11.005",
-  "abstract": "Objective To compare 6-month changes in body composition associated with phentermine/topiramate extended-release (PHEN/TPM) and liraglutide 3.0 mg. Methods We retrospectively analyzed adults with obesity in South Korean cohorts, matched 2:1 on age, sex, and body mass index (BMI). Outcomes included 6-month changes in body weight and bioelectrical impedance analysis (BIA)-estimated fat mass, soft lean mass (SLM), and skeletal muscle mass (SMM), and the proportion of total weight loss attributable to each compartment. Results The matched cohort included 330 participants (PHEN/TPM, n = 220; liraglutide 3.0 mg, n = 110). Mean age and BMI were 47 \u00b1 12 years and 32.7 \u00b1 4.3 kg/m\u00b2 with PHEN/TPM and 48 \u00b1 13 years and 33.0 \u00b1 4.4 kg/m\u00b2 with liraglutide. Weight decreased by 7.9% vs. 6.5%, respectively, while fat mass decreased by 13.5% vs. 12.5%. SLM declined by 4.1% vs. 2.6%, and SMM by 4.5% vs. 2.8%. The proportions of total weight loss attributable to SLM and SMM reductions were lower with liraglutide than with PHEN/TPM (17.9% vs. 30.1%, P = 0.019; 11.4% vs. 19.0%, P = 0.024), while the fat-mass proportion was higher (80.0% vs. 69.4%, P = 0.036). Conclusions Liraglutide was associated with smaller reductions in BIA-estimated SLM and SMM than PHEN/TPM, alongside less total weight loss. These observational findings do not establish intrinsic muscle preservation or functional benefit.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Objective To compare 6-month changes in body composition associated with phentermine/topiramate extended-release (PHEN/TPM) and liraglutide 3.0 mg. Conclusions Liraglutide was associated with smaller reductions in BIA-estimated SLM and SMM than PHEN/TPM, alongside less total weight loss.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.2337/dc26-1635",
-  "title": "Stability and Transitions of Phenotypic Diabetes Clusters During Glucose-Lowering Therapy in the GRADE Clinical Trial.",
-  "link": "https://doi.org/10.2337/dc26-1635",
-  "abstract": "Objective Phenotype-based clustering of type 2 diabetes offers promise for precision medicine, but whether cluster assignments remain stable and respond differentially to treatment is unclear. We examined cluster stability and treatment effects on transitions in the Glycemia Reduction Approaches in Diabetes: A Comparative Effectiveness Study (GRADE) clinical trial. Research design and methods We performed a post hoc analysis of trial data from GRADE, which randomly assigned participants with type 2 diabetes treated with metformin to glargine, glimepiride, liraglutide, or sitagliptin. Using age at diabetes diagnosis, BMI, islet autoantibodies, HbA1c, and HOMA2 indices, participants were classified at baseline and year 3 into five subtypes: severe autoimmune diabetes (SAID), severe insulin-deficient diabetes (SIDD), severe insulin-resistant diabetes (SIRD), mild obesity-related diabetes (MOD), and mild age-related diabetes (MARD). We assessed cluster stability, treatment effects on transitions, and accompanying metabolic changes. Results Among 3,818 participants, 79.4% remained in their baseline cluster at year 3, with stability varying markedly: 88.1% in MARD, 80.7% in MOD, 52.2% in SIRD, 20.2% in SIDD (SAID stable by definition). Year-3 cluster distribution differed across treatments (P = 8.7 \u00d7 10-13). Glargine was associated with more frequent SIRD-to-MOD transitions versus liraglutide (odds ratio [OR] 3.28, false discovery rate [FDR]-adjusted P = 0.044) and SIRD-to-MARD tra",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1",
-   "Metformin"
-  ],
-  "summary_short": "Glargine was associated with more frequent SIRD-to-MOD transitions versus liraglutide (odds ratio [OR] 3.28, false discovery rate [FDR]-adjusted P = 0.044) and SIRD-to-MARD tra",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s40272-026-00786-x",
-  "title": "Pharmacotherapies Approved For Treatment of Youth with Type 2 Diabetes Mellitus, a Practical Review.",
-  "link": "https://doi.org/10.1007/s40272-026-00786-x",
-  "abstract": "Rates of type 2 diabetes mellitus (T2DM) in children and adolescents continue to rise. Compared with adults, youth with T2DM have a more aggressive course and increased complications. Options for pharmacotherapies remained limited to insulin and metformin until the approval of sodium-glucose cotransporter-2 (SGLT2) inhibitors, and glucagon-like peptide-1(GLP-1) and gastric inhibitory polypeptide (GIP) receptors agonists (RA) in recent years throughout the USA and Europe. Clinical trials investigating the effects of these medications have been relatively short in duration, and more data are needed following long-term glycemic control as well as cardiovascular and renal outcomes. This review focuses on clinically relevant considerations including patient counseling, dosing, side effects, and treatment goals for the pharmacological management of T2DM in youth.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1",
-   "Metformin"
-  ],
-  "summary_short": "Compared with adults, youth with T2DM have a more aggressive course and increased complications.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/14651858.cd013498.pub3",
-  "title": "(Ultra-)long-acting insulin analogues for people with type 1 diabetes mellitus: a network meta-analysis.",
-  "link": "https://doi.org/10.1002/14651858.cd013498.pub3",
-  "abstract": "Rationale People with type 1 diabetes mellitus (T1DM) require insulin for survival. It remains unclear whether long-acting or ultra-long-acting insulins offer advantages, particularly regarding hypoglycaemia and diabetes-related complications. Objectives Primary objective: to compare the effects of long-term treatment with long-acting or ultra-long-acting insulin analogues to neutral protamine Hagedorn (NPH) insulin or another long-acting or ultra-long-acting insulin analogue in people with T1DM through a network meta-analysis (NMA). Secondary objective to estimate the relative ranking of long-acting and ultra-long-acting insulin analogues compared to NPH insulin. Search methods We searched CENTRAL, MEDLINE, and clinical trial registries, among other resources. The latest search was conducted on 4 October 2025. Eligibility criteria We included randomised controlled trials (RCTs) of at least 24 weeks comparing long-acting or ultra-long-acting insulins with NPH insulin or another long-acting or ultra-long-acting insulin in people with T1DM. Outcomes Critical outcomes were glycaemic control (haemoglobin A1C (HbA1c) and fasting blood glucose (FBG)), hypoglycaemia, nocturnal hypoglycaemia, and diabetic ketoacidosis. In adults, we also assessed quality of life and adherence to treatment; in children, all-cause mortality and hospitalisation. Risk of bias We appraised studies using the Cochrane RoB 2 tool. Synthesis methods We performed frequentist NMA to analyse critical outcomes, u",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Rationale People with type 1 diabetes mellitus (T1DM) require insulin for survival. It remains unclear whether long-acting or ultra-long-acting insulins offer advantages, particularly regarding hypoglycaemia and diabetes-related complications.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.4103/neurol-india.neurol-india-d-26-00840",
-  "title": "Generic Semaglutide and Wernicke Encephalopathy: A Call for Thiamine Vigilance in India.",
-  "link": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00840",
-  "abstract": "",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.tjnut.2026.101976",
-  "title": "Acute Citrulline Supplementation Increases Arginine Availability and Sensing but Not mTORC1-dependent Translation Initiation and Protein Synthesis in Skeletal Muscle of Preterm Piglets.",
-  "link": "https://doi.org/10.1016/j.tjnut.2026.101976",
-  "abstract": "Background Arginine (Arg) is a conditionally indispensable amino acid in neonates that can activate mechanistic target of rapamycin complex 1 (mTORC1) signaling. Enteral Arg undergoes splanchnic extraction and intake may not increase systemic Arg availability sufficiently to activate mTORC1. Citrulline, an Arg precursor, bypasses first-pass metabolism and may provide a strategy to increase systemic Arg availability and improve anabolic resistance to feeding in skeletal muscle after preterm birth. Objective We evaluated whether citrulline supplementation can enhance protein synthesis in skeletal muscle of a preterm piglet model by increasing Arg bioavailability and stimulation of mTORC1 signaling pathways. Methods Preterm piglets delivered by cesarean section at gestational day 105 received total parenteral nutrition for 3 days. On day 4, piglets were fed via continuous intragastric infusion a milk replacement formula sufficient to meet nutrient requirements and supplemented with alanine (ALA; 600 \u03bcmol\u00b7kg -1 \u00b7h -1 ; n = 13) or citrulline (CIT; 600 \u03bcmol\u00b7kg -1 \u00b7h -1 ; n = 14). Fractional protein synthesis rate was measured using a flooding dose of L-[ring- 2 H 5 ]-phenylalanine. Skeletal muscles were analyzed for amino acid concentrations, arginine sensing activation, and mTORC1 signaling biomarkers. Results Citrulline supplementation increased concentrations of plasma Arg (3.1-fold; P Conclusions Acute citrulline supplementation increases Arg availability and engages Arg sensin",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "nutrition"
-  ],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "Results Citrulline supplementation increased concentrations of plasma Arg (3.1-fold; P Conclusions Acute citrulline supplementation increases Arg availability and engages Arg sensin",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.ecoenv.2026.121161",
-  "title": "Perfluorooctanoic acid exposure, placental dysfunction, and preterm birth: Potential involvement of ferroptosis and autophagy.",
-  "link": "https://doi.org/10.1016/j.ecoenv.2026.121161",
-  "abstract": "Perfluorooctanoic acid (PFOA), a representative per- and polyfluoroalkyl substance (PFAS), is a widespread and persistent environmental pollutant. Epidemiological evidence has linked gestational PFOA exposure to preterm birth, yet the underlying molecular mechanisms remain poorly understood. The placenta is essential for sustaining pregnancy, and dysregulated ferroptosis and autophagy are closely associated with placental dysfunction. However, whether placental ferroptosis and autophagy are involved in PFOA-associated preterm birth remains unclear. Here, we established a mouse model of gestational PFOA exposure and combined histopathological examination, multi-omics analyses (proteomics and metabolomics), molecular validation, and trophoblast cell-based intervention experiments to explore the mechanism. PFOA exposure dose-dependently induced preterm birth and fetal developmental abnormalities, accompanied by placental hemorrhage and edema. Multi-omics analyses implicated ferroptosis- and autophagy-related pathways in the placental response to PFOA. Molecular validation indicated that PFOA promoted ferroptosis in mouse placentas and trophoblast cells and inhibited placental autophagy. In HTR-8/SVneo cells, ferrostatin-1 and rapamycin improved cell viability and reversed key molecular alterations, supporting the involvement of ferroptosis and autophagy in PFOA-induced trophoblast injury. These findings suggest that dysregulated ferroptosis and autophagy may contribute to PFOA-i",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-07T00:00:00+00:00",
-  "tags": [
-   "autophagy"
-  ],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "In HTR-8/SVneo cells, ferrostatin-1 and rapamycin improved cell viability and reversed key molecular alterations, supporting the involvement of ferroptosis and autophagy in PFOA-induced trophoblast injury. These findings suggest that dysregulated ferroptosis and autophagy may contribute to PFOA-i",
   "summary_source": "extractive"
  }
 ]
