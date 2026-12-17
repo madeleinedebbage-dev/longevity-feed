@@ -1,5 +1,22 @@
 [
  {
+  "id": "https://www.nature.com/articles/s43587-026-01285-x",
+  "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
+  "link": "https://www.nature.com/articles/s43587-026-01285-x",
+  "abstract": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-x The authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobulin family-associated inflammatory remodeling and LARS2-associated mitochondrial dysfunction, both converging on cellular senescence.",
+  "journal": "Nature Aging",
+  "publisher": "Nature Portfolio",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "mitochondrial dysfunction",
+   "senescence"
+  ],
+  "topics": [],
+  "summary_short": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-x The authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobulin family-associated inflammatory remodeling and LARS2-associated mitochondrial dysfunction, both\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.36721/pjps/2026.40.16851.1",
   "title": "&lt;b&gt;&lt;b&gt;Safety profile and potential favorable reporting signals of liraglutide in patients with ulcerative colitis: A FAERS pharmacovigilance and network pharmacology study&lt;/b&gt;&lt;/b&gt;.",
   "link": "https://doi.org/10.36721/pjps/2026.40.16851.1",
@@ -27,6 +44,21 @@
    "GLP-1"
   ],
   "summary_short": "Sodium-glucose cotransporter-2 inhibitors (SGLT2i) have become foundational therapies for nephroprotection, transforming the management of chronic kidney disease (CKD) beyond the traditional risk factors. This chapter synthesizes evidence from randomized controlled trials and real-world studies demonstrating that\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70890",
+  "title": "Phosphocholine Delays Ovarian Aging Through AIFM2\u2010Associated Ferroptosis Regulation",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70890?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-16T10:22:55+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
   "summary_source": "extractive"
  },
  {
@@ -4393,36 +4425,6 @@
    "GLP-1"
   ],
   "summary_short": "Globally, the concurrent epidemics of obesity and metabolic-dysfunction associated steatotic liver disease (MASLD) constitute a major public health challenge, underpinned by shared pathophysiological mechanisms including insulin resistance and chronic inflammation. Treatment paradigms are transitioning from\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1055/a-3015-8143",
-  "title": "Lithium Therapeutic Drug Monitoring during GLP-1-Based Therapy: An Annotation to the 2026 AGNP TDM Guidelines.",
-  "link": "https://doi.org/10.1055/a-3015-8143",
-  "abstract": "Abstract Lithium is a Level 1 drug in the 2026 Working Group for Neuropsychopharmacology and Pharmacopsychiatry guidelines, and its combination with glucagon-like peptide-1-based therapy already falls under the entry for known or suspected drug interactions; we propose no new category. Ten reports describe supratherapeutic concentrations, toxicity or a rise at an unchanged dose. In June 2026, the European Medicines Agency assessed a signal of increased lithium concentrations, at that stage not among those for which product-information changes were recommended. Reduced intake and gastrointestinal losses are the most plausible mechanisms, and none accounts for the whole series. Our argument is not that events cluster on the escalation schedule but that paired trough concentrations around a scheduled change improve temporal interpretability.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-08T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "In June 2026, the European Medicines Agency assessed a signal of increased lithium concentrations, at that stage not among those for which product-information changes were recommended. Reduced intake and gastrointestinal losses are the most plausible mechanisms, and none accounts for the whole series.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1172/jci203357",
-  "title": "Resmetirom activates AMPK and enhances the therapeutic effect of semaglutide in mice with MASH.",
-  "link": "https://doi.org/10.1172/jci203357",
-  "abstract": "Semaglutide and resmetirom are the first approved therapies for metabolic dysfunction-associated steatohepatitis (MASH), yet many patients fail to achieve complete resolution of MASH or fibrosis with either therapy alone. Because semaglutide primarily reduces energy intake and improves systemic metabolic control, whereas resmetirom directly enhances hepatic oxidative metabolism, we tested whether combining these therapies would produce greater metabolic and hepatic benefits than either monotherapy. Mice housed at thermoneutrality and fed a high-fat and fructose diet with established obesity, insulin resistance and MASH were treated with vehicle, semaglutide, resmetirom, or the combination of semaglutide and resmetirom. We assessed body composition, energy expenditure, glucose homeostasis, liver histology, hepatic mitochondrial function, and molecular signaling pathways using transcriptomics, immunoblotting, and targeted metabolic phenotyping. Combination therapy produced greater weight loss and more complete resolution of MASH and fibrosis than either treatment alone. These improvements were accompanied by increased energy expenditure, enhanced fatty acid oxidation, and restoration of hepatic mitochondrial content and function. Mechanistically, resmetirom rapidly activated hepatic AMPK signaling and, with chronic treatment, increased ACC and ULK1 phosphorylation and PGC1\u03b1 abundance; these effects were enhanced by combination therapy and attenuated by hepatocyte-specific AMPK ",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-08T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "These improvements were accompanied by increased energy expenditure, enhanced fatty acid oxidation, and restoration of hepatic mitochondrial content and function. Mechanistically, resmetirom rapidly activated hepatic AMPK signaling and, with chronic treatment, increased ACC and ULK1 phosphorylation and PGC1\u03b1\u2026",
   "summary_source": "extractive"
  }
 ]
