@@ -1,5 +1,83 @@
 [
  {
+  "id": "10.1111/risa.70431",
+  "title": "Multilevel Modeling and Clustering of Risk Perceptions of Climate and Severe Weather and Natural Hazard Preparedness Across Countries.",
+  "link": "https://doi.org/10.1111/risa.70431",
+  "abstract": "Prior work typically examines the influence of individual-level factors in predicting risk perceptions of climate and severe weather events and natural hazard preparedness. This is problematic because it ignores the potential influence of country-level factors. In this paper, we address this gap by investigating the relative influence of individual-level and country-level factors on risk perceptions and preparedness. Using individual-level data from the Lloyd's Register Foundation World Risk Poll (WRP), we examine patterns of risk perceptions and preparedness across a wide range of countries, integrating country-level data on natural hazards, climate indicators, governance, and wealth. Our multilevel models indicate that individual experience with severe weather events and projected changes in flood hazards are among the strongest overall predictors of risk perceptions, while projected changes in flood hazards and larger household sizes are among the strongest predictors of natural hazard preparedness. We also find evidence of variation in the effects of individual-level factors, such as age, gender, and urbanicity. Additionally, our cluster analysis identifies six distinct clusters of countries based on natural hazard preparedness, affluence (a composite of governance and income), and concern about severe weather. Our findings provide insights for risk communication strategies, offering a foundation for tailored interventions that account for individual experiences and natio",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Our multilevel models indicate that individual experience with severe weather events and projected changes in flood hazards are among the strongest overall predictors of risk perceptions, while projected changes in flood hazards and larger household sizes are among the strongest predictors of natural hazard\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/dmrr.70255",
+  "title": "Antidiabetic Drug Use and Risk of Colorectal Cancer in Patients With Type 2 Diabetes: A Nationwide Cohort Study.",
+  "link": "https://doi.org/10.1002/dmrr.70255",
+  "abstract": "Background Studies have shown inconsistent associations between antidiabetic drug use and colorectal cancer (CRC) risk of type 2 diabetes (T2DM). This study aimed to determine the role of antidiabetic drugs (biguanide, insulin, and sulfonylurea) in the association between T2DM and CRC risk. Methods This nationwide cohort study (2006-2018) used Swedish national registers to estimate cancer risk. External comparisons with the general population were conducted using standardized incidence ratios (SIRs), while within-cohort drug-specific comparisons were conducted using SIRs, with complementary Cox regression analyses and interaction testing. Results A total of 10,584,374 individuals, including 223,096 patients with T2DM, were followed up for up to 12 years. Among individuals without a family history of CRC, T2DM was associated with an approximately two-fold increased risk of CRC (SIR = 2.0, 95% CI 1.8-2.1), with similar estimates observed across antidiabetic treatment groups (biguanide: 1.8, 1.7-2.0; insulin: 1.9, 1.5-2.2; sulfonylurea: 1.6, 1.2-2.1), including combination therapies. Within-cohort drug-specific comparisons using biguanide users as reference showed no significant differences between drug classes (SIRs \u2248 1.0). Similar patterns were observed in individuals with a family history of CRC, although internal-reference SIRs for insulin and sulfonylurea monotherapy were sensitive to the standardisation scheme. The treatment-by-family-history interaction was not statistica",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Among individuals without a family history of CRC, T2DM was associated with an approximately two-fold increased risk of CRC (SIR = 2.0, 95% CI 1.8-2.1), with similar estimates observed across antidiabetic treatment groups (biguanide: 1.8, 1.7-2.0; insulin: 1.9, 1.5-2.2; sulfonylurea: 1.6, 1.2-2.1), including\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1042/bcj20250134",
+  "title": "Type 1 diabetes and the gut microbiome: the gap between mechanism and reproducible causality.",
+  "link": "https://doi.org/10.1042/bcj20250134",
+  "abstract": "The gut microbiome has emerged as a candidate environmental contributor to type 1 diabetes (T1D) pathogenesis, with longitudinal human cohorts reporting microbial differences before clinical diagnosis, in some studies before islet autoantibodies appear, and further shifts with disease progression. However, despite a growing body of literature, no single microbial signature has been reproducibly linked to disease onset, and proposed mechanisms remain variably supported across human and animal systems. This narrative review evaluates the evidence linking the gut microbiome to T1D through a causality and reproducibility lens, integrating findings from longitudinal human cohorts, animal models, mechanistic pathway studies, and emerging microbiome-targeted intervention trials. We argue that reproducibility failures in this field not only are in part methodological but also reflect conceptual frameworks that conflate taxonomic composition with functional output, treat disease stages as interchangeable, and overinterpret individual mechanistic pathways as sufficient explanations for a multifactorial disease. Additionally, the effects of microbial products depend on their structure, the receptor engaged and the tissue in which they act, and have largely been defined outside T1D. Functional signals, particularly short-chain fatty acid (SCFA) production capacity, were more consistent across the cohorts reviewed here than taxonomic composition, and SCFA, bile acid, and tryptophan pathwa",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "The gut microbiome has emerged as a candidate environmental contributor to type 1 diabetes (T1D) pathogenesis, with longitudinal human cohorts reporting microbial differences before clinical diagnosis, in some studies before islet autoantibodies appear, and further shifts with disease progression. However, despite a\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/edm2.70409",
+  "title": "Efficacy of an 8-Week Synbiotic Supplementation on Glycaemic, Lipid and Anthropometric Profiles in Children With Obesity or Overweight and Insulin Resistance: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+  "link": "https://doi.org/10.1002/edm2.70409",
+  "abstract": "Introduction This randomized, double-blind, placebo-controlled trial evaluated the clinical efficacy of an 8-week multi-strain synbiotic intervention on metabolic, lipid and anthropometric profiles in children with obesity and insulin resistance. Methods Forty children (aged 4-18 years, baseline HOMA-IR > 2.5) were randomly assigned (1:1) to receive either a daily synbiotic sachet (10 9 CFU containing 10 probiotic strains plus fructooligosaccharides) or a matched placebo for 8 weeks. Primary statistical analyses utilized paired t-tests or Wilcoxon signed-rank tests for within-group comparisons, and Analysis of Covariance (ANCOVA, adjusting for baseline covariates) or rank-based ANCOVA for between-group comparisons. Benjamini-Hochberg (BH) corrections were systematically applied to control the false discovery rate across all between-group comparisons. Results All 40 participants completed the trial. Compared to placebo, synbiotic supplementation significantly improved HOMA-IR (median change: -1.12 [IQR: -1.80, -0.40] vs. +0.03 [IQR: -0.20, +0.30] in placebo, BH-adjusted p 2 vs. +0.24 \u00b1 0.05 kg/m 2 , BH-adjusted p 0.05). Expected normal developmental height increases occurred in both groups over the 8-week period (between-group p = 0.282). No adverse events were reported. Conclusions An 8-week synbiotic supplementation improved glycaemic indices, body weight, BMI and triglyceride levels in paediatric subjects with obesity. These preliminary findings warrant further validation i",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Compared to placebo, synbiotic supplementation significantly improved HOMA-IR (median change: -1.12 [IQR: -1.80, -0.40] vs. +0.03 [IQR: -0.20, +0.30] in placebo, BH-adjusted p 2 vs. +0.24 \u00b1 0.05 kg/m 2 , BH-adjusted p 0.05). Conclusions An 8-week synbiotic supplementation improved glycaemic indices, body weight, BMI\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/978-1-0716-5747-8_6",
+  "title": "Induced Dimerization Tools to Deplete Specific Phosphatidylinositol Phosphates.",
+  "link": "https://doi.org/10.1007/978-1-0716-5747-8_6",
+  "abstract": "Chemical dimerization systems have been used to drive acute depletion of polyphosphoinositides (PPIn). They do so by inducing subcellular localization of enzymes that catabolize the PPIn. By using this approach, all seven PPIn can be depleted in living cells and in real time. The rapid permeation of dimerizer agents and the specific expression of recruiter proteins confer great spatial and temporal resolution with minimal cell perturbation. In this chapter, we provide detailed instructions to monitor and induce depletion of PPIn in live cells.",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Chemical dimerization systems have been used to drive acute depletion of polyphosphoinositides (PPIn). They do so by inducing subcellular localization of enzymes that catabolize the PPIn.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/nbm.70463",
+  "title": "Noninvasive Detection of Carnitine O-Acetyltransferase Activity and Oxidative Metabolism in Skeletal Muscle In Vivo Using &lt;sup&gt;13&lt;/sup&gt;C Magnetic Resonance Spectroscopy at 14.1 T.",
+  "link": "https://doi.org/10.1002/nbm.70463",
+  "abstract": "Carnitine O-acetyltransferase (CrAT) catalyzes a reversible conversion between acetyl-CoA and acetylcarnitine that buffers the intramitochondrial balance between acetyl-CoA and CoA, playing a key role in muscle bioenergetics and in regulating utilization of energy substrates. Proton magnetic resonance spectroscopy (MRS) methods have been used to determine acetylcarnitine dynamics, but do not allow determining a metabolic flux through CrAT. Direct measurements of CrAT in vivo remain challenging and have been mostly limited to assays in vitro. MRS combined with the infusion of 13 C labeled tracers allows determining specific metabolic fluxes. However, given the relatively small tissue concentrations of acetylcarnitine, hyperpolarized 13 C MRS has been a method of choice for determining acetylcarnitine metabolism. In this study, we explored the feasibility of detecting [2- 13 C]acetylcarnitine formation in the rat skeletal muscle using localized 13 C MRS at 14.1 T during infusion of [2- 13 C]acetate. The combination of sensitivity increase at high field with the employment of a 1 H- 13 C polarization-transfer technique allowed observing the dynamic labeling of [2- 13 C]acetylcarnitine. Modeling of the 13 C labeling curves of acetylcarnitine and aliphatic carbons of glutamate allowed estimating the flux through CrAT (V CrAT = 0.031 \u00b1 0.012 \u03bcmol/g/min), as well as several fluxes related to mitochondrial oxidative metabolism, including the tricarboxylic acid cycle flux (V TCA = 0.2",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T14:45:00.049546+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Carnitine O-acetyltransferase (CrAT) catalyzes a reversible conversion between acetyl-CoA and acetylcarnitine that buffers the intramitochondrial balance between acetyl-CoA and CoA, playing a key role in muscle bioenergetics and in regulating utilization of energy substrates. Proton magnetic resonance spectroscopy\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.7417/ct.2027.1533",
   "title": "Rediscovering Thermomineral Hydrotherapy for the Treatment of Idiopathic or Chronic Gynecological Pathologies.",
   "link": "https://doi.org/10.7417/ct.2027.1533",
@@ -221,6 +299,60 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.5662/wjm.117351",
+  "title": "Impact of clinical and demographic characteristics on the age at death among Brazilian individuals with type 2 diabetes.",
+  "link": "https://doi.org/10.5662/wjm.117351",
+  "abstract": "Background Type 2 diabetes mellitus (T2DM) is a major global health issue, being strongly influenced by social and biological determinants. While average-based analyses provide valuable insights in this topic, they may hide important subgroup-specific mortality risks. Aim To evaluate the impact of clinical and demographic characteristics on the age at death among Brazilian individuals with T2DM. Methods This observational and restrospective study included 1022 individuals with T2DM who received care at an endocrinology clinic in Bauru, S\u00e3o Paulo, Brazil, between 1982 and 2023. Sociodemographic variables included sex, color-race, and marital status. Clinical data included body mass index (BMI). Age at death was analyzed through quantile regression at \u03c4 = 0.10, 0.25, 0.50, and 0.75 percentiles. Results The mean age at death was 72.9 years, with pronounced variability across quantiles. Women consistently died at older ages than men across all quantiles, while White individuals exhibited higher age at death, mainly in the lower and median quantiles. Marital status was not associated with the mean age at death, but showed heterogeneous effects across quantiles. BMI was inversely associated with the age at death across the entire distribution, with obesity consistently predicting lower ages at death. Underweight was associated with reduced age at death only among older individuals, whereas overweight showed no significant association. Conclusion Mortality in individuals with T2DM r",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-20T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "BMI was inversely associated with the age at death across the entire distribution, with obesity consistently predicting lower ages at death. Underweight was associated with reduced age at death only among older individuals, whereas overweight showed no significant association.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.5662/wjm.129823",
+  "title": "Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval.",
+  "link": "https://doi.org/10.5662/wjm.129823",
+  "abstract": "Serial computed tomography (CT) can reveal muscle and fat loss before pancreatic ductal adenocarcinoma (PDAC) is diagnosed. We reviewed studies published through September 30, 2026, to determine when those changes could first have been recognized. Most studies reconstructed tissue changes in people who subsequently received a diagnosis. In the largest analysis of within-person change, 464 of 581 cases (79.9%) contributed a scan at diagnosis. Two reports shared 1690 cases. No study in this review showed that a CT body-composition trajectory identified during care for an unrelated indication in a patient without suspected PDAC led to earlier diagnosis or improved clinical outcomes. A prospective evaluation should count how many patients undergoing routine abdominal CT have a comparable prior scan and measure the additional cancers and false-positive investigations attributable to tissue measurements beyond pancreas-focused assessment.",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-20T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Serial computed tomography (CT) can reveal muscle and fat loss before pancreatic ductal adenocarcinoma (PDAC) is diagnosed. No study in this review showed that a CT body-composition trajectory identified during care for an unrelated indication in a patient without suspected PDAC led to earlier diagnosis or improved\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.5662/wjm.121475",
+  "title": "Pharmacology and cardiometabolic impacts of the oral small-molecule glucagon-like peptide-1 receptor agonist orforglipron.",
+  "link": "https://doi.org/10.5662/wjm.121475",
+  "abstract": "Type 2 diabetes mellitus and obesity are synonymously related and together impact more than 500 million people globally. In fact, obesity alone affects over 2 billion people worldwide and increases the risk of multiple health complications. These two interrelated entities serve as the primary drivers for atherosclerotic cardiovascular disease, which is the leading cause of death worldwide. Injectable glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) have been shown to preserve vascular health by preventing endothelial dysfunction, which partly explains their reduction in major adverse cardiovascular events. However, despite overwhelming evidence for injectable GLP-1RAs and their effects on weight loss and glycemic control, hesitancy among individuals remains a significant barrier to long-term adherence. Orforglipron is a nonpeptide GLP-1RA that is designated for once-daily administration without restrictions on food or liquid intake. This offers unparalleled convenience and removes the need for injections, needles, and refrigeration. Several large-scale trials have shown clinically meaningful reductions in modifiable cardiovascular risk factors, including weight, blood pressure, cholesterol, and glycated hemoglobin. The drug is associated with consistent reductions in atherosclerotic cardiovascular disease risk factors and serves as a reasonable alternative to injectable GLP-1RAs in patients with obesity and/or type 2 diabetes mellitus. More clinical trials are needed t",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-20T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "The drug is associated with consistent reductions in atherosclerotic cardiovascular disease risk factors and serves as a reasonable alternative to injectable GLP-1RAs in patients with obesity and/or type 2 diabetes mellitus.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.5662/wjm.120850",
+  "title": "Beyond hormones, cholesterol metabolism as a modulator of estrogen receptor-positive luminal breast cancer.",
+  "link": "https://doi.org/10.5662/wjm.120850",
+  "abstract": "Breast cancer is the most prevalent cancer among women; genetic alterations play a significant role and have garnered attention in current research. Breast cancers are categorized into subtypes based on molecular features, including hormone receptor [estrogen receptor (ER) and progesterone receptor] activation, HER2 gene mutations, and BRCA gene mutations. Mutations in the ARID1A gene are the most common alterations in the switch/sucrose non-fermentable complex in ER-positive (ER+) breast cancer, and AT-rich interaction domain 1A inactivation is a key mechanism driving endocrine resistance. Targeting AT-rich interaction domain 1A and regulating this gene may have therapeutic benefits. ER+ luminal breast cancer is characterized by a strong dependence on hormonal signaling and is the most prevalent molecular subtype of the disease. Cholesterol metabolism plays crucial roles in tumor behavior, including its microenvironment, immune function, metastasis, and endocrine resistance. Statins, which reduce cholesterol levels, may decrease 27-hydroxycholesterol levels and thus reduce ER activation. However, cholesterol metabolism is not the only mechanism involved in ER+ breast cancer; it also depends on factors such as the cell proliferation index (Ki-67), luminal A or B subtype, and ESR1 gene status. In addition to its structural role, cholesterol acts as a bioactive metabolic substrate that directly influences ER signaling through membrane organization, steroid precursor availabilit",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-20T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Breast cancer is the most prevalent cancer among women; genetic alterations play a significant role and have garnered attention in current research. Breast cancers are categorized into subtypes based on molecular features, including hormone receptor [estrogen receptor (ER) and progesterone receptor] activation, HER2\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1002/glia.70276",
   "title": "Phosphoinositide Turnover Through Phospholipase C-Gamma Regulates Draper-Dependent Engulfment in Glia.",
   "link": "https://doi.org/10.1002/glia.70276",
@@ -350,6 +482,168 @@
   ],
   "topics": [],
   "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.taap.2026.118151",
+  "title": "Bioactivity and toxicity profiling of dietary supplements: A comparative analysis using the Tox21 10K library.",
+  "link": "https://doi.org/10.1016/j.taap.2026.118151",
+  "abstract": "Dietary supplements are widely used to address nutritional deficiencies and support overall health by incorporating nutrients, minerals, and other beneficial substances into the diet. Advocates of dietary supplements often promote their use to improve longevity and reduce health expenditures. In this study, the bioactivity and potential toxicity of dietary supplements were evaluated. We compiled and characterized a comprehensive list of 127 dietary supplements, including purified constituents and plant extracts, within the Tox21 10K library, a comprehensive collection of approximately 10,000 chemicals representing 8969 unique entities. A systematic comparison of dietary supplements versus other Tox21 compounds was performed by comparing the activities of these two classes of substances against the Tox21 panel of 93 quantitative high-throughput screening (qHTS) assays. Dietary supplements that exhibited potent activity against specific biological pathways or broad activity across multiple assays were identified and further evaluated. Additionally, dietary supplements with limited or no previous reports on their biological activities in signaling pathways were characterized to provide insight into their potential biological and toxicological effects. Overall, the activity profiles highlighted in this study contribute to a more thorough understanding of the effects and toxicity risks associated with dietary supplements.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Overall, the activity profiles highlighted in this study contribute to a more thorough understanding of the effects and toxicity risks associated with dietary supplements.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.lanhl.2026.100967",
+  "title": "Precision geromedicine: the (r)evolution of geriatric medicine?",
+  "link": "https://doi.org/10.1016/j.lanhl.2026.100967",
+  "abstract": "",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.jnha.2026.101073",
+  "title": "Association of dietary patterns and leisure activities with cognitive function and activities of daily living: A national cohort study of Chinese older adults.",
+  "link": "https://doi.org/10.1016/j.jnha.2026.101073",
+  "abstract": "Objectives This study aimed to characterise nutrient intake in Chinese older adults and examine the associations of dietary patterns (DPs) and leisure activities (LAs) with incident cognitive impairment and activities of daily living (ADL) limitations. Design Cohort study. Setting National population-based cohort using data from the Chinese Longitudinal Healthy Longevity Survey, 2008-2018. Participants 9334 community-dwelling Chinese adults aged \u226560 years. Measurements Baseline data were collected in 2008. DPs were derived from a food frequency questionnaire using principal component factor analysis, and LAs were assessed using a structured questionnaire. Cognitive impairment was defined by education-adjusted Mini-Mental State Examination cut-offs ( 6 years). ADL limitation was defined as a Katz Index score of 7 or above. Incident cognitive impairment and ADL limitation were followed up over 10 years. Multivariable-adjusted Cox proportional hazards regression models were used to examine the independent and joint associations of DPs and LAs with outcomes. Results Three distinct DPs were identified: ovolactovegetarian, omnivorous, and vegan diets. Compared with the ovolactovegetarian pattern, omnivorous and vegan diets were associated with reduced risks of incident cognitive impairment (fully adjusted HR=0.85, 95% CI: 0.75-0.96; HR=0.84, 95% CI: 0.75-0.95, respectively) and ADL limitation (fully adjusted HR=0.73, 95% CI: 0.66-0.81; HR=0.73, 95% CI: 0.66-0.81, respectively). Hig",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [
+   "ageing",
+   "longevity"
+  ],
+  "topics": [],
+  "summary_short": "Compared with the ovolactovegetarian pattern, omnivorous and vegan diets were associated with reduced risks of incident cognitive impairment (fully adjusted HR=0.85, 95% CI: 0.75-0.96; HR=0.84, 95% CI: 0.75-0.95, respectively) and ADL limitation (fully adjusted HR=0.73, 95% CI: 0.66-0.81; HR=0.73, 95% CI: 0.66-0.81\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1080/15502783.2026.2772161",
+  "title": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+  "link": "https://doi.org/10.1080/15502783.2026.2772161",
+  "abstract": "Background Supplement use is common in women's soccer, yet most supplement trials in soccer have recruited men. We mapped the research on dietary supplements in female soccer players. Methods Following JBI guidance and the PRISMA extension for scoping reviews, we searched PubMed, Scopus, and Web of Science Core Collection on 11 October 2026. We charted supplements, dosing, outcomes, menstrual cycle and contraceptive reporting, and survey findings on use. Results From 1248 records, 46 reports of 45 studies met the criteria: 36 intervention reports and 10 observational studies. Seventeen reports were charted from the abstract alone because their full texts were not accessible. Two-thirds of the reports (31 of 46) appeared from 2020 onwards. Caffeine and creatine led the intervention evidence with five reports each. The median trial analyzed 14 female players (range 1 to 71). Menstrual cycle phase was not mentioned in 22 intervention reports (61.1%), and only two trials tested players in a defined phase or matched phase across conditions. Hormonal contraception was reported in six reports. None of the six mixed-sex trials reported every outcome separately for women. Among female players, four separate surveys, not directly comparable, reported use by 73.7% to 97.3% of players, with vitamin D, omega-3 fatty acids, protein, creatine, and caffeine named most often. Conclusion Evidence on supplements in female soccer players is young, small, and centered on performance, while female",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Background Supplement use is common in women's soccer, yet most supplement trials in soccer have recruited men. We mapped the research on dietary supplements in female soccer players.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.ejphar.2026.179675",
+  "title": "Protective effects of TRPV4 channel-mediated endogenous GLP-1 against intestinal inflammation and mucosal injury.",
+  "link": "https://doi.org/10.1016/j.ejphar.2026.179675",
+  "abstract": "Aim Exogenous glucagon-like peptide-1 (GLP-1) is involved in regulating inflammation, but whether endogenous GLP-1 plays a regulatory role, particularly the release of endogenous GLP-1 regulated by TRP channels, remains unknown. Here, we investigated the effect of TRPV4 channels on endogenous GLP-1, as well as the protective role and underlying mechanisms of GLP-1 in intestinal inflammation. Methods A mouse model of inflammation was established using lipopolysaccharide (LPS). After pharmacological intervention, ELISAs were used to detect GLP-1, and inflammatory factors (IL-1\u03b2, TNF-\u0251, et.al). GLP-1 protein expression in the ileal tissue was detected using immunohistochemistry. The expression of proteins, GLP-1, GLP-1R, TLR4/NF-\u03baB, and tight junction (ZO-1 and occludin) was detected using Western blotting. Results Compared with the control group, serum GLP-1 levels at 6 and 24 h were similar in LPS-treated mice. Combination with GSK1016790A, GLP-1 at 6 h was not obvious,but increased within 24 h. In the inflammatory, the protein of GLP-1 and GLP-1R in ileal tissue did not change significantly, but GSK1016790A promoted the expression of these proteins. LPS promotes the secretion of inflammatory factors IL-1\u03b2, TNF-\u0251, IL-6 and IL-10, whereas TRPV4 activation inhibits the proinflammatory factors IL-1\u03b2, TNF-\u0251 and IL-6 and promotes the anti-inflammatory factor IL-10. More importantly, the inflammation is regulated by GLP-1R. Finally, we revealed that the TRPV4/GLP-1/GLP-1R axis exert",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "Combination with GSK1016790A, GLP-1 at 6 h was not obvious,but increased within 24 h.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.ajog.2026.12.009",
+  "title": "Timing of GLP-1 Receptor Agonist Fills Relative to Conception Among Commercially Insured Women.",
+  "link": "https://doi.org/10.1016/j.ajog.2026.12.009",
+  "abstract": "",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.taap.2026.118149",
+  "title": "Toxicity associated with the therapeutic and non-therapeutic use of semaglutide: A systematic review.",
+  "link": "https://doi.org/10.1016/j.taap.2026.118149",
+  "abstract": "Semaglutide is one of the most relevant pharmacological treatments for type 2 diabetes mellitus, overweight and obesity, all three of them conditions with a major impact on global health. Available in three different formulations, this glucagon-like peptide-1 receptor agonist contributes to improve glycaemic control and weight loss, among other effects. However, its therapeutic efficacy has led to an increase in its use outside its approved indications. Therefore, a literature review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines using the search engine PubMed (Medline database) to evaluate and compare the toxicity profile of semaglutide in therapeutic and non-therapeutic uses. A total of 68 articles were included in the review. The findings indicate that semaglutide is generally a safe drug, with mostly mild and predominantly gastrointestinal adverse reactions. Its toxicity appears to be dose-dependent and comparable across formulations, although oral administration may be associated with a higher incidence of adverse effects. The safety profile does not seem to vary substantially according to the therapeutic indication, and no major differences were identified between adverse reactions occurring in therapeutic versus non-therapeutic contexts. However, the limited number of studies addressing non-therapeutic uses and the predominance of case reports do not allow for a meaningful comparison of safety profiles",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "The findings indicate that semaglutide is generally a safe drug, with mostly mild and predominantly gastrointestinal adverse reactions. Its toxicity appears to be dose-dependent and comparable across formulations, although oral administration may be associated with a higher incidence of adverse effects.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1016/j.jaut.2026.103681",
+  "title": "Association of SGLT2 inhibitor use with risk of new-onset autoimmune diseases in type 2 diabetes: A target trial emulation study.",
+  "link": "https://doi.org/10.1016/j.jaut.2026.103681",
+  "abstract": "Background Patients with type 2 diabetes mellitus (T2DM) have increased risks of autoimmune diseases (AIDs). Sodium-glucose cotransporter-2 inhibitors (SGLT2i) confer cardiometabolic benefits, but their impact on risk of new-onset autoimmune diseases remains unclear. Methods We emulated a target trial using de-identified electronic health records from the TriNetX Research Network. Adults (\u226518 years) with T2DM initiating SGLT2i or glucagon-like peptide-1 receptor agonists (GLP-1 RA) between June 2013 and June 2025 were included. After exclusions for prior AIDs and other criteria, cohorts were matched 1:1 by propensity score. Cox proportional hazards models estimated hazard ratios (HRs) with 95% confidence intervals (CIs) for individual AID outcomes. Results After matching, 246,669 patients were included per group. Before multiplicity adjustment, initiation of SGLT2i was associated with lower risks of ankylosing spondylitis (HR 0.81; 95% CI, 0.66-0.98), multiple sclerosis (HR 0.77; 95% CI, 0.63-0.94), vasculitis (HR 0.81; 95% CI, 0.72-0.92), and inflammatory bowel disease codes (K50-K52; HR 0.94; 95% CI, 0.91-0.97) compared with GLP-1 RA. No significant differences were observed for other AIDs. After Bonferroni correction, vasculitis and inflammatory bowel disease (K50-K52) remained significant (five-year risk differences -0.09 and -0.35 percentage points), whereas multiple sclerosis and ankylosing spondylitis did not. Sensitivity analyses supported inflammatory bowel disease a",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "GLP-1"
+  ],
+  "summary_short": "Background Patients with type 2 diabetes mellitus (T2DM) have increased risks of autoimmune diseases (AIDs). Before multiplicity adjustment, initiation of SGLT2i was associated with lower risks of ankylosing spondylitis (HR 0.81; 95% CI, 0.66-0.98), multiple sclerosis (HR 0.77; 95% CI, 0.63-0.94), vasculitis (HR 0.81\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/jdi.70527",
+  "title": "Patient participation in multidisciplinary diabetes conferences: A mixed-methods study of feasibility, acceptability, and patient experience.",
+  "link": "https://doi.org/10.1111/jdi.70527",
+  "abstract": "Aims/introduction Multidisciplinary diabetes care conferences are traditionally held without patients. We implemented a patient-participatory diabetes conference in which an inpatient admitted for diabetes management attended their own multidisciplinary conference and assessed its feasibility, acceptability, and patient experience. Materials and methods In this single-center cross-sectional study with a convergent mixed-methods design, patients attending a conference between May 2020 and March 2026 completed an unsigned post-conference questionnaire comprising Likert-scale, categorical, and open-ended items. Patient-reported outcomes were summarized as medians with interquartile ranges, response distributions, and frequencies, with denominators reported item by item. We analyzed all 408 free-text responses from the 93 participants using conventional inductive qualitative content analysis. Clinical background and therapy changes were obtained from the medical records of 86 identified respondents. Results Patients participated in 113 of 228 sessions (49.6%); 93 (82.3%) returned questionnaires. Median ratings were 5 for overall satisfaction, satisfaction with explanations, and willingness to recommend the conference, whereas pre-participation anxiety was modest (median = 3). Qualitative analysis yielded ten categories grouped into three themes: perceived gains (a valuable experience, visibility of team-based care, knowledge acquisition, and objective understanding of one's condi",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Aims/introduction Multidisciplinary diabetes care conferences are traditionally held without patients. We implemented a patient-participatory diabetes conference in which an inpatient admitted for diabetes management attended their own multidisciplinary conference and assessed its feasibility, acceptability, and\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1055/a-3036-4828",
+  "title": "Effects of metformin on blood lactate kinetics in type 2 diabetes: an exploratory study.",
+  "link": "https://doi.org/10.1055/a-3036-4828",
+  "abstract": "This exploratory randomized placebo-controlled crossover trial with case-control comparison investigated the effects of acute metformin (vs. placebo) on blood lactate kinetics during postprandial, aerobic, and anaerobic exercise tests in type 2 diabetes patients chronically treated with metformin, and compared responses with metformin-na\u00efve non-diabetic controls. Seven patients completed two sessions with acute metformin or placebo, and ten matched control individuals completed one session without medication. Overall lactate concentrations were higher with metformin than placebo (p=0.008), with a greater area under the curve during anaerobic exercise (p=0.04), but not postprandial (p=0.18) or aerobic exercise (p=0.22). Acute metformin also increased the power output corresponding to the first lactate threshold (p<0.05). Patients with diabetes exhibited overall higher but non-significant lactate concentrations compared with metformin-na\u00efve controls (p=0.10), with significant differences observed at the final stage of aerobic exercise and during its subsequent recovery period (p=0.02). These findings suggest that the effects of metformin on lactate metabolism are physiological context-dependent and may differ between acute exposure and chronic treatment. This highlights the importance of considering the context and duration of metformin exposure and provides novel insights into metabolic responses to metformin during feeding and exercise in type 2 diabetes.",
+  "journal": "Metformin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [
+   "exercise"
+  ],
+  "topics": [
+   "Metformin"
+  ],
+  "summary_short": "Acute metformin also increased the power output corresponding to the first lactate threshold (p<0.05). These findings suggest that the effects of metformin on lactate metabolism are physiological context-dependent and may differ between acute exposure and chronic treatment.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s40035-026-00608-7",
+  "title": "Targeting TREM2 in Alzheimer's disease: from pathogenic mechanisms to natural product-derived therapeutic interventions.",
+  "link": "https://doi.org/10.1186/s40035-026-00608-7",
+  "abstract": "Alzheimer's disease (AD) is a devastating neurodegenerative disorder that constitutes a critical public health challenge in aging populations, imposing substantial economic burdens on healthcare systems worldwide. Despite decades of intensive research, no curative therapies for AD are currently available, highlighting the urgent need for innovative disease-modifying therapies. In recent years, genome-wide association studies have implicated multiple genetic risk factors for AD in genes expressed in microglia, among which triggering receptor expressed on myeloid cells 2 (TREM2) has received particular attention. Genetic variants in TREM2 significantly increase the risk of AD, while restoring the microglial TREM2 function markedly alleviates disease progression, making it an attractive therapeutic target for AD. Several TREM2-targeting therapeutic agents have now advanced into clinical trials based on compelling evidence from human genetics and preclinical studies. However, the therapeutic efficacy of TREM2 agonism is highly dependent on disease stage. Indiscriminate enhancement of TREM2 function may not produce beneficial outcomes. Moreover, current TREM2-targeting therapies are largely restricted to agonistic antibodies. In this review, we outline recent advances in TREM2 research across different stages of AD progression and provide a stage-stratified view of when TREM2 activation or inhibition might be appropriate. Ongoing clinical trials targeting TREM2 are discussed, and ",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Alzheimer's disease (AD) is a devastating neurodegenerative disorder that constitutes a critical public health challenge in aging populations, imposing substantial economic burdens on healthcare systems worldwide. Despite decades of intensive research, no curative therapies for AD are currently available, highlighting\u2026",
   "summary_source": "extractive"
  },
  {
@@ -1062,6 +1356,116 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1126/sciadv.aeh7164",
+  "title": "Integrated quantum-secured cryptographic memory in customizable single nanodiamonds.",
+  "link": "https://doi.org/10.1126/sciadv.aeh7164",
+  "abstract": "As advanced physical cloning and cyber-extraction techniques escalate, achieving robust hardware-level information security has become a critical global challenge. Conventional hardware architectures are inherently vulnerable because memory and cryptographic components are physically separated, exposing sensitive data to interception. While physical unclonable functions (PUFs) offer robust authentication, integrating them with high-density data writing within a unified nanoscale medium remains challenging. Here, we present an intrinsically secure all-in-one architecture that combines high-dimensional data encoding with multiscale physical encryption within single nanodiamonds (NDs). Through precise focused-electron-beam irradiation, we achieve single-nanoparticle defect engineering, enabling deterministic base-36 data writing within individual NDs. This customized memory layer is locked within the medium's inherent stochasticity, combining microscale spatial PUFs with strictly irreproducible atomic-scale quantum fingerprints extracted via optically detected magnetic resonance (ODMR). By embedding deterministic memory into an unclonable physical environment, our approach mitigates the vulnerabilities of separated hardware, providing a highly resilient solid-state foundation for tamper-proof memory, zero-trust architectures and next-generation information technologies.",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "As advanced physical cloning and cyber-extraction techniques escalate, achieving robust hardware-level information security has become a critical global challenge. Conventional hardware architectures are inherently vulnerable because memory and cryptographic components are physically separated, exposing sensitive data\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s43556-026-00686-z",
+  "title": "Mitochondrial dysfunction in human diseases: from mechanisms to therapies.",
+  "link": "https://doi.org/10.1186/s43556-026-00686-z",
+  "abstract": "Mitochondria are central organelles that sustain cellular energy metabolism, redox homeostasis, calcium balance, and cell fate decisions, and the precise regulation of mitochondrial homeostasis is essential for organismal health. Mitochondrial homeostasis is coordinately maintained by six core mechanisms, specifically mitochondrial biogenesis, mitochondrial dynamics, mitophagy, redox balance, mitochondria-associated endoplasmic reticulum membranes (MAMs), and mtDNA stability. Dysregulation of any of these components induces mitochondrial dysfunction, which ultimately contributes to the pathogenesis of major diseases, including neurodegenerative, neuropsychiatric, cardiovascular, and metabolic disorders as well as cancer. However, the disease-specific molecular mechanisms of mitochondrial dysfunction and their correspondence with targeted therapies remain insufficiently integrated, hampering the translation of mitochondria-targeted treatments from bench to bedside. This review is organized around mechanisms, diseases, and therapies. The molecular regulation of the six core mechanisms and the pathological consequences of their dysregulation are first described. The shared patterns and disease-specific manifestations of mitochondrial dysfunction across major disease categories are then delineated. Finally, mitochondria-targeted therapeutic strategies are summarized, encompassing antioxidants, modulators of mitochondrial dynamics and mitophagy, activators of mitochondrial biogene",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [
+   "mitochondrial dysfunction"
+  ],
+  "topics": [],
+  "summary_short": "Mitochondria are central organelles that sustain cellular energy metabolism, redox homeostasis, calcium balance, and cell fate decisions, and the precise regulation of mitochondrial homeostasis is essential for organismal health. Mitochondrial homeostasis is coordinately maintained by six core mechanisms, specifically\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s13244-026-02518-8",
+  "title": "Longitudinal changes of liver steatosis by using attenuation imaging.",
+  "link": "https://doi.org/10.1186/s13244-026-02518-8",
+  "abstract": "Objectives To evaluate the agreement between attenuation imaging (ATI) and magnetic resonance imaging-proton density fat fraction (MRI-PDFF) for assessing liver-fat change after bariatric surgery, and the diagnostic accuracy of ATI before and after bariatric surgery. Materials and methods In this prospective, single-center study, adults undergoing bariatric surgery underwent ATI, B-mode ultrasound, and MRI-PDFF at baseline and 6 months after surgery. Diagnostic accuracy was assessed with area under the receiver operating characteristic (AUROC) analysis; ATI thresholds derived at baseline were applied unchanged at 6 months. Agreement was evaluated with weighted kappa, correlation, and, for change, Bland-Altman analysis. ATI repeatability was estimated from within-examination dispersion. Results Sixty-six patients had paired baseline data and 43 had paired data at both timepoints. At baseline, ATI showed good accuracy (AUROC 0.79-0.91) and correlation with MRI-PDFF (\u03c1 = 0.64), but manufacturer thresholds over-graded steatosis (\u03ba = 0.29). ATI decreased after surgery (0.75 \u00b1 0.12 to 0.62 \u00b1 0.07 dB/cm/MHz, p Conclusion ATI monitors liver-fat reduction after bariatric surgery, but manufacturer thresholds over-grade steatosis in severe obesity and ATI cannot resolve residual steatosis within the near-normal range. ATI thresholds require population-specific calibration before use for post-intervention monitoring. Key points Question Magnetic resonance imaging-proton density fat fract",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Objectives To evaluate the agreement between attenuation imaging (ATI) and magnetic resonance imaging-proton density fat fraction (MRI-PDFF) for assessing liver-fat change after bariatric surgery, and the diagnostic accuracy of ATI before and after bariatric surgery. Materials and methods In this prospective\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1126/sciadv.aei8611",
+  "title": "&lt;i&gt;Wnt7a&lt;/i&gt; is required for M\u00fcllerian duct fusion at the body midline for bipartite uterus formation.",
+  "link": "https://doi.org/10.1126/sciadv.aei8611",
+  "abstract": "Congenital variations of uterine morphology correlate with higher incidences of infertility, high-risk pregnancy, and miscarriage. The genes that regulate uterine morphology are largely unknown. During embryonic development, the M\u00fcllerian ducts and adjacent mesenchyme differentiate into the tissues of the oviducts, uterus, cervix, and upper vagina. In mammals, M\u00fcllerian duct fusion at the body midline leads to species-specific uterine morphologies. Here, we show that Wnt7a is required for M\u00fcllerian duct fusion at the body midline to generate the bipartite uterus of the mouse. Wnt7a null female mice form M\u00fcllerian ducts that do not fuse, resulting in a didelphic reproductive tract. Spatial transcriptome analysis of Wnt7a null and control M\u00fcllerian duct fusion regions revealed a temporal down-regulation of Hox genes in Wnt7a null mesenchyme. These studies identify Wnt7a as a genetic factor that regulates M\u00fcllerian duct fusion for uterine morphogenesis.",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Here, we show that Wnt7a is required for M\u00fcllerian duct fusion at the body midline to generate the bipartite uterus of the mouse.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s11671-026-05221-1",
+  "title": "The impact of hypoxia on cancer biology and emerging nanotherapeutic strategies for cancer treatment.",
+  "link": "https://doi.org/10.1186/s11671-026-05221-1",
+  "abstract": "Tumor hypoxia is a hallmark of cancer progression that drives malignant transformation, therapeutic resistance and poor prognosis. In rapidly growing tumors, oxygen deficiency stabilises hypoxia inducible factor (HIF-1\u03b1), which orchestrates key adaptive mechanisms including metabolic reprogramming, angiogenesis, apoptotic resistance, invasion and metastasis. Under hypoxic conditions, HIF-1\u03b1 is stabilized, translocates to the nucleus, dimerizes with HIF-1\u03b2, and activates the expression of hypoxia-responsive genes, including angiogenic mediators such as VEGF, thereby promoting tumour progression and angiogenesis. All these factors reinforce tumor aggressiveness and resistance to radiotherapy, chemotherapy and immunotherapy. To overcome these barriers, nanotechnology-based interventions are emerging as a promising strategy, including hypoxia activated prodrugs, metallic and carbon nanomaterials, polymeric nanocarriers and bacteria assisted nanoplatforms designed to selectively target oxygen deprived tumor niches. This review integrates molecular insights into hypoxia-HIF signalling with advances in nanotherapeutics, emphasizing their potential to reprogram the hypoxic TME, sensitize tumors to therapy and to improve clinical outcomes.Clinical trial number: Not applicable.",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Tumor hypoxia is a hallmark of cancer progression that drives malignant transformation, therapeutic resistance and poor prognosis. In rapidly growing tumors, oxygen deficiency stabilises hypoxia inducible factor (HIF-1\u03b1), which orchestrates key adaptive mechanisms including metabolic reprogramming, angiogenesis\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s43556-026-00713-z",
+  "title": "Targeting a noncanonical function of enolase 2 to shape tumor-macrophage crosstalk.",
+  "link": "https://doi.org/10.1186/s43556-026-00713-z",
+  "abstract": "",
+  "journal": "Metformin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1038/s41467-026-79898-4",
+  "title": "Mapping inter-metabolite relationships in the human brain using multi-site, multi-modal magnetic resonance spectroscopy.",
+  "link": "https://doi.org/10.1038/s41467-026-79898-4",
+  "abstract": "Technological advances in magnetic resonance spectroscopy, particularly at ultra-high field strengths, now allow for the reliable quantification of an increasing number of brain metabolites. However, most studies still analyse isolated metabolite levels or hand-selected metabolite ratios, overlooking the complex interconnections that govern neurometabolic homeostasis. In this work, we map the covariation structure and relative abundance of twelve metabolites in the human brain of 54 individuals and validate this architecture across four additional datasets comprising 78 humans and 7 rats, sampled cross-sectionally and longitudinally across five brain regions and three field strengths. Our results show that inter-metabolite relationships are broadly conserved across methodological contexts, while selective axes exhibit graded, network-informed modulation in response to physiological challenges such as caloric restriction or transcranial magnetic stimulation. By moving beyond univariate measures, our multivariate framework carries translational relevance for biomarker discovery and the development of metabolically targeted therapeutic strategies.",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [
+   "caloric restriction"
+  ],
+  "topics": [],
+  "summary_short": "Our results show that inter-metabolite relationships are broadly conserved across methodological contexts, while selective axes exhibit graded, network-informed modulation in response to physiological challenges such as caloric restriction or transcranial magnetic stimulation.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1113/ep094365",
+  "title": "Muscle oxygen uptake kinetics are governed by a time-varying rate constant during recovery from moderate exercise.",
+  "link": "https://doi.org/10.1113/ep094365",
+  "abstract": "Skeletal muscle oxidative capacity in vivo is often assessed via muscle oxygen consumption ( mV\u0307O2 ) off-kinetics assuming a first-order relationship. This assumption was tested by analysing the relationship between the instantaneous rate of change of mV\u0307O2 ( dmV\u0307O2/dt ) against its distance from steady-state ( mV\u0307O2(t) - mV\u0307O2(SS) ). mV\u0307O2 recovery kinetics were determined in the vastus lateralis muscle following moderate-intensity cycle ergometer exercise using the repeated occlusions method with near-infrared spectroscopy (NIRS) in 11 young endurance-trained participants under three conditions of varied oxygen availability. dmV\u0307O2/dt vs. mV\u0307O2(t) - mV\u0307O2(SS) relationships were analysed using single- and double-linear models, and an effective rate constant (k EFF ) was calculated as the negative of the slope from the origin to each instantaneous dmV\u0307O2/dt value. Skeletal muscle oxidative capacity was determined ex vivo from a vastus lateralis muscle biopsy using high-resolution respirometry. To confirm generality, the analysis was repeated across human Fick data and in silico simulations. The dmV\u0307O2/dt - mV\u0307O2(t) - mV\u0307O2(SS) relationships in the NIRS data were better fit by a double-linear than a single-linear function in all analysable datasets across the three conditions (condition-mean \u0394Akaike's information criterion (corrected): 63-109, favouring the double-linear model). k EFF declined progressively with time across all conditions. These results were consistent across ",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [
+   "exercise"
+  ],
+  "topics": [],
+  "summary_short": "Skeletal muscle oxidative capacity in vivo is often assessed via muscle oxygen consumption ( mV\u0307O2 ) off-kinetics assuming a first-order relationship. This assumption was tested by analysing the relationship between the instantaneous rate of change of mV\u0307O2 ( dmV\u0307O2/dt ) against its distance from steady-state (\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/acel.70906",
   "title": "Elevated Hyaluronan Is Associated With Greater Ulcerative Dermatitis Burden and Reduced Long\u2010Term Survival in Female Mice",
   "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70906?af=R",
@@ -1663,6 +2067,61 @@
   "tags": [],
   "topics": [],
   "summary_short": "ACB was significantly associated with POD preoperatively (odds ratio [OR] 1.67, 95% confidence interval [CI] 1.29-2.15, p Conclusions In older adult patients undergoing orthopedic and trauma surgery, higher pre- and postoperative anticholinergic and sedative burdens significantly increased the risk of POD. In\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1186/s12882-026-05597-3",
+  "title": "Therapeutic impact of icodextrin-based peritoneal dialysis solutions: a narrative review of clinical practice and patient outcomes.",
+  "link": "https://doi.org/10.1186/s12882-026-05597-3",
+  "abstract": "Icodextrin, a starch-derived, high-molecular weight glucose polymer, is widely used as an alternative osmotic agent for the long dwell in peritoneal dialysis (PD). Its slower peritoneal absorption and colloid osmotic properties provide sustained ultrafiltration (UF) during prolonged dwells while reducing exposure to glucose. This narrative review synthesizes evidence from randomized controlled trials, systematic reviews, meta-analyses, and real-world studies regarding the therapeutic potential, safety, and clinical outcomes associated with icodextrin-based PD solutions. Compared with glucose-based solutions, icodextrin provides clinically relevant benefits in long-dwell UF and volume management, particularly in patients with fluid overload and fast/high peritoneal transport. Small, randomized trials and observational analyses have also reported favorable effects on left ventricular mass, congestive heart failure, and technique survival, and some observational studies have reported lower mortality; however, these findings are not sufficient to establish a definitive cardiovascular or survival benefit. Metabolic benefits are most consistently observed in selected patients with diabetes or impaired glucose tolerance, whereas patient-reported outcomes remain limited and inconclusive. Important practical considerations include cutaneous hypersensitivity, culture-negative peritonitis, metabolite-associated hyperosmolar hyponatremia, serum amylase assay interference, and false blood",
+  "journal": "Longevity (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "This narrative review synthesizes evidence from randomized controlled trials, systematic reviews, meta-analyses, and real-world studies regarding the therapeutic potential, safety, and clinical outcomes associated with icodextrin-based PD solutions.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1097/txd.0000000000002011",
+  "title": "Corticosteroids After Acute Rejection in Kidney Transplant Recipients Treated With Early Corticosteroid Cessation.",
+  "link": "https://doi.org/10.1097/txd.0000000000002011",
+  "abstract": "Background The long-term safety of stopping corticosteroids after acute rejection in kidney transplant recipients initially treated with early corticosteroid cessation is uncertain. Methods Adult first kidney-only transplant recipients treated with maintenance immunosuppression consisting of tacrolimus and mycophenolate without corticosteroids, reported in the Organ Procurement and Transplant Network between 2010 and 2023, with allograft survival of at least 1 y and early acute rejection, were followed to determine the risk of allograft failure in those who stopped corticosteroids after rejection compared with those who started corticosteroids. Results During the median follow-up of 6.9 y, the adjusted hazard ratio (AHR) of graft loss from any cause including death (AHR, 1.09; 95% confidence interval [CI], 0.92-1.29), death with allograft function (AHR, 1.14; 95% CI, 0.88-1.48), and the subdistribution hazard ratio for allograft failure with death as a competing risk (subdistribution hazard ratio, 1.06; 95% CI, 0.84-1.36) were similar in the 725 patients who started corticosteroids after rejection compared with the 629 patients who stopped corticosteroids. Conclusions Among patients treated with early corticosteroid cessation who developed rejection in the first year that was treated only with corticosteroids, stopping corticosteroids was not associated with an increased risk of long-term allograft failure compared with patients who started steroids after rejection. Further s",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Conclusions Among patients treated with early corticosteroid cessation who developed rejection in the first year that was treated only with corticosteroids, stopping corticosteroids was not associated with an increased risk of long-term allograft failure compared with patients who started steroids after rejection.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.7759/cureus.121358",
+  "title": "Hyperreninemic Hyperaldosteronism Presenting With Hypertension and Hypokalemia in a Woman with Tuberous Sclerosis Complex and Renal Angiomyolipomas: A Case Report and Critical Appraisal of Secondary Hypertension in Tuberous Sclerosis Complex.",
+  "link": "https://doi.org/10.7759/cureus.121358",
+  "abstract": "Hypertension with hypokalemia in a young adult with tuberous sclerosis complex (TSC) is a diagnostic challenge, because disease-related and unrelated mechanisms can produce the same clinical and biochemical picture. We describe a 38-year-old woman with clinically definite TSC who had not attended regular follow-up. Her disease had previously been complicated by lymphangioleiomyomatosis with recurrent pneumothoraces and by a subependymal giant cell astrocytoma that required a ventriculoperitoneal shunt. She presented with hypertension (160/92 mmHg), grade 2 hypertensive retinopathy and hypokalemia with renal potassium wasting. Imaging showed numerous bilateral renal angiomyolipomas (AMLs) (up to 9.8 cm), renal cysts and hepatic AMLs. Renovascular disease was excluded by Doppler ultrasonography, captopril renal scintigraphy and computed tomography angiography, and thyroid, parathyroid and catecholamine-secreting causes were also excluded. Plasma renin activity (12.6 ng/mL/h) and aldosterone (78 ng/dL) were both elevated, with a normal aldosterone-to-renin ratio, consistent with secondary (hyperreninemic) hyperaldosteronism, which we considered associated with, although not proven to be caused by, the extensive burden of renal AMLs and cysts. Blood pressure and serum potassium normalized within four weeks of starting olmesartan 40 mg daily. Everolimus 10 mg daily was then added. After 12 months of everolimus, blood pressure was 120/75 mmHg and kidney function remained preserved,",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Plasma renin activity (12.6 ng/mL/h) and aldosterone (78 ng/dL) were both elevated, with a normal aldosterone-to-renin ratio, consistent with secondary (hyperreninemic) hyperaldosteronism, which we considered associated with, although not proven to be caused by, the extensive burden of renal AMLs and cysts.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1007/s12012-026-10242-4",
+  "title": "Proteostasis Imbalance: The Core Role of the Ubiquitin-Proteasome System in Doxorubicin-Induced Cardiotoxicity.",
+  "link": "https://doi.org/10.1007/s12012-026-10242-4",
+  "abstract": "The clinical use of doxorubicin (DOX), an anthracycline chemotherapeutic agent, is limited by dose-dependent cardiotoxicity. DOX-induced cardiotoxicity (DIC) involves multiple mechanisms including oxidative stress, mitochondrial dysfunction, DNA damage, inflammation, and multiple forms of programmed cell death (PCD), yet the regulatory mechanisms connecting these processes remain incompletely understood. The ubiquitin-proteasome system (UPS) works alongside the autophagy-lysosome system and molecular chaperones to maintain cardiomyocyte proteostasis. Its contribution extends beyond the clearance of misfolded or damaged proteins to the regulated degradation of functional proteins involved in cardiac structure, stress responses, and cell death. This review adopts an integrated, network-level perspective on E3 ubiquitin ligases, deubiquitinating enzymes (DUBs), and proteasomal degradation in DIC. We summarize UPS-associated mechanisms regulating PCD, together with inflammation and mitochondrial quality control. Particular emphasis is placed on regulatory interactions between E3 ligases and DUBs and their convergence on key proteins and associated pathways involving p53, Nrf2, glutathione peroxidase 4 (GPX4), and the NLRP3 inflammasome. We also examine potential cardioprotective interventions associated with UPS regulation, including natural products and their derivatives, synthetic compounds, repurposed drugs, and endogenous regulators. Mechanistic specificity, tissue selectivit",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [
+   "autophagy",
+   "mitochondrial dysfunction"
+  ],
+  "topics": [],
+  "summary_short": "We also examine potential cardioprotective interventions associated with UPS regulation, including natural products and their derivatives, synthetic compounds, repurposed drugs, and endogenous regulators.",
   "summary_source": "extractive"
  },
  {
@@ -2739,6 +3198,21 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1016/j.colsurfb.2026.116426",
+  "title": "HDL pretreatment remodels the stent-associated protein corona: An EDTA-anticoagulated in vitro whole-blood study.",
+  "link": "https://doi.org/10.1016/j.colsurfb.2026.116426",
+  "abstract": "Protein coronas formed on coronary stent surfaces are thought to contribute to stent-related thrombosis and inflammation, while effective strategies to modulate their composition remain limited. In this study, we used an EDTA-anticoagulated in vitro whole-blood incubation model combined with label-free quantitative proteomics to compare plasma protein adsorption on two commercial drug-eluting stents - a rapamycin-eluting cobalt-chromium stent (CoCr-RES) and an everolimus-eluting platinum-chromium stent (PtCr-EES) - and to evaluate whether pretreatment with human serum albumin (HSA), hyaluronic acid (HA), or high-density lipoprotein (HDL) could remodel the protein corona formed on CoCr-RES. Both stents rapidly adsorbed abundant complement and coagulation-related proteins after blood exposure. HSA pretreatment did not markedly alter the complement- and coagulation-related corona, although it induced changes in select metabolic proteins. HA induced only mild, non-specific protein variations. In contrast, HDL pretreatment enhanced the relative enrichment of endogenous anticoagulant and complement-regulatory proteins, including protein S (PROS1), heparin cofactor \u2161 (SERPIND1), and vitronectin (VTN), while reducing procoagulant factors. Flow cytometry showed that HDL pretreatment was associated with lower proportions of CD15 + , CD11b + , CD62p + and CD41 + events recovered from the stent surface, and with a lower proportion of CD62p + platelets within the identified CD41 + populat",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-16T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "Rapamycin"
+  ],
+  "summary_short": "Flow cytometry showed that HDL pretreatment was associated with lower proportions of CD15 + , CD11b + , CD62p + and CD41 + events recovered from the stent surface, and with a lower proportion of CD62p + platelets within the identified CD41 + populat",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/imr.70202",
   "title": "Through the Lens of Inflammaging: How the Aging Immune System Shapes Sepsis and Severe COVID-19.",
   "link": "https://doi.org/10.1111/imr.70202",
@@ -3446,6 +3920,32 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1177/03000605261515888",
+  "title": "Oxygen-enriched water as an adjunct therapy for diabetic foot ulcers: A prospective single-arm observational proof-of-concept study.",
+  "link": "https://doi.org/10.1177/03000605261515888",
+  "abstract": "ObjectiveWe aimed to explore the effects of drinking oxygen-enriched water (ELO water) on wound healing as a means of delivering oxygen to diabetic foot ulcers.MethodsIn this prospective, single-arm, proof-of-concept observational pilot study, 16 adults (13 men; mean age, 56.3 years) with type 2 diabetes and Wagner grade 1 or 2 diabetic foot ulcers that had failed to heal despite standard wound care and offloading for at least 30 days consumed 1.5 L of oxygen-enriched ELO water daily for 12 weeks while continuing standard care. The primary outcomes were changes in ulcer size and wound closure, which were assessed throughout the study.ResultsBaseline median ulcer area was 2.0 cm 2 (range 0.3-12.9 cm 2 ) and decreased by a median of 100% by the end of the study. Nine (56.3%) diabetic foot ulcers had closed completely by week 6, and 11 (68.8%) had closed by the end of the study, with a median closure time of 41 days. In vitro scratch wound-healing assays exploring fibroblast migration as a mechanism of healing in the presence of hyperglycemia demonstrated that migration increased in a high-glucose environment containing ELO water.ConclusionsOur preliminary findings suggest that drinking oxygen-enriched ELO water may represent a promising adjunct therapy to standard care for diabetic foot ulcers. Further studies are needed to investigate the mechanisms by which oxygen-enriched water improves wound healing.",
+  "journal": "Metformin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "In vitro scratch wound-healing assays exploring fibroblast migration as a mechanism of healing in the presence of hyperglycemia demonstrated that migration increased in a high-glucose environment containing ELO water.ConclusionsOur preliminary findings suggest that drinking oxygen-enriched ELO water may represent a\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1080/19490976.2026.2775700",
+  "title": "&lt;i&gt;Lactobacillus gasseri&lt;/i&gt; B4209 facilitates histamine and 9-cis-retinoic acid as lipolytic regulators to alleviate MASLD.",
+  "link": "https://doi.org/10.1080/19490976.2026.2775700",
+  "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has emerged as a global health concern in the absence of approved drugs. While various probiotics and postbiotics have shown promise in mitigating metabolic syndrome, the underlying mechanisms still inadequately understood. In this study, we identified a strain of Lactobacillus gasseri B4209 with therapeutic potential for alleviating MASLD, as demonstrated by its lipolytic efficacy and mitigation of hepatic lipogenesis and inflammation in high-fat diet (HFD)-induced MASLD mice. Mechanistically, L . gasseri B4209 was found to rectify gut microbiota dysbiosis, thereby boosting the production of short-chain fatty acids (SCFAs) and regulating serum metabolites via the gut-liver axis. Notably, we observed the elevated levels of histamine (HA) and 9-cis-retinoic acid (9-cRA) in the serum, both of which significantly reduced lipid accumulation through the activation of peroxisome proliferators-activated receptor-\u03b1 (PPAR-\u03b1). We demonstrated that 9-cRA can activate the hepatocellular PPAR-\u03b1/retinoid X receptor \u03b1 (RXR\u03b1) signaling pathway, and the upregulation of RXR\u03b1 depends on the functional PPAR-\u03b1, thereby improving MASLD. Together, our findings highlight the critical role of L. gasseri B4209 in alleviating MASLD and propose HA and 9-cRA as potential lipolytic regulators, offering novel insights for future therapeutic strategies.",
+  "journal": "Taurine (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "topics": [],
+  "summary_short": "Mechanistically, L . gasseri B4209 was found to rectify gut microbiota dysbiosis, thereby boosting the production of short-chain fatty acids (SCFAs) and regulating serum metabolites via the gut-liver axis. Notably, we observed the elevated levels of histamine (HA) and 9-cis-retinoic acid (9-cRA) in the serum, both of\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/acel.70884",
   "title": "Integrative Multi\u2010Omics Identifies an Acute Fasting\u2013ADH1B Axis Linked to Human Longevity Resilience",
   "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70884?af=R",
@@ -3848,529 +4348,6 @@
   "tags": [],
   "topics": [],
   "summary_short": "In the field of brain-computer interfaces, stable long-lasting signals are essential for lifetime human prosthetic usage. The original Neurotrophic Electrode (NE) provided year-long stable signals in rats, monkeys, and humans, and one human participant demonstrated stable single axonal spike recordings for a decade\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1037/pag0001062",
-  "title": "Stability and change in patterns of motivational engagement in response to health threats: Benefits and risks for healthy aging.",
-  "link": "https://doi.org/10.1037/pag0001062",
-  "abstract": "Motivational and developmental theory suggests that patterns of motivational engagement in response to health threats may predict healthy aging, with associations moderated by an individual's control over their life. However, little is known about how people reorganize their engagement across central domains following a major health diagnosis, how these motivational adjustments relate to later well-being and mortality, or how perceived control moderates these associations. The present study addresses these gaps by identifying motivational response profiles to severe health threats, tracking the consequences of these motivational response profiles for healthy aging, and examining whether perceived control moderates these associations. Data come from a subsample of participants from the Midlife in the United States National Longitudinal Study of Health and Well-Being who reported a diagnosis of cancer or cardiovascular disease at Wave 2 after not reporting a diagnosis at Wave 1 and rated their domain-specific engagement at Wave 1 and/or 2 ( n = 570). Latent profile analysis identified three profiles pre- and postdiagnosis: (1) high engagement, (2) family engagement, and (3) low social engagement. Latent transition analyses identified stable, increasing, and decreasing engagement trajectories. Participants who maintained high engagement or increased their engagement generally reported better well-being and mortality outcomes than participants with low or decreasing engagement tr",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "aging"
-  ],
-  "topics": [],
-  "summary_short": "Motivational and developmental theory suggests that patterns of motivational engagement in response to health threats may predict healthy aging, with associations moderated by an individual's control over their life. Participants who maintained high engagement or increased their engagement generally reported better\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1186/s11671-026-05094-4",
-  "title": "Graphene oxide for biomedical applications from material engineering and biointeractions to safety and clinical translation.",
-  "link": "https://doi.org/10.1186/s11671-026-05094-4",
-  "abstract": "Graphene oxide (GO) has emerged as one of the most versatile carbon-based nanomaterials for biomedical applications owing to its exceptional physicochemical properties, including high surface area, tunable surface chemistry, remarkable mechanical strength, optical activity, and excellent functionalization capability. These unique characteristics have enabled GO to serve as a multifunctional platform for diagnostics, therapeutics, and regenerative medicine. This review provides a comprehensive overview of recent advances in graphene oxide-based biomedical technologies, highlighting its roles in biosensing, bioimaging, targeted drug and gene delivery, photothermal therapy, tissue engineering, antimicrobial applications, wound healing, and cancer diagnosis and treatment. The mechanisms underlying GO-mediated biological interactions, including enhanced cellular uptake, imaging contrast enhancement, and antibacterial activity, are critically discussed alongside recent developments in scaffold engineering and multifunctional nanocomposites. Particular emphasis is placed on the influence of surface functionalization in improving biocompatibility, targeting efficiency, therapeutic performance, and clinical applicability. Furthermore, current limitations associated with cytotoxicity, biodistribution, biodegradation, immune responses, long-term safety, and large-scale production are examined, together with the regulatory challenges that hinder clinical translation. Finally, emerging re",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Furthermore, current limitations associated with cytotoxicity, biodistribution, biodegradation, immune responses, long-term safety, and large-scale production are examined, together with the regulatory challenges that hinder clinical translation.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s10856-026-07147-7",
-  "title": "Long-term stimulation and electrochemical assessments for corrosion analysis in cochlear implants.",
-  "link": "https://doi.org/10.1007/s10856-026-07147-7",
-  "abstract": "Cochlear implants, essential for restoring hearing, rely heavily on the performance of platinum electrodes, known for their good biocompatibility and conductivity. Despite technological advances, the electrochemical behavior of these implants remains crucial for long-term efficacy. A previous study has shown platinum corrosion in all of 44 examined post-mortem cochlear specimens, highlighting significant challenges including possible re-implantation and associated risks. The present study used cyclic voltammetry, impedance, and polarization measurements to investigate degradation mechanisms in cochlear implants. The results show that electrode impedance and in vivo conditions limit the maximum current that can be delivered, resulting in lower stimulation amplitudes. Chronic stimulation increases electrode porosity and surface area, enhancing electrochemical activity and corrosion, primarily through platinum oxide formation. In addition, sodium hexachloroplatinate (IV) (Na 2 (PtCl 6 )) was used as a model Pt complex for patch-clamp studies. Sodium hexachloroplatinate induces membrane depolarization in HEI-OC1 cells, shifting the membrane potential to the threshold of activation for voltage-gated channels. Understanding these phenomena is essential for developing more durable cochlear implants, reducing the necessity for replacement surgeries, and ensuring sustained auditory benefits for users. This research helps to understand the corrosion in cochlear implants and informs the",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "The results show that electrode impedance and in vivo conditions limit the maximum current that can be delivered, resulting in lower stimulation amplitudes.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1039/d6md00898d",
-  "title": "Multi-target virtual screening and &lt;i&gt;in vitro&lt;/i&gt; assessment of a dual GPR40 agonist/DPP-4 inhibitor lead for anti-T2DM drug discovery.",
-  "link": "https://doi.org/10.1039/d6md00898d",
-  "abstract": "Type 2 diabetes mellitus (T2DM) involves multi-pathway dysregulation, and single-target agents often fail to achieve durable glycemic control. GPR40 agonists and DPP-4 inhibitors both elevate endogenous GLP-1 to promote insulin secretion, with complementary effects in combination. Herein, a multi-stage computational pipeline (pharmacophore modeling, docking, MD simulation, ADME prediction, and MM-PBSA) was applied to screen a million-compound commercial library for dual GPR40/DPP-4 agents. Twenty dual-target candidates were identified, of which 16 were selected for in vitro validation. GDNM-18 was identified as a dual-target hit (DPP-4 IC 50 = 13.10 \u00b1 1.52 \u03bcM; GPR40 EC 50 = 0.53 \u00b1 0.16 \u03bcM) with high subtype selectivity (DPP-8/9 inhibition -1 ), achieving higher insulin secretion levels than both TAK-875 and alogliptin under the assay conditions. This study establishes a structure-based dual-target screening platform and identifies GDNM-18 as an optimizable dual-target lead for anti-T2DM drug development.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Type 2 diabetes mellitus (T2DM) involves multi-pathway dysregulation, and single-target agents often fail to achieve durable glycemic control. GPR40 agonists and DPP-4 inhibitors both elevate endogenous GLP-1 to promote insulin secretion, with complementary effects in combination.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.7759/cureus.121148",
-  "title": "GLP-1 Receptor Agonists in Pain Medicine: Analgesic Potential or Pharmacokinetic Interference?",
-  "link": "https://doi.org/10.7759/cureus.121148",
-  "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs), developed originally for type 2 diabetes (T2D) and later for obesity, are now among the most widely prescribed drugs in the United States. In addition to the pancreas, GLP-1 receptors are expressed in the hypothalamus, brainstem, microglia of the spinal dorsal horn, dorsal root ganglia, and enteric nervous system. GLP-1RAs are therefore candidate analgesics: preclinical and translational studies link GLP-1 receptor activation to reduced neuroinflammation, inhibition of microglial activation, enhanced endogenous opioid (\u03b2-endorphin) signaling, and reduced oxidative stress, with potential clinical application in diabetic peripheral neuropathy (DPN), osteoarthritis, headache and idiopathic intracranial hypertension, visceral pain, and opioid use disorder. On the other hand, GLP-1RA-induced delay in gastric emptying alters the absorption rate of co-administered oral medications, including acetaminophen, and increases the risk of retained gastric contents and pulmonary aspiration during anesthesia, prompting formal perioperative guidance from the American Society of Anesthesiologists and multi-society consensus statements. We synthesize the mechanistic, clinical, and pharmacokinetic evidence, summarize the evidence by pain condition, and outline practical considerations for managing patients concurrently treated with GLP-1RAs. We conclude that GLP-1 receptor agonism is both a mechanistically rational candidate analgesic",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "GLP-1RAs are therefore candidate analgesics: preclinical and translational studies link GLP-1 receptor activation to reduced neuroinflammation, inhibition of microglial activation, enhanced endogenous opioid (\u03b2-endorphin) signaling, and reduced oxidative stress, with potential clinical application in diabetic\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s44470-026-00244-y",
-  "title": "Mind the gap: sleep clinicians' barriers and needs in integrating obesity management into sleep care.",
-  "link": "https://doi.org/10.1007/s44470-026-00244-y",
-  "abstract": "Purpose Tirzepatide, an obesity management medication (OMM) and the first FDA-approved pharmacotherapy for obstructive sleep apnea (OSA), creates practical uncertainty about how obesity care should be integrated into sleep practice. To identify gaps and support needs, the American Academy of Sleep Medicine (AASM) Obesity Management Task Force (OMTF) surveyed AASM members regarding current practice attitudes, readiness, and barriers for obesity management in sleep care. Methods We analyzed responses from this anonymous online survey (December 2025-January 2026) targeting all AASM members. Outcomes included a Composite Readiness Score (CRS) classifying respondents into high, intermediate, or low readiness to integrate OMMs into sleep practice and an Intrinsic Clinician Readiness Subscale. Proportional-odds ordinal logistic regression identified factors associated with readiness category. A secondary analysis using the Intrinsic Clinician Readiness Subscale evaluated associations of perceived implementation supports and barriers with intrinsic clinician readiness. Results Among 438 respondents, 433 had a CRS: 33.7% high, 36.0% intermediate, and 30.3% low readiness. In adjusted ordinal regression, physician status and American Board of Obesity Medicine Diplomate status were associated with greater odds of membership in a higher readiness category. Academic and urban practice context showed conditional associations through a significant academic-by-urban interaction. In the Intrin",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "sleep"
-  ],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Proportional-odds ordinal logistic regression identified factors associated with readiness category. In adjusted ordinal regression, physician status and American Board of Obesity Medicine Diplomate status were associated with greater odds of membership in a higher readiness category.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/dom.71670",
-  "title": "Weight Change From Sustained Exposure to Four Classes of Glucose-Lowering Medications Over 2.5 Years.",
-  "link": "https://doi.org/10.1111/dom.71670",
-  "abstract": "Aims To evaluate weight changes associated with initiation and sustained use of four glucose-lowering medication classes in adults with Type 2 diabetes (T2D), and to assess effect modification by sex and baseline BMI. Materials and methods Using a target trial emulation framework, we conducted six pairwise comparisons of sodium-glucose co-transporter 2 inhibitor (SGLT2i), glucagon-like peptide-1 receptor agonist (GLP-1RA), sulfonylureas (SU) and dipeptidyl peptidase-4 inhibitors (DPP4i) on absolute and percent weight change at 2.5 years in adults with T2D, adjusting for baseline and time-varying confounders in per-protocol analyses with Targeted Learning. Sample sizes in the six comparisons ranged from 52 753 to 203 082 eligible index fills. Secondary analyses comparing SGLT2i to GLP-1RA evaluated effect modification by baseline BMI category and sex. Results At 2.5 years, sustained use of SU was the only class associated with weight gain (+2.0 to +2.1 lb); SGLT2i (-9.2 to -9.5 lb., -4.3 to -4.4%), GLP-1RA and DPP4i were associated with weight loss. Adjusted mean differences (95% CI) for SGLT2i were largest versus SU (-11.5 lb. [-11.9, -11.2]; -5.7% [-5.8, -5.5]) and DPP4i (-6.1 lb. [-6.6, -5.5]; -3.0% [-3.2, -2.7]), and smallest versus GLP-1RA (-0.9 lb. [-1.4, -0.5]; -0.5% [-0.7, -0.3]). Conclusions Sustained SGLT2i and GLP-1RA use were associated with greater weight loss than with DPP4i and SU. The SGLT2i versus GLP-1RA comparison should be interpreted cautiously given the p",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Results At 2.5 years, sustained use of SU was the only class associated with weight gain (+2.0 to +2.1 lb); SGLT2i (-9.2 to -9.5 lb., -4.3 to -4.4%), GLP-1RA and DPP4i were associated with weight loss. Conclusions Sustained SGLT2i and GLP-1RA use were associated with greater weight loss than with DPP4i and SU.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1136/bmjopen-2026-126574",
-  "title": "High-protein diet and resistance training for fat-mass loss in adults with obesity (PRO-FIT): protocol for a randomised controlled trial.",
-  "link": "https://doi.org/10.1136/bmjopen-2026-126574",
-  "abstract": "Introduction Although most individuals with obesity can achieve clinically meaningful weight loss, maintaining a reduced body weight remains a major challenge. Loss of fat-free mass during weight loss is associated with subsequent fat-mass regain; however, the underlying mechanisms remain poorly understood. Resistance training and increased protein intake are well-established strategies for preserving muscle mass during weight loss, yet few long-term randomised controlled trials have evaluated their combined effects on body composition in adults with obesity. Methods and analysis The Effects of a High-Protein Diet and Resistance Training on Fat-Mass Loss Maintenance (PRO-FIT ) is a randomised controlled trial with two parallel groups. 60 adults with obesity will be randomised (1:1) to either a high-protein diet combined with resistance training or a balanced diet alone (control). Both groups will follow low-energy diets for 10 weeks, followed by a weight-maintenance phase until the 12-month assessment. Participants will complete comprehensive assessments at baseline, after 10 weeks and at 12 months of follow-up. The primary endpoint is the between-group difference in the change in fat mass (kg) measured using dual-energy X-ray absorptiometry (DXA) from baseline to 12 months. Secondary endpoints include fat-free mass, adipose tissue distribution, resting metabolic rate, plasma concentration of gastrointestinal hormones (glucagon-like peptide 1, peptide YY, ghrelin and cholecys",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Loss of fat-free mass during weight loss is associated with subsequent fat-mass regain; however, the underlying mechanisms remain poorly understood. Resistance training and increased protein intake are well-established strategies for preserving muscle mass during weight loss, yet few long-term randomised controlled\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.3724/zdxbyxb-2026-0656",
-  "title": "[From glycemic control to weight management: a historical examination of semaglutide&lt;b&gt;'&lt;/b&gt;s expanding therapeutic uses and their implications].",
-  "link": "https://doi.org/10.3724/zdxbyxb-2026-0656",
-  "abstract": "Semaglutide was initially used primarily for the treatment of type 2 diabetes, but in recent years its therapeutic use has expanded to obesity treatment and long-term weight management. Early clinical studies of semaglutide for type 2 diabetes had already demonstrated its weight-reducing effects. Subsequently, clinical studies in individuals with overweight or obesity but without diabetes gradually defined the target population, dosing regimen, and clinical endpoints for weight management, ultimately leading to the establishment of a distinct weight-management indication. The use of semaglutide for weight reduction has received widespread attention in pharmaceutical advertising, media coverage, and public discussion. In practice, its use has raised issues such as off-label prescribing, drug shortages, treatment access, and resource allocation, and has also prompted discussion of obesity-related stigma. In China, off-label prescribing and informal distribution of semaglutide among individuals without diabetes had already occurred before its weight-management indication was approved. From the perspective of the history of medicine, this article reviews the expansion of semaglutide's therapeutic use from glycemic control to weight management, focusing on the establishment of its weight-management indication, its use in practice, and the related social implications.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Semaglutide was initially used primarily for the treatment of type 2 diabetes, but in recent years its therapeutic use has expanded to obesity treatment and long-term weight management. Early clinical studies of semaglutide for type 2 diabetes had already demonstrated its weight-reducing effects.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s13300-026-01952-7",
-  "title": "Real-World Clinical Insights into Implementing Low-Calorie Diets and Meal Replacements for Obesity and Diabesity: A Workshop-Based Descriptive Survey with Expert Commentary.",
-  "link": "https://doi.org/10.1007/s13300-026-01952-7",
-  "abstract": "Introduction Obesity and type 2 diabetes mellitus frequently coexist as \"diabesity,\" representing a major public health challenge in India due to rapid urbanization, dietary transition, and sedentary lifestyles. Structured calorie-restricted dietary approaches such as low-calorie diets (LCDs), very-low-calorie diets (VLCDs), and meal replacement (MR) formulas have demonstrated efficacy for weight reduction and metabolic improvement. However, evidence describing their real-world implementation in routine clinical practice remains limited. So, the aim of this study is to describe real-world clinical practices, barriers, and optimization strategies for implementing LCDs, VLCDs, and MR approaches, both independently and alongside incretin-based therapies, in obesity and diabesity management. Methods A workshop-based descriptive survey with expert commentary was conducted using quantitative polling data and qualitative insights from expert discussions during three masterclasses held in India between August 2025 and January 2026. A total of 92 healthcare professionals (HCPs), including endocrinologists, diabetologists, and clinical dietitians, participated. Structured polls assessed clinical use of LCDs, VLCDs, and MRs, while open discussions provided insights into implementation strategies, barriers, and integration with incretin-based therapy. Results Most HCPs reported routinely recommending LCDs to 21-60% of people with obesity, while VLCDs were used more selectively. MRs were ",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "nutrition"
-  ],
-  "topics": [],
-  "summary_short": "Introduction Obesity and type 2 diabetes mellitus frequently coexist as \"diabesity,\" representing a major public health challenge in India due to rapid urbanization, dietary transition, and sedentary lifestyles. Structured calorie-restricted dietary approaches such as low-calorie diets (LCDs), very-low-calorie diets\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s10554-026-03876-6",
-  "title": "Cardiovascular effects of GLP-1 receptor agonists: insights from multimodality imaging.",
-  "link": "https://doi.org/10.1007/s10554-026-03876-6",
-  "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have demonstrated substantial cardiovascular benefits, prompting increasing interest in their effects on cardiovascular structure, function, and tissue characteristics. Multimodality imaging provides insights into treatment-associated cardiovascular responses beyond clinical outcomes. A narrative literature review was conducted using PubMed/Medline and Google Scholar to identify human studies published through October 2026 evaluating cardiovascular imaging findings associated with GLP-1RA therapy. A total of 36 distinct human imaging investigations were identified across vascular, coronary, adipose, and myocardial domains. Evidence from echocardiography, vascular ultrasound, cardiovascular magnetic resonance, computed tomography, and positron emission tomography was critically synthesized, with consideration of study design, sample size, and methodological limitations. Available imaging evidence is characterized by relatively small study populations, heterogeneous designs, variable imaging endpoints, and generally short treatment durations. Reductions in epicardial adipose tissue represent a comparatively consistent finding across imaging modalities, including randomized studies, although their independence from weight loss and relationship to cardiovascular outcomes remain uncertain. Endothelial function studies suggest favorable responses under postprandial conditions but generally neutral findings during fasting assessme",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "A narrative literature review was conducted using PubMed/Medline and Google Scholar to identify human studies published through October 2026 evaluating cardiovascular imaging findings associated with GLP-1RA therapy. Endothelial function studies suggest favorable responses under postprandial conditions but generally\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s44446-026-00118-7",
-  "title": "Guideline-directed medical therapy use in elderly patients with heart failure: A population-based study from Saudi Arabia.",
-  "link": "https://doi.org/10.1007/s44446-026-00118-7",
-  "abstract": "The elderly with heart failure (HF) are underrepresented in clinical trials of guideline-directed medical therapy (GDMT). Real-world implementation and optimization remain poorly defined, particularly in the Middle East. We conducted a retrospective cohort study of patients aged \u226565 years with HF treated between 2019 and 2023. Patients were stratified by HF phenotype. GDMT utilization, target-dose attainment, time to initiation, predictors of optimal GDMT ( \u2265 3 of 4 pillars), and associations with HF hospitalization and mortality were evaluated using multivariable and time-to-event analyses. Among 530 patients (median follow-up 2.2 years), GDMT use in HFrEF included beta-blockers (90.8%), renin-angiotensin system inhibitors (86.4%), MRAs (59.2%), and SGLT2i (67.1%), with 31.1% receiving four-pillar therapy. Target-dose attainment was low (12.1% for beta-blockers and 19.4% for ARNi), and only 4.7% of eligible patients with HFrEF achieved simultaneous target dosing of all indicated GDMT therapies. Most therapies were initiated during hospitalization (53-76%), whereas outpatient diagnoses were associated with delayed initiation (p < 0.05). In HFrEF, receipt of 3-4 GDMT pillars was associated with improved 5-year event-free survival (75% vs. 48%; p = 0.029) and a trend toward fewer hospitalizations. In the overall cohort, higher GDMT intensity was associated with improved survival (p = 0.014), whereas no significant associations were observed in HFpEF. GDMT optimization remains s",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "In HFrEF, receipt of 3-4 GDMT pillars was associated with improved 5-year event-free survival (75% vs. In the overall cohort, higher GDMT intensity was associated with improved survival (p = 0.014), whereas no significant associations were observed in HFpEF.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/14651858.cd016429",
-  "title": "Incretin-based therapies for moderate-to-severe obstructive sleep apnoea in adults with obesity.",
-  "link": "https://doi.org/10.1002/14651858.cd016429",
-  "abstract": "Objectives This is a protocol for a Cochrane review (intervention). The objectives are as follows: To assess the benefits and harms of incretin-based therapies for adults with obesity and moderate-to-severe obstructive sleep apnoea (OSA), compared with placebo or standardised non-pharmacological interventions.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "sleep"
-  ],
-  "topics": [],
-  "summary_short": "Objectives This is a protocol for a Cochrane review (intervention). The objectives are as follows: To assess the benefits and harms of incretin-based therapies for adults with obesity and moderate-to-severe obstructive sleep apnoea (OSA), compared with placebo or standardised non-pharmacological interventions.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1530/eo-26-0016",
-  "title": "GLP-1 receptor expression in neuroendocrine tumours: Potential implications for the use of GLP-1 receptor agonists.",
-  "link": "https://doi.org/10.1530/eo-26-0016",
-  "abstract": "Objective Glucagon-like peptide 1 receptors (GLP-1R) are expressed in a wide variety of neuroendocrine tumours (NETs). The use of GLP-1 receptor agonists (GLP-1RA) is becoming ubiquitous for management of diabetes and obesity. We aimed to evaluate the effect of GLP-1RAs in patients with NET. Methods and results We report on a total of 4 cases. We report on three cases where GLP-1RA use precipitated new hypoglycaemia leading to the diagnosis of NET. All three cases had evidence of a GLP-1R expressing pancreatic NET on a 68Gallium Exendin-4 positron emission tomography/computed tomography (PET/CT) scan including two patients with tissue-proven insulinoma. We also report a fourth case of GLP-1RA use in a patient with known metastatic pancreatic NET who experienced improvement of post-prandial dumping syndrome symptoms however notably there was no localised expression of GLP-1R on 68Gallium Exendin-4 PET/CT. Conclusions Expression of GLP-1R in NET is well established. However, the impact of GLP-1RAs on NET growth and hormone secretory function in this group is not well characterised. Based on these case reports and literature review, we hypothesise that GLP-1RAs may potentiate clinical features associated with NET pathophysiology. The potential impact of GLP-1RA on tumour behaviour should be considered when prescribing GLP-1RAs in patients with NET.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "We report on three cases where GLP-1RA use precipitated new hypoglycaemia leading to the diagnosis of NET. Based on these case reports and literature review, we hypothesise that GLP-1RAs may potentiate clinical features associated with NET pathophysiology.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1177/02698811261506201",
-  "title": "Do GLP-1 receptor agonists alter brain responses to reward-related cues? A systematic review.",
-  "link": "https://doi.org/10.1177/02698811261506201",
-  "abstract": "Background Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are approved for type 2 diabetes and obesity and are under investigation for substance use disorders (SUD). Their central mechanisms, including effects on reward circuits, remain unclear. Aims To systematically review functional magnetic resonance imaging (fMRI) studies of GLP-1 RA effects on brain responses to reward-related cues and to evaluate their methodological quality. Methods Following PRISMA 2020 and a preregistered protocol, searches of eight databases were updated in January 2026. Risk of bias was assessed using the Cochrane RoB 2 tool, and reporting quality was evaluated with an fMRI-specific appraisal. Results Of 1209 records, 10 studies (11 publications) were included. Nine studies assessed food cues, and one assessed alcohol cues; none included non-food emotional stimuli as control conditions. One study was rated at low risk of bias, six raised some concerns, and three were rated at high risk. Most studies enrolled 20 or fewer participants per group, and fewer than half of the reports applied corrections for multiple comparisons to their primary imaging analyses. Agents and treatment durations, from single doses to 26 weeks, varied substantially. Reduced responses to food cues were reported most often in the insula and putamen, primarily after acute administration in region-of-interest analyses, although findings varied across studies. Conclusions The available evidence is limited and heterogeneou",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Reduced responses to food cues were reported most often in the insula and putamen, primarily after acute administration in region-of-interest analyses, although findings varied across studies.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.maturitas.2026.109215",
-  "title": "Osteosarcopenia in oncology: Definitions, prognostic role, assessment, and management strategies.",
-  "link": "https://doi.org/10.1016/j.maturitas.2026.109215",
-  "abstract": "Osteosarcopenia is a syndrome characterized by low bone density, low muscle strength, and low muscle mass, and is associated with increased risk of falls, fractures, loss of independence, and premature mortality. Risk factors for osteosarcopenia include aging, hormonal alterations, physical inactivity, malnutrition, and tobacco and alcohol use. Patients with cancer, particularly older adults, are at additional risk of osteosarcopenia due to the negative effects of cancer and its treatments on bone and muscle function. Current prevalence estimates of osteosarcopenia in oncology range from 10% to 48%. Although the prognostic value of osteosarcopenia for disease outcomes is gaining attention in the cancer literature, future studies should address several methodological and statistical limitations related to its assessment, prognostic value, and management. Given the increasing research interest in osteosarcopenia in oncology, this review i) describes how osteosarcopenia is defined in the cancer literature, ii) discusses its prognostic role for disease-related outcomes, iii) provides researchers and clinicians with key considerations for the assessment of osteosarcopenia, and iv) discusses management strategies and future research considerations.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "aging"
-  ],
-  "topics": [],
-  "summary_short": "Osteosarcopenia is a syndrome characterized by low bone density, low muscle strength, and low muscle mass, and is associated with increased risk of falls, fractures, loss of independence, and premature mortality.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/wjo2.70195",
-  "title": "Outcomes of Botulinum Toxin Injection for Adductor Spasmodic Dysphonia: A Systematic Review and Meta-Analysis.",
-  "link": "https://doi.org/10.1002/wjo2.70195",
-  "abstract": "Objectives To evaluate the clinical efficacy, safety profile, and therapeutic longevity of botulinum toxin (BT) injections for adductor spasmodic dysphonia (ADSD). Methods This systematic review and meta-analysis followed PRISMA guidelines. A review of library databases (PubMed/MEDLINE, Google Scholar, and the Cochrane Library) was conducted from database inception through September 2, 2025, to identify original clinical investigations evaluating glottic or supraglottic BT injections in adult patients with ADSD. Secondary clinical sources of high heterogeneity were systematically explored. Results Twenty-one studies were analyzed. BT administration induced highly significant, clinically meaningful improvements in voice-specific quality of life, including the Voice Handicap Index-10 (mean difference [MD] = -13.10, 95% confidence interval [CI]: -20.37 to -5.83, p p p = 0.0091). Overall, 80% of patients reported subjective voice improvement. Post-injection adverse effects occurred in 44% of the cohorts, presenting predominantly as transient breathiness (62%). The pooled mean therapeutic duration of response prior to symptom recurrence was 11.5 weeks. Conclusion BT injection remains a safe, highly effective baseline intervention for ADSD. Significant clinical heterogeneity underscores the need for standardized guided dosing frameworks in future prospective trials.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "Objectives To evaluate the clinical efficacy, safety profile, and therapeutic longevity of botulinum toxin (BT) injections for adductor spasmodic dysphonia (ADSD). Methods This systematic review and meta-analysis followed PRISMA guidelines.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/fsn3.72721",
-  "title": "Dietary Risk Factors, Life Expectancy Loss, and Disease Burden in North Africa and the Middle East, 1990-2023: A Comparative Risk Assessment From the Global Burden of Disease Study 2023.",
-  "link": "https://doi.org/10.1002/fsn3.72721",
-  "abstract": "The North Africa and Middle East (NAME) super-region faces a substantial and heterogeneous burden of diet-attributable non-communicable diseases. We estimated mortality, disability-adjusted life-years (DALYs), summary exposure values (SEVs), and loss of life expectancy (LLE) attributable to four dietary risk factors: low fruit intake, low vegetable intake, low whole grain intake, and high sodium intake, across 21 NAME countries from 1990 to 2023 using Global Burden of Disease (GBD) 2023 data. Age-standardized mortality and DALY rates, SEVs, and cause-deleted life-table-derived LLE were assessed, and the relationship between Socio-demographic Index (SDI) and dietary risk exposure was examined using ordinary least-squares regression for the overall linear association, with LOESS smoothing used descriptively to explore non-linear patters. In 2023, reducing all four dietary risks to their theoretical minimum risk exposure levels was associated with a potential gain of 1.40 years of life expectancy, equivalent to 5.96% of the regional average. Age-standardized DALY rates attributable to low fruit and vegetable intake declined by 17.2% and 18.8%, respectively, whereas the death rate attributable to high sodium intake increased by 21.6%. The SEV for low whole grain intake increased by 24.2%, from 29.2 to 36.2. Notably, DALYs attributable to low whole grain intake through the diabetes and kidney disease pathway increased by 139%, from 14.7 to 35.1 per 100,000, representing the fastes",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "The SEV for low whole grain intake increased by 24.2%, from 29.2 to 36.2. Notably, DALYs attributable to low whole grain intake through the diabetes and kidney disease pathway increased by 139%, from 14.7 to 35.1 per 100,000, representing the fastes",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.bbrc.2026.155053",
-  "title": "A mouse model of weight regain after semaglutide discontinuation and its attenuation by mazindol.",
-  "link": "https://doi.org/10.1016/j.bbrc.2026.155053",
-  "abstract": "Potent new-generation anti-obesity medications have transformed obesity treatment. However, rapid and substantial body weight regain after discontinuation of glucagon-like peptide-1 receptor agonists (GLP-1RAs) remains a major clinical challenge. Animal models reproducing this phenomenon could facilitate the study of weight maintenance strategies. We developed a mouse model of post-semaglutide weight regain, and tested whether mazindol, a clinically used anti-obesity medication, can ameliorate the weight regain. Mice with high-fat diet-induced obesity received semaglutide for 2 weeks, and then either continued on semaglutide, or switched to vehicle, or mazindol for 3 weeks. Switching to vehicle induced increased energy intake, rapid weight regain and increased epididymal adipose tissue weight, elevated blood glucose and lipid parameters. In contrast, switching to mazindol significantly attenuated this body weight regain, and suppressed energy intake but only during the first 7 days. Hypothalamic dopamine D1 receptor mRNA expression was lower in both the continued-semaglutide and switched-to-mazindol groups than in high-fat diet-fed vehicle controls. Nucleus accumbens dopamine content was lower in the mazindol than in the continued-semaglutide group. Collectively, the findings demonstrate the utility of this model for studying post-GLP-1RA weight maintenance strategies, and show the potency of mazindol in the attenuation of the body weight regain.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Switching to vehicle induced increased energy intake, rapid weight regain and increased epididymal adipose tissue weight, elevated blood glucose and lipid parameters. Collectively, the findings demonstrate the utility of this model for studying post-GLP-1RA weight maintenance strategies, and show the potency of\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.foodchem.2026.152660",
-  "title": "Cyperus esculentus peptides as a DPP-IV inhibitors: Enzyme inhibition in vitro and in vivo, active oligopeptides screening, and peptide-enzyme binding interactions.",
-  "link": "https://doi.org/10.1016/j.foodchem.2026.152660",
-  "abstract": "This study investigated inhibitory effects of peptides derived from Cyperus esculentus (CEP) on DPP-IV and underlying mechanisms. Compared to low-molecular-weight fractions, the full-hydrolysate exhibited a higher inhibitory activity against DPP-IV. Intervention with this hydrolysate in diabetes-modeled-mice demonstrated effective hypoglycemic effects, improved insulin sensitivity, alleviated pathological conditions in liver and pancreas, and regulated hepatic glucose metabolism. Notably, CEP significantly suppressed secretion and activity of intestinal DPP-IV, thereby substantially elevating GLP-1 levels in intestine and serum. Then, three representative inhibitory peptide candidates were identified, including YLFPGFG, FGHPEW, and VLPPPW, with YLFPGFG showing the highest inhibition potency. Inhibition kinetics revealed these oligopeptides as competitive inhibitors, binding directly with DPP-IV. This peptide-enzyme binding was confirmed through fluorescence quenching, DSC, and AFM, where YLFPGFG exhibited the strongest binding affinity to DPP-IV. Overall, this study provides a theoretical foundation for the application of CEP as a DPP-IV inhibitor and offers technical guidance for functional peptide development.",
-  "journal": "GLP-1 (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "GLP-1"
-  ],
-  "summary_short": "Intervention with this hydrolysate in diabetes-modeled-mice demonstrated effective hypoglycemic effects, improved insulin sensitivity, alleviated pathological conditions in liver and pancreas, and regulated hepatic glucose metabolism.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.5863/jppt-25-00169",
-  "title": "A Retrospective Review of Ruxolitinib as Acute Graft-Versus-Host Disease Prophylaxis in Pediatric Patients With Transplant-Associated Thrombotic Microangiopathy.",
-  "link": "https://doi.org/10.5863/jppt-25-00169",
-  "abstract": "Objective Graft-versus-host disease (GVHD) represents a significant complication following allogeneic hematopoietic stem cell transplant (HSCT), with tacrolimus being a standard prophylactic agent. However, tacrolimus is associated with transplant-associated thrombotic microangiopathy (ta-TMA), particularly in pediatric patients. This study aimed to evaluate the safety and efficacy of ruxolitinib, a JAK1/2 inhibitor, as an alternative to tacrolimus for acute GVHD (aGVHD) prophylaxis in pediatric patients who developed ta-TMA while receiving tacrolimus. Methods This retrospective cohort study evaluated pediatric HSCT recipients at Cook Children's Medical Center (January 2018-August 2024) who developed ta-TMA while receiving tacrolimus and were transitioned to ruxolitinib for aGVHD prophylaxis. The primary outcome was aGVHD incidence within 100 days post transplant. Secondary outcomes included viral reactivation, time to engraftment, and donor chimerism. Results Fifteen patients (median age, 4.5 years) received ruxolitinib for aGVHD prophylaxis after developing ta-TMA. None developed aGVHD within the first 100 days post transplant. Ruxolitinib did not adversely affect engraftment. Most patients had achieved neutrophil engraftment before ruxolitinib initiation and sustained engraftment with no secondary graft failure observed. Patients with malignant disease maintained \u226595% donor chimerism through day 180. Those without prior viral infections experienced no reactivation. Dose ad",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "However, tacrolimus is associated with transplant-associated thrombotic microangiopathy (ta-TMA), particularly in pediatric patients.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.5863/jppt-25-00088",
-  "title": "Successful Use of Sirolimus in Treatment of Congenital Pulmonary Lymphangiectasia.",
-  "link": "https://doi.org/10.5863/jppt-25-00088",
-  "abstract": "Congenital pulmonary lymphangiectasia is a rare and oftentimes fatal congenital disorder. Most cases present during the first few hours of life. Neonatal congenital pulmonary lymphangiectasia carries a high mortality rate with no standard treatments available. Sirolimus, a mammalian target of rapamycin inhibitor, has emerged as a potential treatment option; however, dosing, administration, and monitoring of sirolimus in neonates and infants can be challenging because of pharmacokinetic variability. Reported here are 2 patients with presumed congenital pulmonary lymphangiectasia treated with sirolimus as young infants and the strategies used for dosing and monitoring. Both presented with respiratory distress accompanied by pleural effusions and chylothoraces shortly after birth. Symptomatic treatment included chest tube placement and a medium-chain triglyceride diet. Systemic treatment with sirolimus was well-tolerated in both patients; each patient demonstrated significant clinical improvement and continued treatment with sirolimus at hospital discharge without any signs of relapse or requirement for surgical intervention.",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "Congenital pulmonary lymphangiectasia is a rare and oftentimes fatal congenital disorder. Most cases present during the first few hours of life.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1186/s40164-026-00871-4",
-  "title": "NK cell-optimized HER2-targeting chimeric antigen receptor combined with membrane-bound IL-2 enhances antitumor activity against solid tumors.",
-  "link": "https://doi.org/10.1186/s40164-026-00871-4",
-  "abstract": "Background Chimeric antigen receptor (CAR)-modified natural killer (NK) cells represent a promising \"off-the-shelf\" allogeneic immunotherapy; however, their clinical efficacy against solid tumors is severely constrained by insufficient cytolytic potency, poor in vivo persistence, and the requirement for toxic exogenous cytokine support. To address these limitations, we developed a highly potent, self-sustaining CAR-NK platform specifically optimized for HER2-positive solid malignancies. Methods Utilizing an NK-tailored DAP10-2B4-CD3\u03b6 signaling architecture, we systematically screened various hinge domains derived from CD8\u03b1, CD28, and IgG4 (short, medium, and long variants) to optimize CAR expression and spatial engagement. To achieve autonomous NK cell fitness, we engineered and compared multiple membrane-bound (mb) cytokine constructs, including mbIL-15/IL-15R\u03b1, mbIL-2/IL-2R\u03b1, and mbIL-2/IL-2R\u03b2, within a single-vector system. The therapeutic efficacy of these platforms was comprehensively evaluated across 2D cytotoxicity assays, 3D tumor spheroids, and an in vivo HER2-positive xenograft mouse model. Results The long IgG4-derived hinge [IgG4H(L)] provided optimal structural flexibility, enhancing CAR surface density and antigen-specific cytolytic signaling. Head-to-head comparisons revealed that the mbIL-2/IL-2R\u03b2 construct provided the strongest pro-survival and pro-proliferative signaling among the cytokine variants tested, sustaining expansion and mitigating apoptosis upon ",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Background Chimeric antigen receptor (CAR)-modified natural killer (NK) cells represent a promising \"off-the-shelf\" allogeneic immunotherapy; however, their clinical efficacy against solid tumors is severely constrained by insufficient cytolytic potency, poor in vivo persistence, and the requirement for toxic\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1080/17843286.2026.2777702",
-  "title": "Cross-database disproportionality analysis of ketoacidosis and acidosis reporting with selected PI3K\u03b1, AKT, and mTOR inhibitors.",
-  "link": "https://doi.org/10.1080/17843286.2026.2777702",
-  "abstract": "Background Hyperglycemia and acidosis are clinically relevant toxicities of inhibitors of phosphatidylinositol 3-kinase alpha (PI3K\u03b1), protein kinase B (AKT), and mechanistic target of rapamycin (mTOR). Drug-specific reporting patterns across spontaneous-reporting systems remain incompletely characterized. Methods We conducted a retrospective report-level case-noncase analysis using FAERS as the primary database and Canada Vigilance and JADER as separate consistency datasets. Five selected agents were analyzed individually. Reporting odds ratios (RORs), exact conditional 95% confidence intervals and Fisher tests were calculated; Holm adjustment covered the primary family, and Benjamini-Yekutieli (BY) adjustment covered the exploratory families. Revision-stage analyses examined SGLT2-active backgrounds, explicitly identified nab-sirolimus and fixed-prior Gamma-Poisson shrinkage. Results The FAERS primary outcome met the screening rule for alpelisib (162 reports; ROR 7.67, 95% CI 6.52-8.96), inavolisib (24; 39.85, 24.97-60.93) and capivasertib (72; 13.03, 10.15-16.49). Everolimus and temsirolimus did not meet the rule. Excluding SGLT2-active suspect-drug reports shifted the everolimus ROR from 0.60 to 0.77 (0.49-1.14). Explicitly identified nab-sirolimus had no primary event among 28 reports, with a wide interval (0-49.53). Canada Vigilance met the screen for the three PI3K\u03b1/AKT agents, with only four inavolisib events; JADER met it for capivasertib. The three FAERS elevations ",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "mtor"
-  ],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "Background Hyperglycemia and acidosis are clinically relevant toxicities of inhibitors of phosphatidylinositol 3-kinase alpha (PI3K\u03b1), protein kinase B (AKT), and mechanistic target of rapamycin (mTOR). Drug-specific reporting patterns across spontaneous-reporting systems remain incompletely characterized.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s44313-026-00185-8",
-  "title": "Developmental origins and clinical translation in myeloid leukemia of Down syndrome: a framework for prioritizing therapeutic vulnerabilities.",
-  "link": "https://doi.org/10.1007/s44313-026-00185-8",
-  "abstract": "Myeloid leukemia of Down syndrome (ML-DS) is a developmental malignancy in which the intrinsic chemosensitivity of leukemic blasts coexists with marked host vulnerability to treatment-related toxicity. This clinical duality has its origins in fetal liver hematopoiesis, where trisomy 21-driven lineage skewing cooperates with somatically acquired truncating GATA1 mutations that generate the shortened GATA1s isoform. Although attenuated treatment regimens achieve high initial remission rates, survival after relapse remains poor, underscoring the need for biology-driven, context-specific therapeutic strategies. In this Review, we propose a clinical-translational framework that explicitly links the developmental biology of ML-DS to therapeutic prioritization. Recognizing that mechanistic plausibility alone is insufficient and that therapeutic strategies require disease-specific validation, our framework introduces a Therapeutic Prioritization Matrix that categorizes therapies by their therapeutic potential and the maturity of ML-DS-specific evidence. It highlights the risks of extrapolating therapeutic activity from non-DS acute myeloid leukemia (AML) and distinguishes approaches by the strength of the available evidence. Emerging developmental dependencies in ML-DS, such as the GATA1s-DLK1 axis, illustrate how disease biology may reveal actionable therapeutic vulnerabilities. Clinical experience with CPX-351, a liposomal chemotherapy formulation, illustrates the importance of dis",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Emerging developmental dependencies in ML-DS, such as the GATA1s-DLK1 axis, illustrate how disease biology may reveal actionable therapeutic vulnerabilities.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s11864-026-01428-7",
-  "title": "Circulating Tumor DNA in the Management of Soft Tissue and Bone Sarcoma: Assay Performance, Marker Selection and Clinical Applications.",
-  "link": "https://doi.org/10.1007/s11864-026-01428-7",
-  "abstract": "Opinion statement Soft tissue and bone sarcomas encompass over 70 histological subtypes with distinct molecular profiles. Because of this molecular diversity, both assay design and marker selection for circulating tumor DNA (ctDNA) testing in sarcoma should be matched to the molecular profile of each tumor type. Currently, tumor-informed, personalized assays achieve the highest detection rates, particularly for gene fusions and single nucleotide variants. In contrast, shallow whole-genome sequencing, used to detect DNA copy number variants, has shown variable performance. For genomically complex sarcomas that lack recurrent alterations, multimodal ctDNA assays that simultaneously interrogate different classes of molecular markers appear more likely to achieve clinically meaningful sensitivity than targeting a single marker type. Clinical applications of ctDNA testing in sarcoma are considerable. For example, detection of minimal residual disease after surgery could help identify patients most likely to benefit from adjuvant therapy, while sparing low-risk patients the toxicity of unnecessary treatment. Longitudinal ctDNA monitoring may allow for earlier and more objective evaluation of response to systemic therapy, complement conventional imaging, and support timely adjustment of treatment when disease is progressing. Early detection of relapse before progression becomes radiographically evident could provide the lead time for therapeutic intervention. Non-invasive ctDNA geno",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Opinion statement Soft tissue and bone sarcomas encompass over 70 histological subtypes with distinct molecular profiles. Because of this molecular diversity, both assay design and marker selection for circulating tumor DNA (ctDNA) testing in sarcoma should be matched to the molecular profile of each tumor type.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s10695-026-01846-2",
-  "title": "Impaired peroxisomal fatty acid \u03b2-oxidation deteriorates muscle texture in largemouth bass (Micropterus salmoides) via hepatic and muscular suppression of mTOR signaling.",
-  "link": "https://doi.org/10.1007/s10695-026-01846-2",
-  "abstract": "In intensive aquaculture, fish muscle often suffers from quality deterioration, including protein loss, texture softening, and elevated oxidative stress, yet the underlying metabolic mechanisms remain poorly understood. Peroxisomal fatty acid \u03b2-oxidation is a crucial metabolic pathway for maintaining fatty acid catabolism and oxidative balance; however, whether its dysfunction contributes to impaired muscle protein metabolism and flesh texture decline remains unknown. In this study, we investigated this question in juvenile largemouth bass (Micropterus salmoides) by feeding them isonitrogenous and isolipidic diets supplemented with 0, 37.5, or 75 mg/kg of 10,12-tricosadiynoic acid (TDYA), a specific inhibitor of peroxisomal fatty acid \u03b2-oxidation, for 8 weeks (3 replicates per treatment). Dietary TDYA effectively inhibited peroxisomal fatty acid \u03b2-oxidation activity in both liver and muscle by downregulating the expression of the key enzyme acyl-CoA oxidase 1 (ACOX1), leading to significantly decreased final body weight and carcass ratio, along with marked hepatic lipid accumulation, whereas feed intake did not differ among groups. Mechanistically, a tissue-specific response was observed. In muscle, TDYA induced oxidative stress and attenuated the tricarboxylic acid cycle, which consequently activated AMP-activated protein kinase (AMPK) and in turn suppressed mechanistic target of rapamycin (mTOR) signaling and ultimately impaired protein synthesis. In the liver, beyond AMPK ",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "mtor"
-  ],
-  "topics": [
-   "Rapamycin"
-  ],
-  "summary_short": "In intensive aquaculture, fish muscle often suffers from quality deterioration, including protein loss, texture softening, and elevated oxidative stress, yet the underlying metabolic mechanisms remain poorly understood. Peroxisomal fatty acid \u03b2-oxidation is a crucial metabolic pathway for maintaining fatty acid\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1186/s40842-026-00342-z",
-  "title": "Splicing dysregulation, RNP granule toxicity, and cardiometabolic impairment in RBM20 cardiomyopathy: mechanisms and therapeutic perspectives.",
-  "link": "https://doi.org/10.1186/s40842-026-00342-z",
-  "abstract": "Pathogenic variants in RBM20 cause an aggressive autosomal dominant form of dilated cardiomyopathy (DCM), characterized by early-onset heart failure, a highly penetrant arrhythmogenic phenotype, and increased mortality compared with other genetic DCM subtypes, such as titin-truncating variant-induced cardiomyopathy. RNA-binding motif protein 20 (RBM20) is a striated muscle-enriched, heart-predominant splicing regulator that controls the splicing of more than 30 genes essential for sarcomere assembly and calcium (Ca 2+ ) handling. Pathogenic variants, especially those within the nuclear localization signal (NLS) required for nuclear import, disrupt these processes, leading to RBM20 mislocalization to the cytoplasm and the accumulation of harmful ribonucleoprotein granules. This dual pathogenic mechanism involves both loss of splicing regulation and toxic gain-of-function. Recent preclinical studies indicate that RBM20 dysfunction, beyond its well-known impact on cardiac excitation-contraction coupling, impairs cardiomyocyte energy production by causing mitochondrial Ca 2+ overload and disrupting cristae architecture, the electron transport chain, and oxidative phosphorylation. These disturbances lead to chronic generation of reactive oxygen species (ROS). Animal models of RBM20 loss or mislocalization exhibit early-stage mitochondrial dysfunction, evidenced by altered levels of mitochondrial enzymes and abnormal organelle morphology. Collectively, these findings indicate that ",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "mitochondrial dysfunction"
-  ],
-  "topics": [],
-  "summary_short": "Recent preclinical studies indicate that RBM20 dysfunction, beyond its well-known impact on cardiac excitation-contraction coupling, impairs cardiomyocyte energy production by causing mitochondrial Ca 2+ overload and disrupting cristae architecture, the electron transport chain, and oxidative phosphorylation.\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/ccr3.74124",
-  "title": "Metformin-Associated Lactic Acidosis due to Postoperative Ileus: A Case Report.",
-  "link": "https://doi.org/10.1002/ccr3.74124",
-  "abstract": "Metformin-associated lactic acidosis (MALA) is a rare but potentially life-threatening adverse effect of metformin therapy. It is most often encountered in the context of renal impairment. We report the case of a 74-year-old male who developed severe lactic acidosis despite preserved renal function at baseline. He presented with ileus following recent orthopedic surgery. His clinical course was marked by hemodynamic instability and extreme metabolic acidosis requiring intensive care admission and renal replacement therapy. Gastrointestinal stasis may increase metformin exposure. A toxic plasma metformin concentration of 51.7 mg/L strongly supported the diagnosis of MALA. This case underlines the need for vigilance for MALA, even in the absence of classical risk factors such as renal dysfunction. Awareness of gastrointestinal stasis as a possible cause of MALA is helpful for timely recognition and intervention.",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Metformin"
-  ],
-  "summary_short": "We report the case of a 74-year-old male who developed severe lactic acidosis despite preserved renal function at baseline.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1136/bmjopen-2026-126541",
-  "title": "Optimal Clinical Trials Platform for Progressive Multiple Sclerosis (OCTOPUS): protocol for an international, multiarm, multistage, platform, randomised controlled, double-blind, phase III clinical trial.",
-  "link": "https://doi.org/10.1136/bmjopen-2026-126541",
-  "abstract": "Introduction Current treatments for multiple sclerosis (MS) do not address the pathological processes of neurodegeneration and chronic demyelination. This, coupled with the significant challenges of translating promising phase II results to phase III trial success, highlights the need for more efficient trial designs, such as platform multiarm multistage (MAMS) trial approaches. MAMS trials have demonstrated success in areas such as oncology and infectious diseases. They are typified by a statistically robust core trial design that allows the addition of further treatment arms and utilisation of interim outcome analyses at predefined timepoints, to determine whether to terminate a treatment arm early or proceed to the final outcome analysis.To address the challenges in progressive multiple sclerosis (PMS) treatment discovery, the Optimal Clinical Trials Platform for PMS (OCTOPUS) trial was developed. It currently uses a multivariate composite of MRI whole-brain atrophy, Expanded Disability Status Scale (EDSS), Timed 25-Foot Walk (T25FW) and 9-Hole Peg Test (9HPT) as its interim outcome measure and the clinically relevant composite EDSS-Plus as its final outcome measure. A rigorous and systematic drug selection process that assessed preclinical in vitro and animal model evidence, along with additional human data, led to the prioritisation of R/S-alpha-lipoic acid (R/S-ALA) and metformin for testing against placebo, targeting pathobiological mechanisms relevant to PMS. All part",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [
-   "Metformin"
-  ],
-  "summary_short": "Introduction Current treatments for multiple sclerosis (MS) do not address the pathological processes of neurodegeneration and chronic demyelination. This, coupled with the significant challenges of translating promising phase II results to phase III trial success, highlights the need for more efficient trial designs\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1007/s11912-026-01876-2",
-  "title": "Repurposed Drugs and Supplements in Glioblastoma: A Structured Review of Mechanistic and Clinical Evidence.",
-  "link": "https://doi.org/10.1007/s11912-026-01876-2",
-  "abstract": "Purpose of review Glioblastomas remain highly aggressive primary brain tumors with limited therapeutic options and poor prognosis, prompting investigation into repurposed drugs and supplements as adjunctive therapeutic strategies. This structured review evaluated the mechanisms of action, preclinical and clinical evidence, pharmacokinetic properties, safety, efficacy, and interaction potential of Boswellia, high-dose intravenous (IV) vitamin C, ginseng, turmeric, ginger, beetroot, mushrooms, milk thistle, ivermectin, and mebendazole through analysis of peer-reviewed literature identified through structured PubMed searches, ClinicalTrials.gov, Natural Medicines professional monographs, and FDA prescribing information. Recent findings In a cohort of 960 patients with glioblastoma, 37% used at least one supplement or repurposed drug with antitumor intent, most commonly turmeric (20%), high-dose IV vitamin C (10%), and Boswellia (10%). Graded on a single evidence hierarchy, most agents were supported only by in vitro or animal glioma data. High-dose IV vitamin C and mebendazole were the only agents with prospective antitumor clinical data. High-dose IV vitamin C combined with radiation and temozolomide was well tolerated in phase I and single-arm phase II trials, with survival exceeding historical controls, although no randomized data exist. Mebendazole showed preclinical efficacy and polymorph-dependent brain penetration in mouse models, but a randomized phase II trial in recurr",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Purpose of review Glioblastomas remain highly aggressive primary brain tumors with limited therapeutic options and poor prognosis, prompting investigation into repurposed drugs and supplements as adjunctive therapeutic strategies. This structured review evaluated the mechanisms of action, preclinical and clinical\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1038/s41467-026-79711-2",
-  "title": "A complete modification atlas of mitochondrial tRNAs reveals stress-adaptive regulation in Saccharomyces cerevisiae.",
-  "link": "https://doi.org/10.1038/s41467-026-79711-2",
-  "abstract": "Saccharomyces cerevisiae is a model organism for mitochondrial biology, yet its mitochondrial tRNA (mt-tRNA) modification landscape remains incompletely characterized. Here, we isolated all 24 yeast mt-tRNA species and constructed a complete atlas of mt-tRNA modifications by integrating high-resolution liquid chromatography-mass spectrometry (LC-MS) with biochemical pseudouridine (\u03a8) mapping. We identified 213 modification events at 185 sites, including intermediates, encompassing 16 modification types. These included 5-aminomethyl-2-thiouridine (nm 5 s 2 U) at wobble position 34 of several mt-tRNAs, and alternative incorporation of N 6 -isopentenyladenosine (i 6 A) and N 6 -threonylcarbamoyladenosine (t 6 A) at position 37 of mt-tRNA Trp . We mapped 73 \u03a8 sites and identified the enzymes responsible for previously unassigned \u03a840 and \u03a872 formation. Furthermore, mitochondrial S-adenosylmethionine depletion and heat stress induced dynamic remodeling of mt-tRNA modifications. This atlas provides a foundation for understanding yeast mitochondrial translation and reveals stress-responsive plasticity of mt-tRNA modifications, suggesting their potential involvement in regulating mitochondrial translation and adaptation to metabolic and environmental stresses.",
-  "journal": "Taurine (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "This atlas provides a foundation for understanding yeast mitochondrial translation and reveals stress-responsive plasticity of mt-tRNA modifications, suggesting their potential involvement in regulating mitochondrial translation and adaptation to metabolic and environmental stresses.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1152/ajpheart.90375.2026",
-  "title": "Acute endurance exercise promotes cardioprotection through internal translation of GJA1-20k.",
-  "link": "https://doi.org/10.1152/ajpheart.90375.2026",
-  "abstract": "Myocardial ischemic injury is the leading cause of death in the United States. Ischemic preconditioning (IPC), in which brief cycles of ischemia and reperfusion reduce subsequent myocardial injury, is a promising cardioprotective mechanism, although its clinical utility remains limited. Exercise preconditioning similarly protects the heart by inducing physiologic stress via increased energetic demand, yet the mechanisms underlying both phenomena remain incompletely understood. Emerging evidence implicates translational regulation of connexin-43 (Cx43) as a key mediator. GJA1-20k, an internally translated isoform of Cx43, is upregulated in patients with ischemic heart failure and in mice subjected to IPC, and its exogenous expression recapitulates the IPC-protective phenotype. GJA1-20k confers cardioprotection by reducing mitochondrial oxygen demand during ischemia, although its role in exercise preconditioning was previously unknown. Using an acute endurance exercise mouse model, we show that a single bout of exercise selectively increases cardiac GJA1-20k protein expression via suppression of mTOR complex 1 (mTORC1) signaling, without altering full-length Cx43 levels or GJA1 gene transcript abundance. Pharmacologic restoration of mTORC1 activity blocked exercise-induced GJA1-20k upregulation and abolished cardioprotection, identifying mTORC1 suppression as an upstream regulatory event. Germline heterozygous reduction of GJA1-20k likewise eliminated exercise-induced cardiopro",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "exercise",
-   "mtor"
-  ],
-  "topics": [],
-  "summary_short": "Exercise preconditioning similarly protects the heart by inducing physiologic stress via increased energetic demand, yet the mechanisms underlying both phenomena remain incompletely understood. Using an acute endurance exercise mouse model, we show that a single bout of exercise selectively increases cardiac GJA1-20k\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/acel.70881",
-  "title": "Correction to \u201cRole of Upregulation of the KATP Channel Subunit SUR1 in Dopaminergic Neuron Degeneration in Parkinson's Disease\u201d",
-  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70881?af=R",
-  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
-  "journal": "Aging Cell",
-  "publisher": "Wiley",
-  "date": "2026-12-13T19:08:59+00:00",
-  "tags": [
-   "aging"
-  ],
-  "topics": [],
-  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1111/acel.70873",
-  "title": "Correction to \u201cA Hypertrophic Stimulus Drives Age\u2010Dependent Transcript Isoform Switching With and Without Differential Gene Expression in Skeletal Muscle\u201d",
-  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70873?af=R",
-  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
-  "journal": "Aging Cell",
-  "publisher": "Wiley",
-  "date": "2026-12-13T18:49:38+00:00",
-  "tags": [
-   "aging"
-  ],
-  "topics": [],
-  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.lanhl.2026.100937",
-  "title": "Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks.",
-  "link": "https://doi.org/10.1016/j.lanhl.2026.100937",
-  "abstract": "",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-13T14:59:19.047206+00:00",
-  "tags": [
-   "ageing"
-  ],
-  "topics": [],
-  "summary_short": "",
   "summary_source": "extractive"
  }
 ]
