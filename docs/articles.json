@@ -1,5 +1,101 @@
 [
  {
+  "id": "10.1111/acel.70908",
+  "title": "Sexual Dimorphic Accumulation of Hyperphosphorylated Tau in Tauopathies: The Possible Role of Estrogen Receptor \u03b1",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70908?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-22T03:55:54+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70911",
+  "title": "Skeletal Muscle Aryl Hydrocarbon Receptor Signaling Is Dispensable for Physical Frailty and Sarcopenia in Aging Mice",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70911?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-22T03:49:10+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70904",
+  "title": "Soleus Muscle\u2010Specific Sarcopenia With Hyaline Degeneration Including Carbonylated Proteins by Complex II Electron Transport Defect",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70904?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-22T03:31:53+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70902",
+  "title": "Age\u2010Related Dysregulation of Enteroendocrine Cell Homeostasis and \u03b1\u2010Synuclein Expression in the Killifish Nothobranchius furzeri",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70902?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-22T03:29:18+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "https://www.nature.com/articles/s43587-026-01292-y",
+  "title": "Immune and mitochondrial links to diet-induced aging",
+  "link": "https://www.nature.com/articles/s43587-026-01292-y",
+  "abstract": "Nature Aging, Published online: 22 December 2026; doi:10.1038/s43587-026-01292-y A long-term high-fat diet (HFD) in male mice is associated with aging-like changes across multiple organs. We identify two parallel candidate axes \u2014 immunoglobulin accumulation linked to inflammaging, and LARS2 loss associated with mitochondrial dysfunction and stem-cell senescence \u2014 and thereby link a HFD to systemic aging-like changes, and highlight immune and mitochondrial pathways as intervention targets.",
+  "journal": "Nature Aging",
+  "publisher": "Nature Portfolio",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "inflammaging",
+   "mitochondrial dysfunction",
+   "senescence"
+  ],
+  "topics": [],
+  "summary_short": "Nature Aging, Published online: 22 December 2026; doi:10.1038/s43587-026-01292-y A long-term high-fat diet (HFD) in male mice is associated with aging-like changes across multiple organs. We identify two parallel candidate axes \u2014 immunoglobulin accumulation linked to inflammaging, and LARS2 loss associated with\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01559-7?rss=yes",
+  "title": "Beyond cancer risk, microglia telomere shortening drives cognitive decline in aging",
+  "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01559-7?rss=yes",
+  "abstract": "In this issue of Neuron, Liu et al. studied how telomere shortening affects microglial senescence and alters the transcriptomic profile of other cell types in the aging brain. DLK1, a novel senescent ligand secreted by senescent microglia, was found to impair oligodendrocyte and neuronal functions.",
+  "journal": "Cell Reports",
+  "publisher": "Cell Press",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [
+   "aging",
+   "senescence",
+   "senescent",
+   "telomere"
+  ],
+  "topics": [],
+  "summary_short": "In this issue of Neuron, Liu et al. studied how telomere shortening affects microglial senescence and alters the transcriptomic profile of other cell types in the aging brain. DLK1, a novel senescent ligand secreted by senescent microglia, was found to impair oligodendrocyte and neuronal functions.",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/risa.70431",
   "title": "Multilevel Modeling and Clustering of Risk Perceptions of Climate and Severe Weather and Natural Hazard Preparedness Across Countries.",
   "link": "https://doi.org/10.1111/risa.70431",
@@ -75,6 +171,22 @@
   "tags": [],
   "topics": [],
   "summary_short": "Carnitine O-acetyltransferase (CrAT) catalyzes a reversible conversion between acetyl-CoA and acetylcarnitine that buffers the intramitochondrial balance between acetyl-CoA and CoA, playing a key role in muscle bioenergetics and in regulating utilization of energy substrates. Proton magnetic resonance spectroscopy\u2026",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1111/acel.70895",
+  "title": "Disruption of Chromatin Organisation Elicits Ageing\u2010Associated Phenotypes in a Scalable Human iPSC\u2010Derived Neuron Model",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70895?af=R",
+  "abstract": "Aging Cell, Volume 25, Issue 12, December 2026.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-21T14:13:03+00:00",
+  "tags": [
+   "ageing",
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 25, Issue 12, December 2026.",
   "summary_source": "extractive"
  },
  {
@@ -2122,6 +2234,21 @@
   ],
   "topics": [],
   "summary_short": "We also examine potential cardioprotective interventions associated with UPS regulation, including natural products and their derivatives, synthetic compounds, repurposed drugs, and endogenous regulators.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1002/ame2.70334",
+  "title": "Analysis of the application of high-fat diet feeding in the modeling of obese mice with heart failure with preserved ejection fraction.",
+  "link": "https://doi.org/10.1002/ame2.70334",
+  "abstract": "Heart failure with preserved ejection fraction (HFpEF) is a complex clinical syndrome that accounts for more than half of all cases of heart failure. Its pathogenesis involves multiple factors: overweight/obesity, diabetes, chronic obstructive pulmonary disease, and salt-sensitive hypertension-which trigger systemic pro-inflammatory responses, which subsequently affect the vascular system and cardiomyocytes. Among these, obesity is considered one of the key risk factors, and obesity-related HFpEF has emerged as a distinct and important HFpEF phenotype. In recent years, mouse models centered on high-fat diets (HFD) have become essential tools for studying HFpEF, capable of reproducing several key features of human HFpEF, including diastolic dysfunction, cardiac hypertrophy, fibrosis, and metabolic abnormalities. This article discusses the application of HFD in modeling HFpEF and manifestations of heart failure such as exercise intolerance and pulmonary congestion in obese mice, covering modeling methods, evaluation criteria, potential mechanisms, precautions during the HFD induction process, and potential behavioral abnormalities in mice, with the aim of providing a reference for preclinical research on HFpEF.",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [
+   "exercise"
+  ],
+  "topics": [],
+  "summary_short": "Heart failure with preserved ejection fraction (HFpEF) is a complex clinical syndrome that accounts for more than half of all cases of heart failure. Its pathogenesis involves multiple factors: overweight/obesity, diabetes, chronic obstructive pulmonary disease, and salt-sensitive hypertension-which trigger systemic\u2026",
   "summary_source": "extractive"
  },
  {
@@ -4239,115 +4366,6 @@
   ],
   "topics": [],
   "summary_short": "The literature indicates that limited influence among those with IBH responsibility and expertise, as well as limited understanding and sponsorship from those engaged in organisational/executive leadership, are key barriers to successful IBH adoption.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.envpol.2026.129760",
-  "title": "Gene-environment interactions between urinary metal exposures and PLA2R1 polymorphisms in primary membranous nephropathy.",
-  "link": "https://doi.org/10.1016/j.envpol.2026.129760",
-  "abstract": "Primary membranous nephropathy (PMN) is hypothesized to result from the interaction between genetic susceptibility particularly polymorphisms of the phospholipase A2 receptor 1 (PLA2R1) gene and environmental factors. However, the combined effects of metal exposure and PLA2R1 variants on PMN risk remain largely unknown. This hospital-based case-control study enrolled 125 PMN patients and 375 healthy controls. Urine levels of 16 metals were measured via Inductively Coupled Plasma Mass Spectrometry (ICP-MS). Eight functional single nucleotide polymorphisms (SNPs) in the PLA2R1 gene (rs16844715, rs2715918, rs1511223, rs3749117, rs3749119, rs3828323, rs4664308, and rs4665143) were genotyped by Sanger sequencing. Associations and interactions were analyzed using logistic regression, weighted quantile sum (WQS) regression, extreme gradient boosting (XGBoost), the least absolute shrinkage and selection operator (LASSO), and multiplicative and additive interaction models. This study observed that in the mixed metal exposure model, elevated urinary concentrations of strontium (Sr), arsenic (As), rubidium (Rb), selenium (Se), nickel (Ni), and cobalt (Co) were associated with reduced risk of PMN (weight \u2265 0.02), whereas increased concentrations of chromium (Cr), cadmium (Cd), tungsten (W), manganese (Mn), and zinc (Zn) were correlated with higher PMN risk (weight \u2265 0.02). Multi-method screening identified Cr, Zn, Rb, Sr, and Cd as key metals associated with PMN. The PLA2R1 SNPs rs374911",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "This study observed that in the mixed metal exposure model, elevated urinary concentrations of strontium (Sr), arsenic (As), rubidium (Rb), selenium (Se), nickel (Ni), and cobalt (Co) were associated with reduced risk of PMN (weight \u2265 0.02), whereas increased concentrations of chromium (Cr), cadmium (Cd), tungsten\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.annepidem.2026.110343",
-  "title": "Association of Dietary Fiber Intake and Clinically Adjudicated Cognitive Impairment in Postmenopausal Women.",
-  "link": "https://doi.org/10.1016/j.annepidem.2026.110343",
-  "abstract": "Over 57 million individuals worldwide live with dementia, and in the US, it is estimated to affect 4.2% of women aged 65+ (vs. 3.8% of men). Several cross-sectional studies have demonstrated that higher fiber intake is associated with better cognitive function, however, results from prospective studies are mixed. We aimed to evaluate the association between dietary fiber intake with risk of mild cognitive impairment (MCI), probable dementia, and any cognitive impairment (MCI or probable dementia) in a sample of postmenopausal women. Participants from the Women's Health Initiative Memory Study (WHIMS) were included in analyses. Cognitive impairment was clinically adjudicated; in-person evaluations took place annually from 1996-2008, after which a neuropsychological battery was administered via telephone until 2021. Dietary fiber intake was measured once, at study enrollment, using a food frequency questionnaire. Cox proportional hazards regression was used to estimate hazards ratios and 95% confidence intervals for any cognitive impairment, MCI, and probable dementia, by quintiles of dietary fiber intake. In multivariable-adjusted models, no significant associations were observed between total, soluble, or insoluble dietary fiber intake and any cognitive outcome across intake quintiles. Dietary fiber was not associated with cognitive impairment in postmenopausal women participating in WHIMS.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Several cross-sectional studies have demonstrated that higher fiber intake is associated with better cognitive function, however, results from prospective studies are mixed. Dietary fiber was not associated with cognitive impairment in postmenopausal women participating in WHIMS.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1016/j.bcp.2026.118732",
-  "title": "An \u03b1,\u03c9-Disubstituted polyamine derivative exhibits antiplatelet activity by modulating calcium dynamics and mitochondrial bioenergetics.",
-  "link": "https://doi.org/10.1016/j.bcp.2026.118732",
-  "abstract": "Although endogenous polyamines such as spermine modulate platelet function and mitochondrial homeostasis, the antiplatelet potential and mechanisms of synthetic polyamine derivatives remain poorly understood. A library of 51 spermine-related polyamine derivatives was screened for cytotoxicity and antiplatelet activity. Polyamine 21 emerged as the most potent antiplatelet derivative, inhibiting collagen- and thrombin-induced aggregation with IC50 values of 8.02 \u00b1 2.31 and 32.69 \u00b1 5.07 \u00b5M, respectively. Its inhibitory activity against collagen was maintained in platelet-rich plasma, whereas ADP-induced aggregation was unaffected. At 10 \u00b5M, polyamine 21 reduced collagen-induced P-selectin and CD63 surface expression, fibrinogen binding, and thrombus formation under arterial flow. Mechanistically, polyamine 21 decreased basal cytosolic calcium concentration and attenuated collagen-induced calcium mobilization. Bioenergetic analyses revealed modest changes in mitochondrial ATP production without major alterations in respiratory capacity, mitochondrial membrane potential, or coupling efficiency. Although polyamine 21 increased mitochondrial reactive oxygen species (mtROS), a mitochondria-targeted antioxidant failed to reverse its antiplatelet activity, ruling out a mtROS-driven mechanism. Instead, polyamine 21 emerges as a novel spermine-related antiplatelet compound that suppresses platelet activation and thrombus formation primarily by diminishing collagen-evoked cytosolic calciu",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "At 10 \u00b5M, polyamine 21 reduced collagen-induced P-selectin and CD63 surface expression, fibrinogen binding, and thrombus formation under arterial flow. Although polyamine 21 increased mitochondrial reactive oxygen species (mtROS), a mitochondria-targeted antioxidant failed to reverse its antiplatelet activity, ruling\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1088/1741-2552/aece37",
-  "title": "Systematic Errors in DC Offset Measurement and Mitigation at Neurostimulation Electrodes: Causes, Implications and Solutions.",
-  "link": "https://doi.org/10.1088/1741-2552/aece37",
-  "abstract": "Objective. Neuromodulation therapies are becoming increasingly common as a therapeutic strategy to treat neurological disorders and deficits. Despite their widespread use, the frameworks used to evaluate device longevity and electrochemical safety are limited, producing variable results for platinum (Pt) electrodes across studies. In addition, next-generation neuromodulation electrodes like thin-film microelectrode arrays (TFMEAs) are more prone to failure by virtue of their smaller size, higher edge to bulk ratios, and greater sensitivity to electrochemical dissolution processes. Two potential contributors to the variability in reported electrochemical safety limits and device performance are particularly sensitive to scaling electrodes to smaller geometries, namely: 1) insufficient measurement device input impedance and 2) unmitigated stimulator leakage currents.Approach. To explore these effects, we first characterize the impact of electrode size (1.27\u00d710-4to 7.85\u00d710-3cm2) on apparent open circuit potential (VaOCP) and interpulse potential (VIPP) measurements at Pt electrodes across measurement instrumentation configurations. Next, we evaluated the effectiveness of commonly used DC mitigation strategies, including stimulation with capacitive coupling (CC), and with capacitive coupling combined with cathode/anode shorting after each pulse (CC+ES), as a function of electrode size.Main Results.Without proper DC mitigation, insufficient measurement input impedance leads to an ",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "longevity"
-  ],
-  "topics": [],
-  "summary_short": "Objective. Neuromodulation therapies are becoming increasingly common as a therapeutic strategy to treat neurological disorders and deficits.",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1093/plphys/kiag919",
-  "title": "A miR164c-NAC module coordinates floral aroma and senescence by dual regulation of linalool and ethylene biosynthesis pathways in sweet osmanthus.",
-  "link": "https://doi.org/10.1093/plphys/kiag919",
-  "abstract": "Floral aroma and longevity are critical for pollinator attraction and ornamental value, yet how these two traits are coordinately regulated remains largely unknown. Here, we identify a miR164c-NAC transcriptional module in sweet osmanthus (Osmanthus fragrans) that simultaneously governs the biosynthesis of major flower volatile linalool and ethylene-induced floral senescence. Transient and stable transgenic analyses in sweet osmanthus and tobacco flowers demonstrate that Ofr-miR164c overexpression both reduces linalool content and delays senescence. We further show that Ofr-miR164c directly targets two NACs, OfNAC10 and OfNAC94. Silencing of OfNAC10 in sweet osmanthus flowers and its overexpression in tobacco and lily flowers demonstrate that OfNAC10 promotes linalool synthesis by activating the linalool synthase gene TPS. Overexpression of OfNAC10 in sweet osmanthus callus, tobacco, and lily flowers enhances ethylene biosynthesis through direct induction of ACO1. Meanwhile, overexpression of OfNAC94 consistently accelerates flower senescence across different species. In parallel, OfNAC10 transcriptionally upregulates OfNAC94, which subsequently activates another ethylene synthase gene OfACS1, thereby forming a regulatory cascade that accelerates floral senescence. Collectively, our findings reveal a dual-function miRNA-TF cascade that co-regulates floral aroma and longevity, providing a potential target for molecular breeding to improve flower quality.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [
-   "longevity",
-   "senescence"
-  ],
-  "topics": [],
-  "summary_short": "Silencing of OfNAC10 in sweet osmanthus flowers and its overexpression in tobacco and lily flowers demonstrate that OfNAC10 promotes linalool synthesis by activating the linalool synthase gene TPS. Collectively, our findings reveal a dual-function miRNA-TF cascade that co-regulates floral aroma and longevity\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1002/ijc.70807",
-  "title": "Adverse Developmental Complications in Offspring of Childhood and Young Adulthood Cancer Survivors: Systematic Review and Meta-Analysis.",
-  "link": "https://doi.org/10.1002/ijc.70807",
-  "abstract": "Improved survival after childhood and young adult cancer has increased the need to understand reproductive and offspring outcomes among survivors. We conducted a PRISMA-adherent systematic review and meta-analysis (PROSPERO: CRD42023476181) of studies from PubMed, Embase, and the Cochrane Library evaluating preterm birth, low birthweight, small for gestational age (SGA), and major congenital malformations among offspring of cancer survivors. Random-effects meta-analyses were performed where data were sufficiently comparable for pooling. Of 16,276 identified records, 30 studies comprising 132,772 female and 27,309 male cancer survivors were included. Offspring of female survivors had higher risks of preterm birth (RR, 1.47; 95% CI, 1.23-1.75) and low birthweight (RR, 1.55; 95% CI, 1.31-1.84). The pooled RR was 1.13 (95% CI, 0.89-1.43) for SGA and 1.31 (95% CI, 0.95-1.81) for major congenital malformations. Evidence concerning offspring of male survivors was limited and generally showed no statistically significant overall associations with preterm birth or low birthweight. These findings suggest that adverse perinatal risks among offspring of female cancer survivors are concentrated in preterm birth and low birthweight, supporting targeted preconception counselling and high-risk obstetric surveillance, particularly after pelvic or uterine/cervical treatment exposure.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "Improved survival after childhood and young adult cancer has increased the need to understand reproductive and offspring outcomes among survivors. These findings suggest that adverse perinatal risks among offspring of female cancer survivors are concentrated in preterm birth and low birthweight, supporting targeted\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1038/s41413-026-00598-2",
-  "title": "Osteoblast-derived RANKL attenuates osteoarthritis by regulating subchondral bone homeostasis through MAPK signaling.",
-  "link": "https://doi.org/10.1038/s41413-026-00598-2",
-  "abstract": "This study investigates the role of osteoblast-derived receptor activator of nuclear factor-\u03baB ligand (RANKL) in osteoarthritis (OA) progression, focusing on subchondral bone homeostasis. We analyzed human OA subchondral bone and generated osteoblast-specific RANKL conditional knockout (CKO) mice using an inducible Cre-loxP system. OA was surgically induced via destabilization of the medial meniscus (DMM). Phenotypes were assessed by gait analysis, micro-computed tomography, histology (Osteoarthritis Research Society International scoring, Alcian Blue Hematoxylin/Orange G, Tartrate-Resistant Acid Phosphatase staining), and immunohistochemistry/immunofluorescence. Conditioned medium from RANKL-knockdown osteoblasts was used for in vitro osteoclast differentiation assays, evaluated by staining, quantitative reverse transcription polymerase chain reaction, and Western blot. RANKL expression was downregulated in osteoblasts from human OA subchondral bone and DMM-induced mice, which exhibited progressive cartilage degeneration and subchondral sclerosis. CKO mice showed exacerbated OA, including severe gait impairment, accelerated cartilage loss (elevated scores, reduced aggrecan/collagen type II, and increased matrix metalloproteinase 13), and aggravated subchondral sclerosis (increased bone volume fraction and trabecular thickness). Mechanistically, RANKL deficiency disrupted bone remodeling, enhancing osteoblast activity (elevated alkaline phosphatase) while suppressing osteocla",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "CKO mice showed exacerbated OA, including severe gait impairment, accelerated cartilage loss (elevated scores, reduced aggrecan/collagen type II, and increased matrix metalloproteinase 13), and aggravated subchondral sclerosis (increased bone volume fraction and trabecular thickness).",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1088/1741-2552/aece3a",
-  "title": "Neurotrophic electrodes record stable and long-lasting axonal spikes.",
-  "link": "https://doi.org/10.1088/1741-2552/aece3a",
-  "abstract": "In the field of brain-computer interfaces, stable long-lasting signals are essential for lifetime human prosthetic usage. The original Neurotrophic Electrode (NE) provided year-long stable signals in rats, monkeys, and humans, and one human participant demonstrated stable single axonal spike recordings for a decade with no gliosis. In this paper, we describe a NeuroNexus Neurotrophic Electrode (NXNE), an updated 16-surface microfabricated device with tip dimensions identical to the original NE, implanted in the rodent cortex to study axonal ingrowth and microcircuit activity. Here, we describe its microfabrication, assembly, histology, and recording characteristics. Chronic recordings revealed robust axonal spikes and compound action potentials with approximately 400 axonal spikes per electrode. The units remained stable for months with stimulus-locked responses. The NXNE preserves the NE stability while enabling long-term microcircuit readout.Ethical Compliance: All procedures performed in studies involving rodent participants were in accordance with the ethical standards of the institutional committee on animal welfare, namely Neural Speech Inc., and with the 1964 Helsinki Declaration and its later amendments or comparable ethical standards.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-14T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "In the field of brain-computer interfaces, stable long-lasting signals are essential for lifetime human prosthetic usage. The original Neurotrophic Electrode (NE) provided year-long stable signals in rats, monkeys, and humans, and one human participant demonstrated stable single axonal spike recordings for a decade\u2026",
   "summary_source": "extractive"
  }
 ]
