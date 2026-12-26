@@ -1,5 +1,35 @@
 [
  {
+  "id": "10.1111/acel.70918",
+  "title": "Oleic Acid Deficiency Reprograms PPAR\u03b3 Signaling to Drive Ovarian Aging",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70918?af=R",
+  "abstract": "Aging Cell, Volume 26, Issue 1, January 2027.",
+  "journal": "Aging Cell",
+  "publisher": "Wiley",
+  "date": "2026-12-26T03:33:58+00:00",
+  "tags": [
+   "aging"
+  ],
+  "topics": [],
+  "summary_short": "Aging Cell, Volume 26, Issue 1, January 2027.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01635-9?rss=yes",
+  "title": "Low-self-reactive, circulation-biased blood regulatory T cells sense danger-associated nucleotides to restrain atherosclerosis",
+  "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01635-9?rss=yes",
+  "abstract": "Sekiya et al. identify blood regulatory T cells with weak self-reactivity and heightened sensitivity to danger-associated nucleotides ATP and NAD+. These cells preferentially accumulate in atherosclerotic aortas, while engulfment of dying Tregs reprograms macrophages, suggesting an additional route by which regulatory T cells may protect against atherosclerosis progression.",
+  "journal": "Cell Reports",
+  "publisher": "Cell Press",
+  "date": "2026-12-26T00:00:00+00:00",
+  "tags": [
+   "nad+"
+  ],
+  "topics": [],
+  "summary_short": "Sekiya et al. identify blood regulatory T cells with weak self-reactivity and heightened sensitivity to danger-associated nucleotides ATP and NAD+. These cells preferentially accumulate in atherosclerotic aortas, while engulfment of dying Tregs reprograms macrophages, suggesting an additional route by which regulatory\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.36721/pjps/2026.40.16851.1",
   "title": "&lt;b&gt;&lt;b&gt;Safety profile and potential favorable reporting signals of liraglutide in patients with ulcerative colitis: A FAERS pharmacovigilance and network pharmacology study&lt;/b&gt;&lt;/b&gt;.",
   "link": "https://doi.org/10.36721/pjps/2026.40.16851.1",
@@ -2174,6 +2204,21 @@
   "summary_source": "extractive"
  },
  {
+  "id": "10.1249/esm.0000000000000078",
+  "title": "Heart Rate Recovery After Aerobic Exercise Training in Type 2 Diabetes: An Exploratory Secondary Analysis.",
+  "link": "https://doi.org/10.1249/esm.0000000000000078",
+  "abstract": "Introduction Cardiac autonomic neuropathy is a prevalent and underdiagnosed complication of type 2 diabetes mellitus (T2DM), often characterized by impaired heart rate recovery (HRR) following exercise. Although aerobic exercise training (AET) improves cardiorespiratory fitness, reports of its effects on HRR in T2DM remain inconsistent. Methods This secondary analysis of a completed randomized trial examined whether 12 wk of supervised AET altered HRR and related cardiovascular responses in adults with T2DM. Thirty-two sedentary adults with T2DM from the parent trial were included in the present analysis, including participants assigned to a control group ( n = 13; 59.6 \u00b1 2.6 yr) or AET ( n = 19; 54.2 \u00b1 2.2 yr) with complete graded exercise testing and HRR data. Participants completed pre- and postintervention assessments, including oral glucose tolerance testing, dual-energy X-ray absorptiometry, and graded treadmill exercise testing. HRR was assessed over 5 min postexercise and quantified using 1-min HRR (primary outcome), geometric mean HRR, recovery slopes, and area under the curve. Results Baseline characteristics were similar between groups ( P > 0.05). AET reduced fat mass and body fat percentage and improved cardiorespiratory fitness, evidenced by increases in peak oxygen uptake, exercise time, and oxygen pulse (all P P > 0.05). Exploratory correlation analyses indicated that changes in HRR were not associated with changes in oxygen uptake or exercise time, whereas ch",
+  "journal": "GLP-1 (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [
+   "exercise"
+  ],
+  "topics": [],
+  "summary_short": "AET reduced fat mass and body fat percentage and improved cardiorespiratory fitness, evidenced by increases in peak oxygen uptake, exercise time, and oxygen pulse (all P P > 0.05). Exploratory correlation analyses indicated that changes in HRR were not associated with changes in oxygen uptake or exercise time, whereas\u2026",
+  "summary_source": "extractive"
+ },
+ {
   "id": "10.1111/risa.70431",
   "title": "Multilevel Modeling and Clustering of Risk Perceptions of Climate and Severe Weather and Natural Hazard Preparedness Across Countries.",
   "link": "https://doi.org/10.1111/risa.70431",
@@ -2877,6 +2922,21 @@
    "Rapamycin"
   ],
   "summary_short": "Background Glaucoma is a neurodegenerative disease characterized by irreversible damage to Retinal Ganglion Cells (RGCs) and their axons. The primary effective treatment for glaucoma currently focuses on lowering intraocular pressure.",
+  "summary_source": "extractive"
+ },
+ {
+  "id": "10.1097/gco.0000000000001164",
+  "title": "Treating endometrial cancer of no specific molecular profile in 2027.",
+  "link": "https://doi.org/10.1097/gco.0000000000001164",
+  "abstract": "Purpose of review Endometrial cancer with no specific molecular profile (NSMP) is the largest and most heterogeneous molecular subgroup of the disease. This review covers emerging prognostic and predictive biomarkers in NSMP endometrial cancer and recent advances in its management across stages. Recent findings The estrogen receptor has emerged as a clinically relevant biomarker for risk stratification within NSMP, while CTNNB1 mutations, L1CAM expression, and progresterone receptor expression may provide additional prognostic information. The molecular reanalysis of the PORTEC trials provides additional support for adjuvant radiation therapy in NSMP tumors. In advanced and recurrent disease, endocrine-based therapy combined with cyclin-dependent kinase 4/6 inhibition and targeting the phosphoinositide 3-kinase/protein kinase B/mammalian target of rapamycin pathway is emerging as a promising treatment strategy. Summary The management of NSMP endometrial cancer should involve integrating hormonal, genetic, and immunologic approaches to improve risk stratification, guide treatment escalation and de-escalation, and identify patients who may benefit from targeted therapies. Prospective trials are needed to validate these approaches and establish optimal treatment strategies.",
+  "journal": "Rapamycin (Europe PMC)",
+  "publisher": "Europe PMC",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "topics": [
+   "Rapamycin"
+  ],
+  "summary_short": "Purpose of review Endometrial cancer with no specific molecular profile (NSMP) is the largest and most heterogeneous molecular subgroup of the disease. This review covers emerging prognostic and predictive biomarkers in NSMP endometrial cancer and recent advances in its management across stages.",
   "summary_source": "extractive"
  },
  {
@@ -4372,63 +4432,6 @@
   ],
   "topics": [],
   "summary_short": "Skeletal muscle oxidative capacity in vivo is often assessed via muscle oxygen consumption ( mV\u0307O2 ) off-kinetics assuming a first-order relationship. This assumption was tested by analysing the relationship between the instantaneous rate of change of mV\u0307O2 ( dmV\u0307O2/dt ) against its distance from steady-state (\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.1249/mss.0000000000004243",
-  "title": "Effects of Eccentric versus Concentric Cycling Training on Peripheral Microvascular Adaptation in Heart Failure with Reduced Ejection Fraction (Hfref).",
-  "link": "https://doi.org/10.1249/mss.0000000000004243",
-  "abstract": "Background Peripheral microvascular dysfunction is a hallmark of heart failure with reduced ejection fraction (HFrEF) and contributes to impaired thermoregulation and reduced exercise tolerance. Exercise training improves vascular function in HFrEF; however, whether different exercise modalities differentially modulate peripheral microvascular adaptations remains unclear. Objectives This study aimed to compare the effects of eccentric and concentric training on peripheral microvascular adaptations in HFrEF patients. Methods Patients with HFrEF completed supervised eccentric cycling training (ECT; n=11) or concentric cycling training (CCT; n=10) for a minimum of 28 sessions at matched relative intensities (40-70% heart rate reserve). Cutaneous microvascular responses to local heating (LH) were assessed before and after training using optical coherence tomography (OCT) and laser Doppler flowmetry. Results Significant time \u00d7 group interactions were observed for LH-induced changes in OCT-derived velocity (P=0.034), flow (P=0.019), and density (P=0.031). Following ECT, the magnitude of change in velocity, flow, and density increased from 102\u00b111 to 126\u00b19 \u00b5m\u00b7s\u207b\u00b9, 283\u00b143 to 360\u00b136 pL\u00b7s\u207b\u00b9, and 17.3\u00b11.2 to 20.5\u00b11.0%, respectively. In contrast, these responses remained unchanged or decreased following CCT (velocity: 106\u00b112 to 100\u00b110 \u00b5m\u00b7s\u207b\u00b9; flow: 351\u00b145 to 318\u00b138 pL\u00b7s\u207b\u00b9; density: 20.2\u00b11.3 to 18.8\u00b11.0%). Conclusions Eccentric training enhanced cutaneous microvascular adaptation in patien",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-18T00:00:00+00:00",
-  "tags": [
-   "exercise"
-  ],
-  "topics": [],
-  "summary_short": "Background Peripheral microvascular dysfunction is a hallmark of heart failure with reduced ejection fraction (HFrEF) and contributes to impaired thermoregulation and reduced exercise tolerance. Following ECT, the magnitude of change in velocity, flow, and density increased from 102\u00b111 to 126\u00b19 \u00b5m\u00b7s\u207b\u00b9, 283\u00b143 to\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.32687/0869-866x-2026-34-6-1492-1497",
-  "title": "\u0418\u041d\u0422\u0415\u0413\u0420\u0410\u0426\u0418\u042f \u0421\u0410\u041d\u0410\u0422\u041e\u0420\u041d\u041e-\u041a\u0423\u0420\u041e\u0420\u0422\u041d\u041e\u0413\u041e \u041a\u041e\u041c\u041f\u041b\u0415\u041a\u0421\u0410 \u0420\u0415\u0421\u041f\u0423\u0411\u041b\u0418\u041a\u0418 \u041a\u0420\u042b\u041c \u0412 \u0420\u0415\u0410\u041b\u0418\u0417\u0410\u0426\u0418\u042e \u0413\u041e\u0421\u0423\u0414\u0410\u0420\u0421\u0422\u0412\u0415\u041d\u041d\u041e\u0419 \u041f\u041e\u041b\u0418\u0422\u0418\u041a\u0418 \u0410\u041a\u0422\u0418\u0412\u041d\u041e\u0413\u041e \u0414\u041e\u041b\u0413\u041e\u041b\u0415\u0422\u0418\u042f.",
-  "link": "https://doi.org/10.32687/0869-866x-2026-34-6-1492-1497",
-  "abstract": "\u0412 \u0443\u0441\u043b\u043e\u0432\u0438\u044f\u0445 \u0440\u043e\u0441\u0442\u0430 \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u0436\u0438\u0437\u043d\u0438 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438\u044f \u0438 \u0434\u043e\u043b\u0438 \u0433\u0440\u0430\u0436\u0434\u0430\u043d \u0441\u0442\u0430\u0440\u0448\u0435\u0433\u043e \u0432\u043e\u0437\u0440\u0430\u0441\u0442\u0430 \u0443\u0432\u0435\u043b\u0438\u0447\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u043c\u043e\u0434\u0435\u043b\u0438 \u043f\u0440\u043e\u0444\u0438\u043b\u0430\u043a\u0442\u0438\u043a\u0438 \u0437\u0430\u0431\u043e\u043b\u0435\u0432\u0430\u043d\u0438\u0439, \u0440\u0435\u0430\u0431\u0438\u043b\u0438\u0442\u0430\u0446\u0438\u0438 \u0438 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u043d\u0438\u044f \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0434\u043e\u043b\u0433\u043e\u043b\u0435\u0442\u0438\u044f. \u0412 \u0441\u0442\u0430\u0442\u044c\u0435 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430 \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u0430\u043b\u0430 \u0438 \u043f\u043e\u043a\u0430\u0437\u0430\u0442\u0435\u043b\u0438 \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u0438 \u0434\u0435\u044f\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441\u0430 \u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0438 \u041a\u0440\u044b\u043c, \u043e\u0431\u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0430 \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c \u0442\u0440\u0430\u043d\u0441\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441\u0430 \u0432 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0440\u0435\u0441\u0443\u0440\u0441 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u0435\u043c \u0438 \u043f\u0440\u043e\u0434\u043b\u0435\u043d\u0438\u044f \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u0436\u0438\u0437\u043d\u0438 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438\u044f \u043d\u0430 \u0432\u0441\u0435\u0445 \u044d\u0442\u0430\u043f\u0430\u0445 \u0436\u0438\u0437\u043d\u0435\u043d\u043d\u043e\u0433\u043e \u0446\u0438\u043a\u043b\u0430. \u0412 \u0440\u0430\u043c\u043a\u0430\u0445 \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u043a \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u044b\u043c \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u044f\u043c \u043e\u0442\u043d\u0435\u0441\u0435\u043d\u044b \u043d\u0435 \u0442\u043e\u043b\u044c\u043a\u043e \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0441\u043a\u0438\u0435 \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u0438, \u043d\u043e \u0438 \u043a\u0443\u0440\u043e\u0440\u0442\u043d\u044b\u0435 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441\u044b, \u0433\u043e\u0441\u0442\u0438\u043d\u0438\u0446\u044b, \u043f\u0430\u043d\u0441\u0438\u043e\u043d\u0430\u0442\u044b, \u043f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u044e\u0449\u0438\u0435 \u0443\u0441\u043b\u0443\u0433\u0438 \u043f\u043e \u043b\u0435\u0447\u0435\u043d\u0438\u044e, \u043e\u0437\u0434\u043e\u0440\u043e\u0432\u043b\u0435\u043d\u0438\u044e, \u0440\u0435\u0430\u0431\u0438\u043b\u0438\u0442\u0430\u0446\u0438\u0438 \u043d\u0430 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0439 \u043b\u0435\u0447\u0435\u0431\u043d\u043e\u0439 \u0431\u0430\u0437\u0435 \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u0438 \u043b\u0438\u0446\u0435\u043d\u0437\u0438\u0438 \u043d\u0430 \u043e\u043a\u0430\u0437\u0430\u043d\u0438\u0435 \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0441\u043a\u043e\u0439 \u043f\u043e\u043c\u043e\u0449\u0438 \u043f\u0440\u0438 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u043e\u043c \u043b\u0435\u0447\u0435\u043d\u0438\u0438. \u042d\u0442\u043e \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u043f\u0440\u0435\u043e\u0434\u043e\u043b\u0435\u0442\u044c \u0443\u0437\u043a\u0438\u0439 \u043f\u043e\u0434\u0445\u043e\u0434, \u0440\u0430\u0441\u0441\u043c\u0430\u0442\u0440\u0438\u0432\u0430\u044e\u0449\u0438\u0439 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u043e\u0435 \u043b\u0435\u0447\u0435\u043d\u0438\u0435 \u0438\u0441\u043a\u043b\u044e\u0447\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u043a\u0430\u043a \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0441\u043a\u0443\u044e \u0443\u0441\u043b\u0443\u0433\u0443, \u0438 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u044b\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 \u043a\u0430\u043a \u043c\u043d\u043e\u0433\u043e\u0444\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0438\u043d\u0441\u0442\u0438\u0442\u0443\u0442 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f, \u043f\u0440\u043e\u0444\u0438\u043b\u0430\u043a\u0442\u0438\u043a\u0438 \u0432\u043e\u0437\u0440\u0430\u0441\u0442\u043d\u044b\u0445 \u0437\u0430\u0431\u043e\u043b\u0435\u0432\u0430\u043d\u0438\u0439 \u0438 \u043f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u044f \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0430 \u0436\u0438\u0437\u043d\u0438 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438\u044f. \u041f\u0440\u0435\u0434\u043b\u043e\u0436\u0435\u043d\u0430 \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u043e\u043d\u043d\u0430\u044f \u043c\u043e\u0434\u0435\u043b\u044c \u0438\u043d\u0442\u0435\u0433\u0440\u0430\u0446\u0438\u0438 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u043d\u043e-\u043a\u0443\u0440\u043e\u0440\u0442\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441\u0430 \u0440\u0435\u0433\u0438\u043e\u043d\u0430 \u0432 \u0440\u0435\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u044e \u0433\u043e\u0441\u0443\u0434\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0439 \u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0438 \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0434\u043e\u043b\u0433\u043e\u043b\u0435\u0442\u0438\u044f, \u043e\u0441\u043d\u043e\u0432\u0430\u043d\u043d\u0430\u044f \u043d\u0430 \u043c\u0435\u0436\u0432\u0435\u0434\u043e\u043c\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0439 \u043a\u043e\u043e\u0440\u0434\u0438\u043d\u0430\u0446\u0438\u0438, \u0442\u0440\u0430\u043d\u0441\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438 \u0441\u0430\u043d\u0430\u0442\u043e\u0440\u0438\u0435\u0432 \u0432 \u0446\u0435\u043d\u0442\u0440\u044b \u043f\u0440\u0435\u0432\u0435\u043d\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0442\u0430\u0440\u0435\u043d\u0438\u0435\u043c, \u0446\u0438\u0444\u0440\u043e\u0432\u043e\u0439 \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438 \u0438 \u0432\u0437\u0430\u0438\u043c\u043e\u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u0441 \u043f\u0435\u0440\u0432\u0438\u0447\u043d\u044b\u043c \u0437\u0432\u0435\u043d\u043e\u043c \u0437\u0434\u0440\u0430\u0432\u043e\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f.",
-  "journal": "Longevity (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-18T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "\u0412 \u0443\u0441\u043b\u043e\u0432\u0438\u044f\u0445 \u0440\u043e\u0441\u0442\u0430 \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u0436\u0438\u0437\u043d\u0438 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438\u044f \u0438 \u0434\u043e\u043b\u0438 \u0433\u0440\u0430\u0436\u0434\u0430\u043d \u0441\u0442\u0430\u0440\u0448\u0435\u0433\u043e \u0432\u043e\u0437\u0440\u0430\u0441\u0442\u0430 \u0443\u0432\u0435\u043b\u0438\u0447\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u043c\u043e\u0434\u0435\u043b\u0438 \u043f\u0440\u043e\u0444\u0438\u043b\u0430\u043a\u0442\u0438\u043a\u0438 \u0437\u0430\u0431\u043e\u043b\u0435\u0432\u0430\u043d\u0438\u0439, \u0440\u0435\u0430\u0431\u0438\u043b\u0438\u0442\u0430\u0446\u0438\u0438 \u0438 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u043d\u0438\u044f \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0434\u043e\u043b\u0433\u043e\u043b\u0435\u0442\u0438\u044f. \u0412 \u0441\u0442\u0430\u0442\u044c\u0435 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430 \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u0430\u043b\u0430 \u0438 \u043f\u043e\u043a\u0430\u0437\u0430\u0442\u0435\u043b\u0438 \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u0438 \u0434\u0435\u044f\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.3892/ijmm.2026.6086",
-  "title": "PDCD4: Pathogenic mechanisms and translational potential in central nervous system disorders (Review).",
-  "link": "https://doi.org/10.3892/ijmm.2026.6086",
-  "abstract": "Programmed cell death 4 (PDCD4), initially identified as a tumor suppressor, plays important roles in apoptosis and translational regulation. In recent years, accumulating evidence has revealed that PDCD4 is not only involved in tumor development but also exerts critical regulatory functions in various central nervous system disorders. The present review systematically elucidates the molecular structure, regulatory mechanisms governing PDCD4 expression and its functional roles in central nervous system disorders. PDCD4 contains an RNA\u2011binding domain and two MA3 domains, through which it inhibits translation initiation by interacting with eukaryotic translation initiation factor 4G. Its expression is finely regulated by transcription factors, non\u2011coding RNAs and post\u2011translational modifications such as phosphorylation and ubiquitination. In the context of central nervous system disorders, PDCD4 participates in the pathogenesis and progression of Alzheimer's disease, Parkinson's disease, depression, epilepsy, cerebral ischemia\u2011reperfusion injury and glioblastoma by modulating the PI3K/AKT/mTOR signaling pathway, regulating autophagy\u2011lysosomal function, mediating neuroinflammation and controlling the expression of apoptosis\u2011related proteins. Notably, PDCD4 exerts context\u2011dependent dual roles in the central nervous system, being pathogenic when upregulated in most central nervous system disorders but tumor\u2011suppressive when downregulated in glioblastoma. Furthermore, PDCD4\u2011targete",
-  "journal": "Rapamycin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-18T00:00:00+00:00",
-  "tags": [
-   "autophagy",
-   "mtor"
-  ],
-  "topics": [],
-  "summary_short": "Programmed cell death 4 (PDCD4), initially identified as a tumor suppressor, plays important roles in apoptosis and translational regulation. In recent years, accumulating evidence has revealed that PDCD4 is not only involved in tumor development but also exerts critical regulatory functions in various central nervous\u2026",
-  "summary_source": "extractive"
- },
- {
-  "id": "10.12659/ajcr.954798",
-  "title": "Suspected Tick-Borne Febrile Illness Following Rural Livestock in Central Saudi Arabia: A Case Report.",
-  "link": "https://doi.org/10.12659/ajcr.954798",
-  "abstract": "BACKGROUND Tick-borne infections are underrecognized causes of acute febrile illness in the Middle East, including rickettsial spotted fever and tick-borne relapsing fever. Rickettsial fever commonly presents with fever, headache, and an eschar, while relapsing fever is characterized by recurrent fever episodes. Despite documented cases in Saudi Arabia and Middle Eastern countries, these infections remain underdiagnosed due to nonspecific presentations, limited diagnostic capacity, and low clinical suspicion. CASE REPORT A 55-year-old Saudi man presented to the emergency department of King Abdulaziz Medical City, Riyadh, with a history of 2 weeks of intermittent fever and a recently noticed rash. His past medical history included diabetes mellitus type 2 and depression. He was an active smoker with no known drug allergies. He reported intermittent fever and rash following a reported tick bite on the left great toe 2 weeks earlier while he was visiting his camels in a rural area. Examination revealed an erythematous nodule with a central necrotic eschar on the toe and a generalized maculopapular rash. Laboratory investigations were unremarkable except for mildly elevated inflammatory markers. Serologic tests for common viral and bacterial febrile illnesses were negative. Given the suspicion of rickettsial or relapsing fever, we initiated empirical doxycycline and ciprofloxacin. Following significant clinical improvement, he was discharged on doxycycline. CONCLUSIONS This case ",
-  "journal": "Metformin (Europe PMC)",
-  "publisher": "Europe PMC",
-  "date": "2026-12-18T00:00:00+00:00",
-  "tags": [],
-  "topics": [],
-  "summary_short": "BACKGROUND Tick-borne infections are underrecognized causes of acute febrile illness in the Middle East, including rickettsial spotted fever and tick-borne relapsing fever. Rickettsial fever commonly presents with fever, headache, and an eschar, while relapsing fever is characterized by recurrent fever episodes.",
   "summary_source": "extractive"
  }
 ]
